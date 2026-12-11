@@ -1,10 +1,10 @@
 /* Guiones de noviembre-diciembre 2026 · Sergio Rosa y Asociados. Lo genera armar-tablero.py: no editar a mano.
-   Fuente: vault-obsidian-git/clientes/sergio-rosa/REELS-2026-11.md. */
+   Fuente: vault-obsidian-git/clientes/sergio-rosa/REELS-2026-11.md y REELS-2026-12.md. */
 window.GUIONES = {
- "titulo": "Un reel por semana. Elegí cuál grabás.",
+ "titulo": "Diciembre y enero: el equipo y cuatro más.",
  "intro": [
-  "Acá están los videos para lo que queda del año: trece temas, y cada uno en tres formatos distintos (A, B y C). Se publica uno por semana, así que no hace falta grabarlos todos: cada abogado del estudio elige los que quiere hacer.",
-  "Arriba, «Para grabar ahora», el orden que sugerimos si nadie elige otro. Abajo, «Para más adelante», el resto. Y al final, «Hechos», los cuatro que ya se publicaron, con sus números.",
+  "Actualizado el 11-12. Arriba, «Para grabar ahora»: el video del equipo, en el que cada uno se presenta, y cuatro más para las semanas que siguen. Uno por semana.",
+  "Abajo, «Para más adelante», los trece temas de noviembre en tres formatos cada uno. Y al final, «Hechos», los que ya se publicaron, con sus números.",
   "Cada versión tiene a la derecha el video que la inspiró. Tocá las letras A, B o C para cambiar de formato.",
   "Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.",
   "Lo marcado «A validar» lo tiene que confirmar Sergio antes de publicar. Ninguno lleva cifras ni artículos de ley."
@@ -3023,6 +3023,246 @@ window.GUIONES = {
     ]
    },
    {
+    "r": "R-21",
+    "tipo": "Cada uno se presenta · amplio · CONSULTA",
+    "titulo": "El equipo detrás de Sergio Rosa y Asociados",
+    "meta": "Duración ≈50 s · amplio · cierra en CONSULTA",
+    "ej": "Dginu7HBO-d",
+    "ejde": "«Conoce a tus consultores» · @ubconsultoriaempresarial, con el look de «Meet the team» de @rhousebaltimore",
+    "nota": "Los cuatro en el mismo banco, delante de la misma pared, luz cálida de costado y dos cámaras. Cada uno lo dice dos o tres veces con sus palabras; se usa la mejor. No leen nada.",
+    "lineas": [
+     [
+      "0:00",
+      "B",
+      "Los cuatro juntos en la oficina; se acomodan, alguno se ríe.",
+      "En pantalla: EL EQUIPO DETRÁS DE SERGIO ROSA Y ASOCIADOS"
+     ],
+     [
+      "0:03",
+      "V",
+      "Hola, soy Sergio Rosa, el titular del estudio. Hace treinta años que ejerzo en San Pedro. Mi especialidad es el derecho tributario. Lo que más me gusta de esto es…",
+      "Placa: Titular · Derecho tributario · completa con sus palabras"
+     ],
+     [
+      "0:13",
+      "V",
+      "Soy Matías Seery, abogado. Me especializo en derecho penal. Hace … que trabajo en el estudio. Lo que más me gusta es…",
+      "Placa: Derecho penal · completa con sus palabras"
+     ],
+     [
+      "0:23",
+      "V",
+      "Soy Ayelén Barzala, abogada. Estoy en el estudio desde… Lo que más veo son… Y lo que más me gusta es…",
+      "Placa: Abogada · completa con sus palabras"
+     ],
+     [
+      "0:33",
+      "V",
+      "Soy Lucía Patthey, abogada. Hace … que trabajo acá. Lo que más me toca son… Lo que más me gusta es…",
+      "Placa: Abogada · completa con sus palabras"
+     ],
+     [
+      "0:43",
+      "B",
+      "El gesto de cada uno en el banco: saluda, señala, se cruza de brazos. Un segundo cada uno.",
+      ""
+     ],
+     [
+      "0:47",
+      "P",
+      "Plano grupal + lockup · San Pedro · Baradero · Capital · 3329 39-1831",
+      ""
+     ]
+    ],
+    "cierre": "Comentá CONSULTA o mandanos un mensaje.",
+    "hooks": [
+     "El equipo detrás de Sergio Rosa y Asociados.",
+     "Si venís al estudio, te atiende uno de estos cuatro.",
+     "Cuatro abogados, treinta años en San Pedro."
+    ],
+    "cierres": [
+     "Comentá CONSULTA o mandanos un mensaje.",
+     "¿Tenés una duda? Comentá CONSULTA o escribinos."
+    ],
+    "hookIdx": 0,
+    "recomendacion": "grabar esta — es el video del equipo que eligió Emanuel: lo que más trae seguidores en la cuenta son las caras («¿Quiénes somos?», «Por qué elegirnos»).",
+    "versiones": []
+   },
+   {
+    "r": "R-22",
+    "tipo": "Trayectoria con texto gigante · Carlos · CHOQUE",
+    "titulo": "Treinta años viendo cómo trabajan los seguros",
+    "meta": "Duración ≈25 s · Carlos · cierra en CHOQUE",
+    "ej": "DYVjlxvAHcm",
+    "ejde": "«50 años defendiendo víctimas de accidentes» · @lenayasociados (guardado de Emanuel)",
+    "nota": "Entra por la puerta del estudio caminando hacia cámara; la trayectoria en tipografía enorme encima. Placa animada sobre ónix a la mitad. El final, a cámara y quieto.",
+    "lineas": [
+     [
+      "0:00",
+      "V",
+      "Treinta años atendiendo en San Pedro.",
+      "Arranque · entra por la puerta del estudio · en pantalla: 30 AÑOS"
+     ],
+     [
+      "0:03",
+      "V",
+      "Y en todo este tiempo vimos cómo trabajan los seguros después de un choque.",
+      "en pantalla: CÓMO TRABAJAN LOS SEGUROS"
+     ],
+     [
+      "0:07",
+      "P",
+      "Qué te ofrecen · cuándo te lo ofrecen · por qué te apuran a firmar",
+      "placa animada sobre ónix"
+     ],
+     [
+      "0:12",
+      "V",
+      "Si te chocaron en la ruta estas vacaciones y te lastimaste, no firmes lo primero que te ofrezcan.",
+      "A validar · a cámara, quieto"
+     ],
+     [
+      "0:18",
+      "V",
+      "Antes, que alguien mire cuánto vale de verdad tu caso.",
+      ""
+     ]
+    ],
+    "cierre": "Si te chocaron, comentá CHOQUE o mandanos un mensaje.",
+    "hooks": [
+     "Treinta años atendiendo en San Pedro.",
+     "Treinta años viendo cómo trabajan los seguros.",
+     "Si te chocaron en la ruta, esto te lo digo después de treinta años."
+    ],
+    "cierres": [
+     "Si te chocaron, comentá CHOQUE o mandanos un mensaje.",
+     "Mandáselo a alguien que sale a la ruta estas vacaciones."
+    ],
+    "hookIdx": 0,
+    "recomendacion": "grabar esta — tránsito no tuvo un solo reel desde agosto y enero es el mes de las rutas; el formato es el de un guardado de Emanuel (@lenayasociados).",
+    "versiones": []
+   },
+   {
+    "r": "R-23",
+    "tipo": "Comentar la noticia · amplio · CONSULTA",
+    "titulo": "La noticia, explicada por el penalista",
+    "meta": "Duración ≈30 s · amplio · cierra en CONSULTA",
+    "ej": "Dffuchyqcni",
+    "ejde": "«Narco créditos» · @dr.abdala.abogado (2,7 M, 15,5 mil compartidos, orgánico)",
+    "nota": "Sentado, plano cerrado, una palabra gigante arriba con el tema de la noticia. Habla como si se lo contara a un amigo. Solo casos públicos.",
+    "lineas": [
+     [
+      "0:00",
+      "V",
+      "¿Viste lo de …? Te explico qué puede pasar ahora.",
+      "Arranque · en pantalla, gigante: la palabra de la noticia · la noticia la elige el penalista"
+     ],
+     [
+      "0:04",
+      "V",
+      "Lo que pasó, en una frase.",
+      ""
+     ],
+     [
+      "0:08",
+      "V",
+      "Qué es eso para la ley, en palabras de la calle.",
+      "A validar"
+     ],
+     [
+      "0:14",
+      "V",
+      "Qué viene ahora en el caso, sin dar nombres de culpables.",
+      "A validar"
+     ],
+     [
+      "0:20",
+      "V",
+      "Y lo que tenés que saber vos si alguna vez te pasa algo parecido.",
+      "A validar"
+     ]
+    ],
+    "cierre": "Si tenés una duda, comentá CONSULTA o mandanos un mensaje.",
+    "hooks": [
+     "¿Viste lo de …? Te explico qué puede pasar ahora.",
+     "Todos hablan de …. Esto es lo que nadie explica.",
+     "Lo de … no es tan simple. Te cuento."
+    ],
+    "cierres": [
+     "Si tenés una duda, comentá CONSULTA o mandanos un mensaje.",
+     "Mandáselo a alguien que está hablando de esto."
+    ],
+    "hookIdx": 0,
+    "recomendacion": "grabar esta — es la única cuenta del nicho con orgánico enorme (@dr.abdala.abogado, 2,7 M y 15,5 mil compartidos) y es penal: la materia del estudio que todavía no tuvo un reel.",
+    "versiones": []
+   },
+   {
+    "r": "R-24",
+    "tipo": "El equipo que avanza · amplio · CONSULTA",
+    "titulo": "Lo que escuchamos en la primera consulta",
+    "meta": "Duración ≈22 s · amplio · cierra en CONSULTA",
+    "ej": "DW4o-vNBAWQ",
+    "ejde": "El equipo y lo que le dicen los clientes · @g21.agency (97,6 mil, 75 veces su normal)",
+    "nota": "Los cuatro caminan hacia la cámara fija (trípode) por una vereda de San Pedro, paso firme, sin correr. Las frases entran arriba entre comillas. Cuatro pasadas.",
+    "lineas": [
+     [
+      "0:00",
+      "B",
+      "Los cuatro caminan hacia la cámara por una vereda de San Pedro.",
+      "Arranque · en pantalla: LO QUE ESCUCHAMOS EN LA PRIMERA CONSULTA"
+     ],
+     [
+      "0:03",
+      "P",
+      "«Fue mi culpa, ¿igual puedo reclamar?»",
+      "las frases las pasan los abogados: estas son ejemplo"
+     ],
+     [
+      "0:06",
+      "P",
+      "«Firmé, pero no sé bien qué.»",
+      ""
+     ],
+     [
+      "0:09",
+      "P",
+      "«Me dijeron que ya no hay nada que hacer.»",
+      ""
+     ],
+     [
+      "0:12",
+      "P",
+      "«Pensé que no valía la pena consultar.»",
+      ""
+     ],
+     [
+      "0:15",
+      "B",
+      "Con cada frase no se va nadie: siguen llegando, hasta quedar los cuatro en primer plano.",
+      ""
+     ],
+     [
+      "0:18",
+      "P",
+      "Lo escuchamos todos los días. Contanos el tuyo.",
+      ""
+     ]
+    ],
+    "cierre": "Comentá CONSULTA o mandanos un mensaje.",
+    "hooks": [
+     "Lo que escuchamos en la primera consulta.",
+     "«Fue mi culpa, ¿igual puedo reclamar?»",
+     "Las frases que más escuchamos en el estudio."
+    ],
+    "cierres": [
+     "Comentá CONSULTA o mandanos un mensaje.",
+     "¿Cuál dijiste vos? Comentá CONSULTA o escribinos."
+    ],
+    "hookIdx": 0,
+    "recomendacion": "grabar esta — la referencia sacó 75 veces su normal, y repite a los cuatro que se presentaron en R-21.",
+    "versiones": []
+   },
+   {
     "r": "B-G3",
     "tipo": "Pregunta y respuesta · Diego · DESPIDO",
     "titulo": "Despidos",
@@ -3367,20 +3607,18 @@ window.GUIONES = {
  },
  "jornada": {
   "orden": [
+   "R-21",
    "T01",
-   "T12",
-   "T08",
-   "T07",
-   "T02",
-   "T09"
+   "R-22",
+   "R-23",
+   "R-24"
   ],
   "porque": {
-   "T01": "Semana del 24-11. Despido es lo que más rinde en la cuenta, y diciembre lo pide.",
-   "T12": "Semana del 01-12. El formato que más te gustó; se graba en una sola toma.",
-   "T08": "Semana del 08-12. Tránsito tuvo cero reels el ciclo pasado; antes de las rutas de las fiestas.",
-   "T07": "Semana del 15-12. La mecánica del reel que más rindió en el rubro este mes; el único para Mónica.",
-   "T02": "Semana del 22-12. Despido otra vez, justo antes de fin de año.",
-   "T09": "Semana del 29-12. Ya guionado (C-17)."
+   "R-21": "Semana del 15-12. El video del equipo: los cuatro se presentan.",
+   "T01": "Semana del 22-12. Despido es lo que más rinde en la cuenta. Versión D: la escena del jefe y el empleado, la hacen dos del estudio.",
+   "R-22": "Semana del 29-12. Tránsito no tuvo reel desde agosto y arrancan las rutas de enero.",
+   "R-23": "Semana del 05-01. El penalista comenta la noticia del momento.",
+   "R-24": "Semana del 12-01. Los cuatro otra vez, ya presentados en R-21."
   }
  },
  "hechos": [
