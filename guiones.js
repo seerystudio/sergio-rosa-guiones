@@ -5,7 +5,7 @@ window.GUIONES = {
  "intro": [
   "Actualizado el 11-12. Arriba, «Para grabar ahora»: el video del equipo, en el que cada uno se presenta, y tres más para las semanas que siguen. Uno por semana.",
   "Abajo, «Hechos»: los siete que ya se publicaron, con sus números.",
-  "Cada guion tiene a la derecha el video que lo inspiró.",
+  "Cada guion tiene a la derecha el video que lo inspiró. Tocá las letras A, B o C para cambiar de formato. Todos siguen el mismo orden: gancho, el problema, por qué pasa, la solución, cómo se hace y el cierre.",
   "Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.",
   "Lo marcado «A validar» lo tiene que confirmar Sergio antes de publicar. Ninguno lleva cifras ni artículos de ley."
  ],
@@ -83,13 +83,96 @@ window.GUIONES = {
     ],
     "hookIdx": 0,
     "recomendacion": "grabar esta — es el video del equipo que eligió Emanuel: lo que más trae seguidores en la cuenta son las caras («¿Quiénes somos?», «Por qué elegirnos»).",
-    "versiones": []
+    "versiones": [
+     {
+      "v": "B",
+      "titulo": "¿Qué hacés? · Edición equipo (uno por video)",
+      "mecanica": "serie: uno por video",
+      "meta": "Duración ≈45 s por episodio · 4 episodios",
+      "ej": "DY2tIKVS2Vb",
+      "ejde": "«What do you do? Staff Edition» · @yourstrulyhotel (una persona por episodio)",
+      "nota": "Cada uno sentado en un sillón con la oficina atrás, luz cálida de costado, mirando un poco al costado de cámara. Entre frase y frase, tomas de esa persona trabajando: en el escritorio, con un expediente, atendiendo, entrando al estudio. Título grande en serif al principio; subtítulos en mayúsculas al medio. Sin preguntas: habla solo.",
+      "lineas": [
+       [
+        "0:00",
+        "P",
+        "¿QUÉ HACÉS? / Edición equipo",
+        "Arranque · título grande en serif sobre la persona sentada"
+       ],
+       [
+        "0:04",
+        "V",
+        "Soy … y soy abogada (o abogado) en Sergio Rosa y Asociados.",
+        "Placa con nombre y cargo · cada episodio, uno de los cuatro"
+       ],
+       [
+        "0:09",
+        "B",
+        "Toma de la persona en su escritorio, con un expediente.",
+        ""
+       ],
+       [
+        "0:11",
+        "V",
+        "Lo que hago todos los días es…",
+        "con sus palabras"
+       ],
+       [
+        "0:17",
+        "V",
+        "Estoy en el estudio desde… y antes…",
+        "con sus palabras"
+       ],
+       [
+        "0:22",
+        "B",
+        "Toma atendiendo a alguien (de espaldas, sin cara del cliente) o entrando por la puerta de Pellegrini.",
+        ""
+       ],
+       [
+        "0:25",
+        "V",
+        "Lo que más me gusta es…",
+        "algo concreto y propio"
+       ],
+       [
+        "0:32",
+        "V",
+        "Y a veces es difícil, porque…",
+        "opcional, como en la referencia: le da verdad"
+       ],
+       [
+        "0:37",
+        "B",
+        "La fachada del estudio.",
+        ""
+       ],
+       [
+        "0:40",
+        "P",
+        "La próxima: conocé a … · Comentá CONSULTA o mandanos un mensaje",
+        "cierre de cada episodio"
+       ]
+      ],
+      "cierre": "Comentá CONSULTA o mandanos un mensaje.",
+      "hooks": [
+       "¿Qué hacés? Edición equipo.",
+       "Hoy te presentamos a una de las personas que te atiende en el estudio.",
+       "Detrás de cada consulta hay alguien. Hoy, …"
+      ],
+      "cierres": [
+       "Comentá CONSULTA o mandanos un mensaje.",
+       "La próxima semana, otro del equipo. Comentá CONSULTA o escribinos."
+      ],
+      "hookIdx": 0
+     }
+    ]
    },
    {
     "r": "R-22",
     "tipo": "Trayectoria con texto gigante · Carlos · CHOQUE",
     "titulo": "Treinta años viendo cómo trabajan los seguros",
-    "meta": "Duración ≈25 s · Carlos · cierra en CHOQUE",
+    "meta": "Duración ≈45 s · Carlos · cierra en CHOQUE",
     "ej": "DYVjlxvAHcm",
     "ejde": "«50 años defendiendo víctimas de accidentes» · @lenayasociados (guardado de Emanuel)",
     "nota": "Entra por la puerta del estudio caminando hacia cámara; la trayectoria en tipografía enorme encima. Placa animada sobre ónix a la mitad. El final, a cámara y quieto.",
@@ -97,53 +180,188 @@ window.GUIONES = {
      [
       "0:00",
       "V",
-      "Treinta años atendiendo en San Pedro.",
-      "Arranque · entra por la puerta del estudio · en pantalla: 30 AÑOS"
+      "Treinta años atendiendo choques en San Pedro. Y el seguro casi siempre hace lo mismo.",
+      "Hook · entra por la puerta · en pantalla: 30 AÑOS"
      ],
      [
-      "0:03",
+      "0:05",
       "V",
-      "Y en todo este tiempo vimos cómo trabajan los seguros después de un choque.",
-      "en pantalla: CÓMO TRABAJAN LOS SEGUROS"
+      "Después de un choque, el seguro del otro te llama rápido y te ofrece un arreglo.",
+      "Problema"
      ],
      [
-      "0:07",
-      "P",
-      "Qué te ofrecen · cuándo te lo ofrecen · por qué te apuran a firmar",
-      "placa animada sobre ónix"
-     ],
-     [
-      "0:12",
+      "0:10",
       "V",
-      "Si te chocaron en la ruta estas vacaciones y te lastimaste, no firmes lo primero que te ofrezcan.",
-      "A validar · a cámara, quieto"
+      "Ese arreglo lo calculan mirando el auto. Lo que te pasó a vos, el dolor, los días sin trabajar, muchas veces no entra.",
+      "A validar · Explica el problema · placa animada sobre ónix"
      ],
      [
-      "0:18",
+      "0:19",
       "V",
-      "Antes, que alguien mire cuánto vale de verdad tu caso.",
+      "Y si firmás conforme, después es muy difícil volver a reclamar.",
+      "A validar · Explica el problema"
+     ],
+     [
+      "0:24",
+      "V",
+      "Lo que hay que hacer: antes de aceptar, que alguien mire todo lo que te corresponde.",
+      "Muestra la solución · a cámara, quieto"
+     ],
+     [
+      "0:29",
+      "V",
+      "Juntá las fotos, el parte del médico y los recibos de lo que gastaste. Con eso se arma el reclamo completo, no solo el del auto.",
+      "A validar · Explica la solución"
+     ],
+     [
+      "0:38",
+      "V",
+      "Si te chocaron en la ruta estas vacaciones, no firmes lo primero que te ofrezcan.",
       ""
      ]
     ],
     "cierre": "Si te chocaron, comentá CHOQUE o mandanos un mensaje.",
     "hooks": [
-     "Treinta años atendiendo en San Pedro.",
+     "Treinta años atendiendo choques en San Pedro. Y el seguro casi siempre hace lo mismo.",
      "Treinta años viendo cómo trabajan los seguros.",
      "Si te chocaron en la ruta, esto te lo digo después de treinta años."
     ],
     "cierres": [
      "Si te chocaron, comentá CHOQUE o mandanos un mensaje.",
-     "Mandáselo a alguien que sale a la ruta estas vacaciones."
+     "Antes de firmar, comentá CHOQUE o escribinos."
     ],
     "hookIdx": 0,
-    "recomendacion": "grabar esta — tránsito no tuvo un solo reel desde agosto y enero es el mes de las rutas; el formato es el de un guardado de Emanuel (@lenayasociados).",
-    "versiones": []
+    "recomendacion": "grabar A — tránsito no tuvo un solo reel desde agosto y enero es el mes de las rutas; A es el formato de un guardado de Emanuel (@lenayasociados).",
+    "versiones": [
+     {
+      "v": "B",
+      "titulo": "«Es lo que corresponde»: lo que te dice el seguro",
+      "mecanica": "lo que te dicen",
+      "meta": "Duración ≈40 s",
+      "ej": "DbZVitMOjoq",
+      "ejde": "«\"No tengo seguro, no tengo plata, no me vas a sacar nada\"» · @hablandode.derecho (45 mil likes)",
+      "nota": "A cámara, plano medio. Cada frase entre comillas en una caja arriba; abajo, la respuesta.",
+      "lineas": [
+       [
+        "0:00",
+        "P",
+        "«Es lo que corresponde.»",
+        "Hook · la frase en una caja arriba"
+       ],
+       [
+        "0:02",
+        "V",
+        "Si te chocaron y el seguro te dijo esto, esperá antes de firmar.",
+        "Problema"
+       ],
+       [
+        "0:06",
+        "V",
+        "Esa cifra sale de mirar el daño del auto. Tu lesión, los remedios y los días que no trabajaste van aparte.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:14",
+        "P",
+        "«Firmá hoy y mañana cobrás.»",
+        "segunda frase"
+       ],
+       [
+        "0:16",
+        "V",
+        "El apuro es de ellos. Lo que firmás conforme después no se vuelve a abrir.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:22",
+        "V",
+        "Antes de aceptar, pedí la oferta por escrito y que alguien la revise.",
+        "Muestra la solución"
+       ],
+       [
+        "0:27",
+        "V",
+        "Así se ve si la cifra cubre todo lo que te pasó o solo el auto, y se reclama la diferencia.",
+        "A validar · Explica la solución"
+       ]
+      ],
+      "cierre": "Si te dijeron alguna de estas, comentá CHOQUE o mandanos un mensaje antes de firmar.",
+      "hooks": [
+       "«Es lo que corresponde.» ¿Te lo dijo el seguro?",
+       "«Firmá hoy y mañana cobrás.» Esperá.",
+       "Lo que te dice el seguro después de un choque, y lo que no."
+      ],
+      "cierres": [
+       "Si te dijeron alguna de estas, comentá CHOQUE o mandanos un mensaje antes de firmar.",
+       "¿Cuál te dijeron a vos? Comentá CHOQUE o escribinos."
+      ],
+      "hookIdx": 0
+     },
+     {
+      "v": "C",
+      "titulo": "El mensaje del seguro",
+      "mecanica": "chat en pantalla",
+      "meta": "Duración ≈35 s",
+      "ej": "DU5r_mnDkj5",
+      "ejde": "Consultas por WhatsApp · @estudiojuridicoarancibia",
+      "nota": "El chat en pantalla, armado en edición con nombres inventados; el abogado lo lee y explica.",
+      "lineas": [
+       [
+        "0:00",
+        "C",
+        "Seguro: Hola, te ofrecemos este arreglo por el choque. Si estás de acuerdo, firmá y te depositamos esta semana.",
+        "Hook · el chat en pantalla"
+       ],
+       [
+        "0:04",
+        "V",
+        "Si te llegó un mensaje así después de un choque, leé esto antes de contestar.",
+        "Problema"
+       ],
+       [
+        "0:08",
+        "V",
+        "Ese arreglo suele cubrir el auto. Si te lastimaste, eso es otro reclamo y no está en ese número.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:15",
+        "V",
+        "Y «si estás de acuerdo, firmá» quiere decir que después no hay más.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:20",
+        "V",
+        "No contestes «sí» todavía. Guardá el mensaje y pedí el detalle por escrito.",
+        "Muestra la solución"
+       ],
+       [
+        "0:25",
+        "V",
+        "Con el detalle, las fotos y lo que te dijo el médico se ve cuánto vale de verdad tu caso.",
+        "A validar · Explica la solución"
+       ]
+      ],
+      "cierre": "Si te llegó un mensaje así, comentá CHOQUE o mandanos una captura.",
+      "hooks": [
+       "Si te llegó este mensaje después de un choque, no contestes todavía.",
+       "«Firmá y te depositamos esta semana.»",
+       "El mensaje que manda el seguro después de un choque."
+      ],
+      "cierres": [
+       "Si te llegó un mensaje así, comentá CHOQUE o mandanos una captura.",
+       "Guardá el mensaje y escribinos."
+      ],
+      "hookIdx": 0
+     }
+    ]
    },
    {
     "r": "R-23",
     "tipo": "Comentar la noticia · amplio · CONSULTA",
     "titulo": "La noticia, explicada por el penalista",
-    "meta": "Duración ≈30 s · amplio · cierra en CONSULTA",
+    "meta": "Duración ≈40 s · amplio · cierra en CONSULTA",
     "ej": "Dffuchyqcni",
     "ejde": "«Narco créditos» · @dr.abdala.abogado (2,7 M, 15,5 mil compartidos, orgánico)",
     "nota": "Sentado, plano cerrado, una palabra gigante arriba con el tema de la noticia. Habla como si se lo contara a un amigo. Solo casos públicos.",
@@ -152,31 +370,37 @@ window.GUIONES = {
       "0:00",
       "V",
       "¿Viste lo de …? Te explico qué puede pasar ahora.",
-      "Arranque · en pantalla, gigante: la palabra de la noticia · la noticia la elige el penalista"
+      "Hook · en pantalla, gigante: la palabra de la noticia"
      ],
      [
       "0:04",
       "V",
       "Lo que pasó, en una frase.",
-      ""
+      "Problema"
      ],
      [
       "0:08",
       "V",
-      "Qué es eso para la ley, en palabras de la calle.",
-      "A validar"
+      "Qué es eso para la ley, en palabras de la calle, y por qué es grave.",
+      "A validar · Explica el problema"
      ],
      [
-      "0:14",
+      "0:16",
       "V",
-      "Qué viene ahora en el caso, sin dar nombres de culpables.",
-      "A validar"
+      "Qué se hace en un caso así: denuncia, abogado, qué no tocar.",
+      "A validar · Muestra la solución"
      ],
      [
-      "0:20",
+      "0:23",
       "V",
-      "Y lo que tenés que saber vos si alguna vez te pasa algo parecido.",
-      "A validar"
+      "Por qué ese paso importa y qué pasa si no se hace.",
+      "A validar · Explica la solución"
+     ],
+     [
+      "0:30",
+      "V",
+      "Si alguna vez te pasa algo parecido, eso es lo primero.",
+      ""
      ]
     ],
     "cierre": "Si tenés una duda, comentá CONSULTA o mandanos un mensaje.",
@@ -190,74 +414,302 @@ window.GUIONES = {
      "Mandáselo a alguien que está hablando de esto."
     ],
     "hookIdx": 0,
-    "recomendacion": "grabar esta — es la única cuenta del nicho con orgánico enorme (@dr.abdala.abogado, 2,7 M y 15,5 mil compartidos) y es penal: la materia del estudio que todavía no tuvo un reel.",
-    "versiones": []
+    "recomendacion": "grabar A — es la única cuenta del nicho con orgánico enorme (@dr.abdala.abogado, 2,7 M y 15,5 mil compartidos) y es penal, la materia del estudio que todavía no tuvo un reel. La noticia la elige el penalista la semana que se graba: solo casos públicos, sin nombrar culpables.",
+    "versiones": [
+     {
+      "v": "B",
+      "titulo": "¿Qué hacés si te pasa lo de la noticia?",
+      "mecanica": "pregunta en placa",
+      "meta": "Duración ≈35 s",
+      "ej": "De7zcEUIAs5",
+      "ejde": "«¿Quién cobra la indemnización cuando fallece el trabajador?» · @derechosart (128 mil, 13 veces su normal)",
+      "nota": "La pregunta escrita grande desde el primer cuadro; el abogado contesta de frente, plano cerrado.",
+      "lineas": [
+       [
+        "0:00",
+        "P",
+        "¿QUÉ HACÉS SI TE PASA ESTO?",
+        "Hook · la pregunta grande desde el primer cuadro, con la palabra de la noticia"
+       ],
+       [
+        "0:03",
+        "V",
+        "Esta semana todos hablan de …. Pero lo que importa es qué harías vos.",
+        "Problema"
+       ],
+       [
+        "0:08",
+        "V",
+        "Lo que la mayoría hace mal en un caso así, y por qué después complica todo.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:16",
+        "V",
+        "Lo que hay que hacer, en orden.",
+        "A validar · Muestra la solución"
+       ],
+       [
+        "0:24",
+        "V",
+        "Por qué ese orden: qué se cuida con cada paso.",
+        "A validar · Explica la solución"
+       ]
+      ],
+      "cierre": "Si te pasó algo así, comentá CONSULTA o mandanos un mensaje.",
+      "hooks": [
+       "¿Qué hacés si te pasa lo de …?",
+       "Lo de … le puede pasar a cualquiera. Esto es lo que hacés.",
+       "Esta semana todos hablan de …. Lo que importa es esto."
+      ],
+      "cierres": [
+       "Si te pasó algo así, comentá CONSULTA o mandanos un mensaje.",
+       "Mandáselo a alguien que lo necesite."
+      ],
+      "hookIdx": 0
+     },
+     {
+      "v": "C",
+      "titulo": "¿Es verdad lo que dicen de la noticia?",
+      "mecanica": "¿es verdad?",
+      "meta": "Duración ≈35 s",
+      "ej": "DfDWRLStGwO",
+      "ejde": "«¿Ya no hay multas con la Ley Bases?» · @ani.petratti.abogada",
+      "nota": "Sentado a una mesa con el celular en la mano, como si leyera la pregunta. La pregunta en una caja en el primer cuadro; papeles de b-roll a la mitad.",
+      "lineas": [
+       [
+        "0:00",
+        "P",
+        "¿Es verdad que …?",
+        "Hook · la frase que circula, en una caja"
+       ],
+       [
+        "0:03",
+        "V",
+        "Es lo que más se repite esta semana con lo de ….",
+        "Problema · con el celular en la mano"
+       ],
+       [
+        "0:07",
+        "V",
+        "Qué parte es cierta y qué parte no, y por qué se confunde.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:15",
+        "V",
+        "Lo que dice la ley de verdad, en una frase.",
+        "A validar · Muestra la solución"
+       ],
+       [
+        "0:21",
+        "V",
+        "Qué quiere decir eso para vos, en la vida de todos los días.",
+        "A validar · Explica la solución"
+       ]
+      ],
+      "cierre": "Si tenés una duda, comentá CONSULTA o mandanos un mensaje.",
+      "hooks": [
+       "¿Es verdad que …?",
+       "Lo que se dice de … no es tan así.",
+       "Esto se repite mucho esta semana. Y está mal."
+      ],
+      "cierres": [
+       "Si tenés una duda, comentá CONSULTA o mandanos un mensaje.",
+       "Mandáselo al que lo compartió."
+      ],
+      "hookIdx": 0
+     }
+    ]
    },
    {
     "r": "R-24",
     "tipo": "El equipo que avanza · amplio · CONSULTA",
-    "titulo": "Lo que escuchamos en la primera consulta",
-    "meta": "Duración ≈22 s · amplio · cierra en CONSULTA",
+    "titulo": "«Fue mi culpa, ¿igual puedo reclamar?»",
+    "meta": "Duración ≈35 s · amplio · cierra en CONSULTA",
     "ej": "DW4o-vNBAWQ",
     "ejde": "El equipo y lo que le dicen los clientes · @g21.agency (97,6 mil, 75 veces su normal)",
     "nota": "Los cuatro caminan hacia la cámara fija (trípode) por una vereda de San Pedro, paso firme, sin correr. Las frases entran arriba entre comillas. Cuatro pasadas.",
     "lineas": [
      [
       "0:00",
-      "B",
-      "Los cuatro caminan hacia la cámara por una vereda de San Pedro.",
-      "Arranque · en pantalla: LO QUE ESCUCHAMOS EN LA PRIMERA CONSULTA"
+      "P",
+      "«Fue mi culpa, ¿igual puedo reclamar?»",
+      "Hook · los cuatro caminan hacia la cámara por una vereda de San Pedro · la frase arriba"
      ],
      [
       "0:03",
-      "P",
-      "«Fue mi culpa, ¿igual puedo reclamar?»",
-      "las frases las pasan los abogados: estas son ejemplo"
+      "V",
+      "Es lo que más escuchamos en la primera consulta.",
+      "Problema · habla el que va adelante"
      ],
      [
-      "0:06",
-      "P",
-      "«Firmé, pero no sé bien qué.»",
-      ""
+      "0:07",
+      "V",
+      "Mucha gente no consulta porque cree que, si tuvo algo de culpa, no le corresponde nada.",
+      "Explica el problema"
      ],
      [
-      "0:09",
-      "P",
-      "«Me dijeron que ya no hay nada que hacer.»",
-      ""
-     ],
-     [
-      "0:12",
-      "P",
-      "«Pensé que no valía la pena consultar.»",
-      ""
-     ],
-     [
-      "0:15",
-      "B",
-      "Con cada frase no se va nadie: siguen llegando, hasta quedar los cuatro en primer plano.",
-      ""
+      "0:13",
+      "V",
+      "Y no siempre es así: la culpa casi nunca es toda de uno solo.",
+      "A validar · Explica el problema"
      ],
      [
       "0:18",
-      "P",
-      "Lo escuchamos todos los días. Contanos el tuyo.",
-      ""
+      "V",
+      "Antes de darlo por perdido, contanos qué pasó.",
+      "Muestra la solución · llegan los cuatro al primer plano"
+     ],
+     [
+      "0:22",
+      "V",
+      "Se mira cómo fue, quién tenía qué responsabilidad, y recién ahí se sabe si hay algo para reclamar.",
+      "A validar · Explica la solución"
      ]
     ],
     "cierre": "Comentá CONSULTA o mandanos un mensaje.",
     "hooks": [
-     "Lo que escuchamos en la primera consulta.",
      "«Fue mi culpa, ¿igual puedo reclamar?»",
-     "Las frases que más escuchamos en el estudio."
+     "Lo que más escuchamos en la primera consulta.",
+     "Antes de darlo por perdido, escuchá esto."
     ],
     "cierres": [
      "Comentá CONSULTA o mandanos un mensaje.",
-     "¿Cuál dijiste vos? Comentá CONSULTA o escribinos."
+     "¿Te pasó? Comentá CONSULTA o escribinos."
     ],
     "hookIdx": 0,
-    "recomendacion": "grabar esta — la referencia sacó 75 veces su normal, y repite a los cuatro que se presentaron en R-21.",
-    "versiones": []
+    "recomendacion": "grabar A — la referencia de A sacó 75 veces su normal y repite a los cuatro que se presentaron en R-21; la frase es la duda que más frena a la gente antes de consultar.",
+    "versiones": [
+     {
+      "v": "B",
+      "titulo": "Contestando: «fue mi culpa, ¿puedo reclamar?»",
+      "mecanica": "contestando un comentario",
+      "meta": "Duración ≈35 s",
+      "ej": "DaTxtkvuAlz",
+      "ejde": "Contestando un comentario · @nahuelaltieri",
+      "nota": "El comentario en pantalla al principio; el abogado lo lee y contesta de frente.",
+      "lineas": [
+       [
+        "0:00",
+        "P",
+        "Comentario: «Me caí en el trabajo, pero fue mi culpa por no mirar. ¿Puedo reclamar algo?»",
+        "Hook · la burbuja del comentario"
+       ],
+       [
+        "0:04",
+        "V",
+        "Te contesto, porque esta duda la tiene mucha gente.",
+        "Problema"
+       ],
+       [
+        "0:07",
+        "V",
+        "Un accidente en el trabajo no se mira por quién se distrajo. Lo cubre la ART igual.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:13",
+        "V",
+        "Pensar que fue tu culpa hace que muchos no lo denuncien, y ahí sí se complica.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:19",
+        "V",
+        "Avisá en el trabajo, pedí que hagan la denuncia a la ART y guardá todo lo que te den.",
+        "A validar · Muestra la solución"
+       ],
+       [
+        "0:25",
+        "V",
+        "Con la denuncia hecha te atienden, te cubren los días y, si queda alguna secuela, se reclama.",
+        "A validar · Explica la solución"
+       ]
+      ],
+      "cierre": "Si te pasó, comentá ART o mandanos un mensaje.",
+      "hooks": [
+       "«Fue mi culpa, ¿puedo reclamar?» Te contesto.",
+       "Te caíste en el trabajo por distraído. Escuchá esto.",
+       "Esta duda hace que mucha gente no reclame."
+      ],
+      "cierres": [
+       "Si te pasó, comentá ART o mandanos un mensaje.",
+       "Mandáselo a un compañero que se lastimó."
+      ],
+      "hookIdx": 0
+     },
+     {
+      "v": "C",
+      "titulo": "¿Y si tuve algo de culpa en el choque?",
+      "mecanica": "cadena de repreguntas",
+      "meta": "Duración ≈30 s",
+      "ej": "Dez56Kxx_Rf",
+      "ejde": "«¿Lo puedo sancionar?» · @ani.petratti.abogada",
+      "nota": "Sentado, plano medio. La primera pregunta en una caja arriba; las repreguntas en off, cortas. Respuestas de una o dos frases.",
+      "lineas": [
+       [
+        "0:00",
+        "P",
+        "¿Y SI TUVE ALGO DE CULPA EN EL CHOQUE?",
+        "Hook · la pregunta en una caja arriba"
+       ],
+       [
+        "0:03",
+        "V",
+        "Mucha gente no reclama por eso.",
+        "Problema"
+       ],
+       [
+        "0:05",
+        "E",
+        "¿Pero si yo también venía rápido?",
+        ""
+       ],
+       [
+        "0:07",
+        "V",
+        "Puede pasar que la culpa sea compartida. Eso no quiere decir que no te corresponda nada.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:13",
+        "E",
+        "¿Y quién decide cuánto?",
+        ""
+       ],
+       [
+        "0:14",
+        "V",
+        "Se mira cómo fue el choque: las fotos, el lugar, los testigos.",
+        "A validar · Muestra la solución"
+       ],
+       [
+        "0:19",
+        "E",
+        "¿Y entonces?",
+        ""
+       ],
+       [
+        "0:20",
+        "V",
+        "Según cuánto tuvo cada uno, se reparte lo que se reclama. Por eso no hay que darlo por perdido.",
+        "A validar · Explica la solución"
+       ]
+      ],
+      "cierre": "Si te pasó, comentá CHOQUE o mandanos un mensaje.",
+      "hooks": [
+       "¿Y si tuve algo de culpa en el choque?",
+       "Tener algo de culpa no quiere decir que no te corresponda nada.",
+       "Mucha gente no reclama por esto."
+      ],
+      "cierres": [
+       "Si te pasó, comentá CHOQUE o mandanos un mensaje.",
+       "Mandáselo a alguien que chocó y no reclamó."
+      ],
+      "hookIdx": 0
+     }
+    ]
    },
    {
     "r": "B-G3",

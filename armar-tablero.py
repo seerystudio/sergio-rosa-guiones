@@ -581,6 +581,8 @@ F.update({
             'Los cuatro en el mismo banco, delante de la misma pared, luz cálida de costado y dos cámaras. Cada uno lo dice dos o tres veces con sus palabras; se usa la mejor. No leen nada.'),
  'inst': ('trayectoria con texto gigante', 'DYVjlxvAHcm', '«50 años defendiendo víctimas de accidentes» · @lenayasociados (guardado de Emanuel)',
           'Entra por la puerta del estudio caminando hacia cámara; la trayectoria en tipografía enorme encima. Placa animada sobre ónix a la mitad. El final, a cámara y quieto.'),
+ 'serie': ('serie: uno por video', 'DY2tIKVS2Vb', '«What do you do? Staff Edition» · @yourstrulyhotel (una persona por episodio)',
+           'Cada uno sentado en un sillón con la oficina atrás, luz cálida de costado, mirando un poco al costado de cámara. Entre frase y frase, tomas de esa persona trabajando: en el escritorio, con un expediente, atendiendo, entrando al estudio. Título grande en serif al principio; subtítulos en mayúsculas al medio. Sin preguntas: habla solo.'),
  'noticia': ('comentar la noticia', 'Dffuchyqcni', '«Narco créditos» · @dr.abdala.abogado (2,7 M, 15,5 mil compartidos, orgánico)',
              'Sentado, plano cerrado, una palabra gigante arriba con el tema de la noticia. Habla como si se lo contara a un amigo. Solo casos públicos.'),
  'avanzan': ('el equipo que avanza', 'DW4o-vNBAWQ', 'El equipo y lo que le dicen los clientes · @g21.agency (97,6 mil, 75 veces su normal)',
@@ -599,45 +601,122 @@ T.append(tema('R-21', 'El equipo detrás de Sergio Rosa y Asociados', 'amplio', 
     L('0:47', 'P', 'Plano grupal + lockup · San Pedro · Baradero · Capital · 3329 39-1831')],
     'Comentá CONSULTA o mandanos un mensaje.',
     ['El equipo detrás de Sergio Rosa y Asociados.', 'Si venís al estudio, te atiende uno de estos cuatro.', 'Cuatro abogados, treinta años en San Pedro.'],
-    ['Comentá CONSULTA o mandanos un mensaje.', '¿Tenés una duda? Comentá CONSULTA o escribinos.'], 'Duración ≈50 s')]))
+    ['Comentá CONSULTA o mandanos un mensaje.', '¿Tenés una duda? Comentá CONSULTA o escribinos.'], 'Duración ≈50 s'),
+  ver('B', 'serie', '¿Qué hacés? · Edición equipo (uno por video)', [
+    L('0:00', 'P', '¿QUÉ HACÉS? / Edición equipo', 'Arranque · título grande en serif sobre la persona sentada'),
+    L('0:04', 'V', 'Soy … y soy abogada (o abogado) en Sergio Rosa y Asociados.', 'Placa con nombre y cargo · cada episodio, uno de los cuatro'),
+    L('0:09', 'B', 'Toma de la persona en su escritorio, con un expediente.'),
+    L('0:11', 'V', 'Lo que hago todos los días es…', 'con sus palabras'),
+    L('0:17', 'V', 'Estoy en el estudio desde… y antes…', 'con sus palabras'),
+    L('0:22', 'B', 'Toma atendiendo a alguien (de espaldas, sin cara del cliente) o entrando por la puerta de Pellegrini.'),
+    L('0:25', 'V', 'Lo que más me gusta es…', 'algo concreto y propio'),
+    L('0:32', 'V', 'Y a veces es difícil, porque…', 'opcional, como en la referencia: le da verdad'),
+    L('0:37', 'B', 'La fachada del estudio.'),
+    L('0:40', 'P', 'La próxima: conocé a … · Comentá CONSULTA o mandanos un mensaje', 'cierre de cada episodio')],
+    'Comentá CONSULTA o mandanos un mensaje.',
+    ['¿Qué hacés? Edición equipo.', 'Hoy te presentamos a una de las personas que te atiende en el estudio.', 'Detrás de cada consulta hay alguien. Hoy, …'],
+    ['Comentá CONSULTA o mandanos un mensaje.', 'La próxima semana, otro del equipo. Comentá CONSULTA o escribinos.'], 'Duración ≈45 s por episodio · 4 episodios')]))
 
-T.append(tema('R-22', 'Treinta años viendo cómo trabajan los seguros', 'Carlos', 'CHOQUE', 'esta',
-  'tránsito no tuvo un solo reel desde agosto y enero es el mes de las rutas; el formato es el de un guardado de Emanuel (@lenayasociados).', [
+T.append(tema('R-22', 'Treinta años viendo cómo trabajan los seguros', 'Carlos', 'CHOQUE', 'A',
+  'tránsito no tuvo un solo reel desde agosto y enero es el mes de las rutas; A es el formato de un guardado de Emanuel (@lenayasociados).', [
   ver('A', 'inst', 'Treinta años viendo cómo trabajan los seguros', [
-    L('0:00', 'V', 'Treinta años atendiendo en San Pedro.', 'Arranque · entra por la puerta del estudio · en pantalla: 30 AÑOS'),
-    L('0:03', 'V', 'Y en todo este tiempo vimos cómo trabajan los seguros después de un choque.', 'en pantalla: CÓMO TRABAJAN LOS SEGUROS'),
-    L('0:07', 'P', 'Qué te ofrecen · cuándo te lo ofrecen · por qué te apuran a firmar', 'placa animada sobre ónix'),
-    L('0:12', 'V', 'Si te chocaron en la ruta estas vacaciones y te lastimaste, no firmes lo primero que te ofrezcan.', AV + ' · a cámara, quieto'),
-    L('0:18', 'V', 'Antes, que alguien mire cuánto vale de verdad tu caso.')],
+    L('0:00', 'V', 'Treinta años atendiendo choques en San Pedro. Y el seguro casi siempre hace lo mismo.', 'Hook · entra por la puerta · en pantalla: 30 AÑOS'),
+    L('0:05', 'V', 'Después de un choque, el seguro del otro te llama rápido y te ofrece un arreglo.', 'Problema'),
+    L('0:10', 'V', 'Ese arreglo lo calculan mirando el auto. Lo que te pasó a vos, el dolor, los días sin trabajar, muchas veces no entra.', AV + ' · Explica el problema · placa animada sobre ónix'),
+    L('0:19', 'V', 'Y si firmás conforme, después es muy difícil volver a reclamar.', AV + ' · Explica el problema'),
+    L('0:24', 'V', 'Lo que hay que hacer: antes de aceptar, que alguien mire todo lo que te corresponde.', 'Muestra la solución · a cámara, quieto'),
+    L('0:29', 'V', 'Juntá las fotos, el parte del médico y los recibos de lo que gastaste. Con eso se arma el reclamo completo, no solo el del auto.', AV + ' · Explica la solución'),
+    L('0:38', 'V', 'Si te chocaron en la ruta estas vacaciones, no firmes lo primero que te ofrezcan.')],
     'Si te chocaron, comentá CHOQUE o mandanos un mensaje.',
-    ['Treinta años atendiendo en San Pedro.', 'Treinta años viendo cómo trabajan los seguros.', 'Si te chocaron en la ruta, esto te lo digo después de treinta años.'],
-    ['Si te chocaron, comentá CHOQUE o mandanos un mensaje.', 'Mandáselo a alguien que sale a la ruta estas vacaciones.'], 'Duración ≈25 s')]))
+    ['Treinta años atendiendo choques en San Pedro. Y el seguro casi siempre hace lo mismo.', 'Treinta años viendo cómo trabajan los seguros.', 'Si te chocaron en la ruta, esto te lo digo después de treinta años.'],
+    ['Si te chocaron, comentá CHOQUE o mandanos un mensaje.', 'Antes de firmar, comentá CHOQUE o escribinos.'], 'Duración ≈45 s'),
+  ver('B', 'frases', '«Es lo que corresponde»: lo que te dice el seguro', [
+    L('0:00', 'P', '«Es lo que corresponde.»', 'Hook · la frase en una caja arriba'),
+    L('0:02', 'V', 'Si te chocaron y el seguro te dijo esto, esperá antes de firmar.', 'Problema'),
+    L('0:06', 'V', 'Esa cifra sale de mirar el daño del auto. Tu lesión, los remedios y los días que no trabajaste van aparte.', AV + ' · Explica el problema'),
+    L('0:14', 'P', '«Firmá hoy y mañana cobrás.»', 'segunda frase'),
+    L('0:16', 'V', 'El apuro es de ellos. Lo que firmás conforme después no se vuelve a abrir.', AV + ' · Explica el problema'),
+    L('0:22', 'V', 'Antes de aceptar, pedí la oferta por escrito y que alguien la revise.', 'Muestra la solución'),
+    L('0:27', 'V', 'Así se ve si la cifra cubre todo lo que te pasó o solo el auto, y se reclama la diferencia.', AV + ' · Explica la solución')],
+    'Si te dijeron alguna de estas, comentá CHOQUE o mandanos un mensaje antes de firmar.',
+    ['«Es lo que corresponde.» ¿Te lo dijo el seguro?', '«Firmá hoy y mañana cobrás.» Esperá.', 'Lo que te dice el seguro después de un choque, y lo que no.'],
+    ['Si te dijeron alguna de estas, comentá CHOQUE o mandanos un mensaje antes de firmar.', '¿Cuál te dijeron a vos? Comentá CHOQUE o escribinos.'], 'Duración ≈40 s'),
+  ver('C', 'chat', 'El mensaje del seguro', [
+    L('0:00', 'C', 'Seguro: Hola, te ofrecemos este arreglo por el choque. Si estás de acuerdo, firmá y te depositamos esta semana.', 'Hook · el chat en pantalla'),
+    L('0:04', 'V', 'Si te llegó un mensaje así después de un choque, leé esto antes de contestar.', 'Problema'),
+    L('0:08', 'V', 'Ese arreglo suele cubrir el auto. Si te lastimaste, eso es otro reclamo y no está en ese número.', AV + ' · Explica el problema'),
+    L('0:15', 'V', 'Y «si estás de acuerdo, firmá» quiere decir que después no hay más.', AV + ' · Explica el problema'),
+    L('0:20', 'V', 'No contestes «sí» todavía. Guardá el mensaje y pedí el detalle por escrito.', 'Muestra la solución'),
+    L('0:25', 'V', 'Con el detalle, las fotos y lo que te dijo el médico se ve cuánto vale de verdad tu caso.', AV + ' · Explica la solución')],
+    'Si te llegó un mensaje así, comentá CHOQUE o mandanos una captura.',
+    ['Si te llegó este mensaje después de un choque, no contestes todavía.', '«Firmá y te depositamos esta semana.»', 'El mensaje que manda el seguro después de un choque.'],
+    ['Si te llegó un mensaje así, comentá CHOQUE o mandanos una captura.', 'Guardá el mensaje y escribinos.'], 'Duración ≈35 s')]))
 
-T.append(tema('R-23', 'La noticia, explicada por el penalista', 'amplio', 'CONSULTA', 'esta',
-  'es la única cuenta del nicho con orgánico enorme (@dr.abdala.abogado, 2,7 M y 15,5 mil compartidos) y es penal: la materia del estudio que todavía no tuvo un reel.', [
+T.append(tema('R-23', 'La noticia, explicada por el penalista', 'amplio', 'CONSULTA', 'A',
+  'es la única cuenta del nicho con orgánico enorme (@dr.abdala.abogado, 2,7 M y 15,5 mil compartidos) y es penal, la materia del estudio que todavía no tuvo un reel. La noticia la elige el penalista la semana que se graba: solo casos públicos, sin nombrar culpables.', [
   ver('A', 'noticia', 'La noticia, explicada por el penalista', [
-    L('0:00', 'V', '¿Viste lo de …? Te explico qué puede pasar ahora.', 'Arranque · en pantalla, gigante: la palabra de la noticia · la noticia la elige el penalista'),
-    L('0:04', 'V', 'Lo que pasó, en una frase.'),
-    L('0:08', 'V', 'Qué es eso para la ley, en palabras de la calle.', AV),
-    L('0:14', 'V', 'Qué viene ahora en el caso, sin dar nombres de culpables.', AV),
-    L('0:20', 'V', 'Y lo que tenés que saber vos si alguna vez te pasa algo parecido.', AV)],
+    L('0:00', 'V', '¿Viste lo de …? Te explico qué puede pasar ahora.', 'Hook · en pantalla, gigante: la palabra de la noticia'),
+    L('0:04', 'V', 'Lo que pasó, en una frase.', 'Problema'),
+    L('0:08', 'V', 'Qué es eso para la ley, en palabras de la calle, y por qué es grave.', AV + ' · Explica el problema'),
+    L('0:16', 'V', 'Qué se hace en un caso así: denuncia, abogado, qué no tocar.', AV + ' · Muestra la solución'),
+    L('0:23', 'V', 'Por qué ese paso importa y qué pasa si no se hace.', AV + ' · Explica la solución'),
+    L('0:30', 'V', 'Si alguna vez te pasa algo parecido, eso es lo primero.')],
     'Si tenés una duda, comentá CONSULTA o mandanos un mensaje.',
     ['¿Viste lo de …? Te explico qué puede pasar ahora.', 'Todos hablan de …. Esto es lo que nadie explica.', 'Lo de … no es tan simple. Te cuento.'],
-    ['Si tenés una duda, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo a alguien que está hablando de esto.'], 'Duración ≈30 s')]))
+    ['Si tenés una duda, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo a alguien que está hablando de esto.'], 'Duración ≈40 s'),
+  ver('B', 'placa', '¿Qué hacés si te pasa lo de la noticia?', [
+    L('0:00', 'P', '¿QUÉ HACÉS SI TE PASA ESTO?', 'Hook · la pregunta grande desde el primer cuadro, con la palabra de la noticia'),
+    L('0:03', 'V', 'Esta semana todos hablan de …. Pero lo que importa es qué harías vos.', 'Problema'),
+    L('0:08', 'V', 'Lo que la mayoría hace mal en un caso así, y por qué después complica todo.', AV + ' · Explica el problema'),
+    L('0:16', 'V', 'Lo que hay que hacer, en orden.', AV + ' · Muestra la solución'),
+    L('0:24', 'V', 'Por qué ese orden: qué se cuida con cada paso.', AV + ' · Explica la solución')],
+    'Si te pasó algo así, comentá CONSULTA o mandanos un mensaje.',
+    ['¿Qué hacés si te pasa lo de …?', 'Lo de … le puede pasar a cualquiera. Esto es lo que hacés.', 'Esta semana todos hablan de …. Lo que importa es esto.'],
+    ['Si te pasó algo así, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo a alguien que lo necesite.'], 'Duración ≈35 s'),
+  ver('C', 'esverdad', '¿Es verdad lo que dicen de la noticia?', [
+    L('0:00', 'P', '¿Es verdad que …?', 'Hook · la frase que circula, en una caja'),
+    L('0:03', 'V', 'Es lo que más se repite esta semana con lo de ….', 'Problema · con el celular en la mano'),
+    L('0:07', 'V', 'Qué parte es cierta y qué parte no, y por qué se confunde.', AV + ' · Explica el problema'),
+    L('0:15', 'V', 'Lo que dice la ley de verdad, en una frase.', AV + ' · Muestra la solución'),
+    L('0:21', 'V', 'Qué quiere decir eso para vos, en la vida de todos los días.', AV + ' · Explica la solución')],
+    'Si tenés una duda, comentá CONSULTA o mandanos un mensaje.',
+    ['¿Es verdad que …?', 'Lo que se dice de … no es tan así.', 'Esto se repite mucho esta semana. Y está mal.'],
+    ['Si tenés una duda, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo al que lo compartió.'], 'Duración ≈35 s')]))
 
-T.append(tema('R-24', 'Lo que escuchamos en la primera consulta', 'amplio', 'CONSULTA', 'esta',
-  'la referencia sacó 75 veces su normal, y repite a los cuatro que se presentaron en R-21.', [
-  ver('A', 'avanzan', 'Lo que escuchamos en la primera consulta', [
-    L('0:00', 'B', 'Los cuatro caminan hacia la cámara por una vereda de San Pedro.', 'Arranque · en pantalla: LO QUE ESCUCHAMOS EN LA PRIMERA CONSULTA'),
-    L('0:03', 'P', '«Fue mi culpa, ¿igual puedo reclamar?»', 'las frases las pasan los abogados: estas son ejemplo'),
-    L('0:06', 'P', '«Firmé, pero no sé bien qué.»'),
-    L('0:09', 'P', '«Me dijeron que ya no hay nada que hacer.»'),
-    L('0:12', 'P', '«Pensé que no valía la pena consultar.»'),
-    L('0:15', 'B', 'Con cada frase no se va nadie: siguen llegando, hasta quedar los cuatro en primer plano.'),
-    L('0:18', 'P', 'Lo escuchamos todos los días. Contanos el tuyo.')],
+T.append(tema('R-24', '«Fue mi culpa, ¿igual puedo reclamar?»', 'amplio', 'CONSULTA', 'A',
+  'la referencia de A sacó 75 veces su normal y repite a los cuatro que se presentaron en R-21; la frase es la duda que más frena a la gente antes de consultar.', [
+  ver('A', 'avanzan', '«Fue mi culpa, ¿igual puedo reclamar?»', [
+    L('0:00', 'P', '«Fue mi culpa, ¿igual puedo reclamar?»', 'Hook · los cuatro caminan hacia la cámara por una vereda de San Pedro · la frase arriba'),
+    L('0:03', 'V', 'Es lo que más escuchamos en la primera consulta.', 'Problema · habla el que va adelante'),
+    L('0:07', 'V', 'Mucha gente no consulta porque cree que, si tuvo algo de culpa, no le corresponde nada.', 'Explica el problema'),
+    L('0:13', 'V', 'Y no siempre es así: la culpa casi nunca es toda de uno solo.', AV + ' · Explica el problema'),
+    L('0:18', 'V', 'Antes de darlo por perdido, contanos qué pasó.', 'Muestra la solución · llegan los cuatro al primer plano'),
+    L('0:22', 'V', 'Se mira cómo fue, quién tenía qué responsabilidad, y recién ahí se sabe si hay algo para reclamar.', AV + ' · Explica la solución')],
     'Comentá CONSULTA o mandanos un mensaje.',
-    ['Lo que escuchamos en la primera consulta.', '«Fue mi culpa, ¿igual puedo reclamar?»', 'Las frases que más escuchamos en el estudio.'],
-    ['Comentá CONSULTA o mandanos un mensaje.', '¿Cuál dijiste vos? Comentá CONSULTA o escribinos.'], 'Duración ≈22 s')]))
+    ['«Fue mi culpa, ¿igual puedo reclamar?»', 'Lo que más escuchamos en la primera consulta.', 'Antes de darlo por perdido, escuchá esto.'],
+    ['Comentá CONSULTA o mandanos un mensaje.', '¿Te pasó? Comentá CONSULTA o escribinos.'], 'Duración ≈35 s'),
+  ver('B', 'coment', 'Contestando: «fue mi culpa, ¿puedo reclamar?»', [
+    L('0:00', 'P', 'Comentario: «Me caí en el trabajo, pero fue mi culpa por no mirar. ¿Puedo reclamar algo?»', 'Hook · la burbuja del comentario'),
+    L('0:04', 'V', 'Te contesto, porque esta duda la tiene mucha gente.', 'Problema'),
+    L('0:07', 'V', 'Un accidente en el trabajo no se mira por quién se distrajo. Lo cubre la ART igual.', AV + ' · Explica el problema'),
+    L('0:13', 'V', 'Pensar que fue tu culpa hace que muchos no lo denuncien, y ahí sí se complica.', AV + ' · Explica el problema'),
+    L('0:19', 'V', 'Avisá en el trabajo, pedí que hagan la denuncia a la ART y guardá todo lo que te den.', AV + ' · Muestra la solución'),
+    L('0:25', 'V', 'Con la denuncia hecha te atienden, te cubren los días y, si queda alguna secuela, se reclama.', AV + ' · Explica la solución')],
+    'Si te pasó, comentá ART o mandanos un mensaje.',
+    ['«Fue mi culpa, ¿puedo reclamar?» Te contesto.', 'Te caíste en el trabajo por distraído. Escuchá esto.', 'Esta duda hace que mucha gente no reclame.'],
+    ['Si te pasó, comentá ART o mandanos un mensaje.', 'Mandáselo a un compañero que se lastimó.'], 'Duración ≈35 s'),
+  ver('C', 'cadena', '¿Y si tuve algo de culpa en el choque?', [
+    L('0:00', 'P', '¿Y SI TUVE ALGO DE CULPA EN EL CHOQUE?', 'Hook · la pregunta en una caja arriba'),
+    L('0:03', 'V', 'Mucha gente no reclama por eso.', 'Problema'),
+    L('0:05', 'E', '¿Pero si yo también venía rápido?'),
+    L('0:07', 'V', 'Puede pasar que la culpa sea compartida. Eso no quiere decir que no te corresponda nada.', AV + ' · Explica el problema'),
+    L('0:13', 'E', '¿Y quién decide cuánto?'),
+    L('0:14', 'V', 'Se mira cómo fue el choque: las fotos, el lugar, los testigos.', AV + ' · Muestra la solución'),
+    L('0:19', 'E', '¿Y entonces?'),
+    L('0:20', 'V', 'Según cuánto tuvo cada uno, se reparte lo que se reclama. Por eso no hay que darlo por perdido.', AV + ' · Explica la solución')],
+    'Si te pasó, comentá CHOQUE o mandanos un mensaje.',
+    ['¿Y si tuve algo de culpa en el choque?', 'Tener algo de culpa no quiere decir que no te corresponda nada.', 'Mucha gente no reclama por esto.'],
+    ['Si te pasó, comentá CHOQUE o mandanos un mensaje.', 'Mandáselo a alguien que chocó y no reclamó.'], 'Duración ≈30 s')]))
 
 POR_TEMA = {t['r']: t for t in T}
 
@@ -812,7 +891,7 @@ D = {
   'intro': [
     'Actualizado el 11-12. Arriba, «Para grabar ahora»: el video del equipo, en el que cada uno se presenta, y tres más para las semanas que siguen. Uno por semana.',
     'Abajo, «Hechos»: los siete que ya se publicaron, con sus números.',
-    'Cada guion tiene a la derecha el video que lo inspiró.',
+    'Cada guion tiene a la derecha el video que lo inspiró. Tocá las letras A, B o C para cambiar de formato. Todos siguen el mismo orden: gancho, el problema, por qué pasa, la solución, cómo se hace y el cierre.',
     'Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.',
     'Lo marcado «A validar» lo tiene que confirmar Sergio antes de publicar. Ninguno lleva cifras ni artículos de ley.',
   ],
