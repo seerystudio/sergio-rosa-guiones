@@ -1,4 +1,4 @@
-"""Arma guiones.js del tablero de Sergio Rosa (noviembre-diciembre 2026) con el molde de solmi-guiones.
+"""Arma guiones.js del tablero de Sergio Rosa (noviembre-diciembre 2026) con el molde de los tableros de guiones.
 
     py armar-tablero.py
 
