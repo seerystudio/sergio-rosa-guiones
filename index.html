@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Guiones · Sergio Rosa y Asociados</title>
-<meta name="description" content="Guiones de Sergio Rosa y Asociados: trece temas en tres formatos, uno por semana, con su reel de referencia.">
+<meta name="description" content="Guiones de Sergio Rosa y Asociados: uno por semana, con su reel de referencia.">
 <meta name="robots" content="noindex">
 <style>
 @font-face{font-family:'General Sans';src:url(assets/generalsans-400.woff2) format('woff2');font-weight:400;font-display:swap}
@@ -485,7 +485,7 @@ body.list .piez{width:auto}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="alerta" id="alerta" hidden>Este navegador no está guardando lo que escribís (puede ser una ventana privada). Antes de cerrar, tocá «Enviar» o bajate un respaldo.</div>
 
-<script src="guiones.js?v=2026-12-11a"></script>
+<script src="guiones.js?v=2026-12-11b"></script>
 <script>
 const D = window.GUIONES;
 const $ = s => document.querySelector(s);
@@ -571,7 +571,7 @@ let resp = store.get('sr2-resp', {});
    si después el guion cambia en guiones.js, la edición vieja no pisa la versión nueva. */
 let ed = store.get('sr2-ed', {});
 let ver = store.get('sr2-ver', {}); /* versión elegida de cada reel: A, B o C */
-let hecho = store.get('sr2-hecho', null) || Object.fromEntries((D.hechos || []).map(r => [r, true])); /* reels ya grabados: se mueven a la fila «Hechos» */
+let hecho = Object.assign(Object.fromEntries((D.hechos || []).map(r => [r, true])), store.get('sr2-hecho', null) || {}); (D.hechos || []).forEach(r => { if (!(r in (store.get('sr2-hecho', null) || {}))) hecho[r] = true; }); /* reels ya grabados: se mueven a la fila «Hechos» */
 const edVal = (id, orig) => { const x = ed[id]; return x && x.o === orig ? x.t : orig; };
 function E(id, orig, cls = ''){
   const v = edVal(id, orig), cambio = v !== orig;
@@ -1036,7 +1036,7 @@ function irAPieza(id){
 }
 
 /* el recorrido de arriba y las flechas entre una fila y la siguiente */
-const RECORRIDO = (D.tanda ? [{id: 'G', t: 'Para grabar ahora'}, {id: 'M', t: 'Para más adelante'}, {id: 'H', t: 'Hechos'}, {id: 'V', t: 'Más ideas'}] : [])
+const RECORRIDO = (D.tanda ? [{id: 'G', t: 'Para grabar ahora'}, {id: 'H', t: 'Hechos'}] : [])
   .concat(D.fijados ? [{id: 'F', t: 'Los 3 fijados'}] : [])
   .concat(D.refs.map(r => ({id: r.n, t: String(r.n).padStart(2,'0') + ' · ' + r.formato})))
   .concat(D.ideas ? [{id: D.ideas.n, t: 'Otros formatos'}] : [])
@@ -1044,7 +1044,7 @@ const RECORRIDO = (D.tanda ? [{id: 'G', t: 'Para grabar ahora'}, {id: 'M', t: 'P
   ;
 const FLUJO = {
   '0': 'Lo primero: lo que se graba ahora',
-  'G': 'Los que quedan para la próxima',
+  'G': 'Los que ya se publicaron',
   'M': 'Y para las próximas, más ideas con los mismos formatos',
   'V': 'Arriba de todo, en el perfil, van los tres fijados',
   'P': 'Arriba de todo van los tres videos fijados',
@@ -1223,7 +1223,7 @@ function render(){
     ${renderRef(r)}
     <div class="scripts">${r.guiones.map(g => renderScript(r, g)).join('')}</div>
   </section>`).join('') + renderIdeas() + renderIdeas(D.estudios, 'est');
-  $('#jump').innerHTML = `<option value="0">Ir a…</option>` + (D.tanda ? `<option value="G">▶ · Para grabar ahora</option><option value="M">⏸ · Para más adelante</option><option value="H">✓ · Hechos</option><option value="V">+ · Más ideas con los mismos formatos</option>` : '') + (P ? `<option value="P">IG · El perfil</option>` : '') + (D.fijados ? `<option value="F">★ · Los 3 fijados</option>` : '') + D.refs.map(r => `<option value="${r.n}">${String(r.n).padStart(2,'0')} · ${esc(r.formato)}</option>`).join('') + (D.ideas ? `<option value="${D.ideas.n}">${String(D.ideas.n).padStart(2,'0')} · ${esc(D.ideas.titulo)}</option>` : '') + (D.estudios ? `<option value="${D.estudios.n}">${String(D.estudios.n).padStart(2,'0')} · ${esc(D.estudios.titulo)}</option>` : '');
+  $('#jump').innerHTML = `<option value="0">Ir a…</option>` + (D.tanda ? `<option value="G">▶ · Para grabar ahora</option><option value="H">✓ · Hechos</option>` : '') + (P ? `<option value="P">IG · El perfil</option>` : '') + (D.fijados ? `<option value="F">★ · Los 3 fijados</option>` : '') + D.refs.map(r => `<option value="${r.n}">${String(r.n).padStart(2,'0')} · ${esc(r.formato)}</option>`).join('') + (D.ideas ? `<option value="${D.ideas.n}">${String(D.ideas.n).padStart(2,'0')} · ${esc(D.ideas.titulo)}</option>` : '') + (D.estudios ? `<option value="${D.estudios.n}">${String(D.estudios.n).padStart(2,'0')} · ${esc(D.estudios.titulo)}</option>` : '');
   prog();
 }
 /* guiones editables: lo que se escribe se guarda en sv-ed (viaja a la planilla) y se copia a la otra tarjeta del mismo reel */

@@ -782,21 +782,37 @@ H = [
   hecho('R-17', '2B', 'Sí, podés · Roberto · ART', 'No hace falta un accidente', 'Dfp3W1nBWJN', 'El reel publicado', 'Publicado el 12-11 · 530 vistas a los 4 días', 'ART'),
 ]
 
-ORDEN = ['R-21', 'T01', 'R-22', 'R-23', 'R-24']
+
+# hechos de noviembre-diciembre (vistos en el perfil el 11-12)
+def publicado(r, meta, ej):
+    t = dict(POR_TEMA[r]); t['meta'] = meta; t['ej'] = ej; t['ejde'] = 'El reel publicado'; t['versiones'] = []
+    t['recomendacion'] = ''
+    return t
+H += [
+  {'r': 'F-25', 'tipo': 'A cámara · Diego · CONSULTA', 'titulo': '¿Facturás todos los meses a la misma empresa?', 'meta': 'Publicado el 25-11 · 1.100 vistas al 11-12',
+   'ej': 'DgLcarfJSOa', 'ejde': 'El reel publicado', 'nota': '', 'hooks': [], 'cierres': [], 'hookIdx': 0, 'versiones': [],
+   'lineas': [L('0:00', 'V', '¿Facturás todos los meses a la misma empresa? Puede ser una relación laboral encubierta.', 'Arranque'),
+              L('0:05', 'V', 'Te piden la factura como monotributista, pero trabajás como empleado.'),
+              L('0:10', 'V', 'Fijate si tenés horario, si te dan las tareas y si facturás siempre a la misma.')],
+   'cierre': 'Comentá CONSULTA o mandanos un mensaje.'},
+  publicado('T09', 'Publicado el 03-12 · 444 vistas al 11-12 · en colaboración', 'DggCMW4Jfyg'),
+  publicado('T01', 'Publicado el 10-12 · 741 vistas al 11-12 · en colaboración', 'Dgx_RnkxxGy'),
+]
+
+ORDEN = ['R-21', 'R-22', 'R-23', 'R-24']
 PORQUE = {
   'R-21': 'Semana del 15-12. El video del equipo: los cuatro se presentan.',
-  'T01': 'Semana del 22-12. Despido es lo que más rinde en la cuenta. Versión D: la escena del jefe y el empleado, la hacen dos del estudio.',
-  'R-22': 'Semana del 29-12. Tránsito no tuvo reel desde agosto y arrancan las rutas de enero.',
-  'R-23': 'Semana del 05-01. El penalista comenta la noticia del momento.',
-  'R-24': 'Semana del 12-01. Los cuatro otra vez, ya presentados en R-21.',
+  'R-22': 'Semana del 22-12. Tránsito no tuvo reel desde agosto y arrancan las rutas de las vacaciones.',
+  'R-23': 'Semana del 29-12. El penalista comenta la noticia del momento.',
+  'R-24': 'Semana del 05-01. Los cuatro otra vez, ya presentados en R-21.',
 }
 
 D = {
-  'titulo': 'Diciembre y enero: el equipo y cuatro más.',
+  'titulo': 'Diciembre y enero: el equipo y tres más.',
   'intro': [
-    'Actualizado el 11-12. Arriba, «Para grabar ahora»: el video del equipo, en el que cada uno se presenta, y cuatro más para las semanas que siguen. Uno por semana.',
-    'Abajo, «Para más adelante», los trece temas de noviembre en tres formatos cada uno. Y al final, «Hechos», los que ya se publicaron, con sus números.',
-    'Cada versión tiene a la derecha el video que la inspiró. Tocá las letras A, B o C para cambiar de formato.',
+    'Actualizado el 11-12. Arriba, «Para grabar ahora»: el video del equipo, en el que cada uno se presenta, y tres más para las semanas que siguen. Uno por semana.',
+    'Abajo, «Hechos»: los siete que ya se publicaron, con sus números.',
+    'Cada guion tiene a la derecha el video que lo inspiró.',
     'Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.',
     'Lo marcado «A validar» lo tiene que confirmar Sergio antes de publicar. Ninguno lleva cifras ni artículos de ley.',
   ],
@@ -806,8 +822,8 @@ D = {
     'Cuando un reel se graba, tocá «Marcar hecho» y pasa a la fila «Hechos».',
   ],
   'refs': [],
-  'tanda': {'titulo': 'Para grabar ahora', 'resumen': 'El orden sugerido, uno por semana. Cada tema en tres formatos, con su referencia al lado. Abre en la versión recomendada',
-            'items': T + H, 'variaciones': []},
+  'tanda': {'titulo': 'Para grabar ahora', 'resumen': 'El orden sugerido, uno por semana, con su referencia al lado',
+            'items': [POR_TEMA[r] for r in ORDEN] + H, 'variaciones': []},
   'jornada': {'orden': ORDEN, 'porque': PORQUE},
   'hechos': [h['r'] for h in H],
 }
