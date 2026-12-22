@@ -1,9 +1,9 @@
 /* Guiones de enero 2027 · Sergio Rosa y Asociados. Lo genera armar-tablero.py: no editar a mano.
    Fuente: vault-obsidian-git/clientes/sergio-rosa/REELS-2027-01.md. */
 window.GUIONES = {
- "titulo": "Ocho videos nuevos, con formatos que ya funcionaron.",
+ "titulo": "Siete videos nuevos, con formatos que ya funcionaron.",
  "intro": [
-  "Actualizado el 22-12. Los guiones anteriores salieron. Estos ocho usan formatos que ya funcionaron en otras cuentas de abogados, la mayoría argentinas y varias de este mes.",
+  "Actualizado el 22-12. Los guiones anteriores salieron. Estos siete usan formatos que ya funcionaron en otras cuentas de abogados, la mayoría argentinas y varias de este mes.",
   "La presentación ya tiene su formato elegido. En los demás, tocá las letras A, B o C para cambiarlo: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia, con sus números.",
   "Son opciones para elegir: el orden es una sugerencia y se publica uno por semana.",
   "Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.",
@@ -481,7 +481,7 @@ window.GUIONES = {
       "mecanica": "vos estás ahí",
       "meta": "Duración ≈38 s",
       "ej": "DhGzOw2hDbU",
-      "ejde": "«Qué hacer si te plantan droga» · @ignaciobarriosok (penalista, Argentina, 18-12) · 56,7 mil me gusta",
+      "ejde": "Escena en primera persona con voz en off · @ignaciobarriosok (Argentina, 18-12) · se toma solo la forma de filmar · 56,7 mil me gusta",
       "nota": "Se ve lo que vería la persona: las manos, el objeto, el lugar. No aparece ninguna cara hasta el final. Voz en off grabada aparte, título gigante los primeros cuatro segundos y después una placa por paso.",
       "lineas": [
        [
@@ -537,216 +537,6 @@ window.GUIONES = {
       "cierres": [
        "Si te pasó, comentá CHOQUE o mandanos un mensaje.",
        "Si tenés la foto, comentá CHOQUE y la miramos."
-      ],
-      "hookIdx": 0
-     }
-    ]
-   },
-   {
-    "r": "R-28",
-    "tipo": "Vos estás ahí · amplio · CONSULTA",
-    "titulo": "¿La policía te puede revisar el celular?",
-    "meta": "Duración ≈42 s · amplio · cierra en CONSULTA",
-    "ej": "DhGzOw2hDbU",
-    "ejde": "«Qué hacer si te plantan droga» · @ignaciobarriosok (penalista, Argentina, 18-12) · 56,7 mil me gusta",
-    "nota": "Se ve lo que vería la persona: las manos, el objeto, el lugar. No aparece ninguna cara hasta el final. Voz en off grabada aparte, título gigante los primeros cuatro segundos y después una placa por paso.",
-    "lineas": [
-     [
-      "0:00",
-      "O",
-      "Te paran en la calle y te dicen: «Desbloqueá el celular».",
-      "Gancho · una linterna apunta a un celular en la mano · título: ¿TE PUEDEN REVISAR EL CELULAR?"
-     ],
-     [
-      "0:05",
-      "O",
-      "Te ponés nervioso y lo desbloqueás.",
-      "Problema · el pulgar sobre la pantalla"
-     ],
-     [
-      "0:09",
-      "O",
-      "Si lo entregás abierto, después pueden decir que estuviste de acuerdo.",
-      "A validar · Explica el problema"
-     ],
-     [
-      "0:15",
-      "O",
-      "Para mirar lo que hay adentro hace falta la orden de un juez.",
-      "A validar · Muestra la solución · placa: ORDEN DE UN JUEZ"
-     ],
-     [
-      "0:20",
-      "O",
-      "Sin esa orden podés decir que no. Tranquilo y sin forcejear.",
-      "A validar · Explica la solución"
-     ],
-     [
-      "0:26",
-      "O",
-      "Alcanza con una frase: «No autorizo que lo revisen, quiero llamar a mi abogado».",
-      "A validar · Explica la solución · placa con la frase"
-     ],
-     [
-      "0:33",
-      "V",
-      "Si te lo sacan igual, no discutas. Pedí que quede escrito en el acta y llamanos.",
-      "A validar · Explica la solución · aparece el abogado"
-     ]
-    ],
-    "cierre": "Si te pasó, comentá CONSULTA o mandanos un mensaje.",
-    "hooks": [
-     "Te paran en la calle y te dicen: «Desbloqueá el celular».",
-     "«A ver, mostrame el celular.» ¿Estás obligado?",
-     "Antes de desbloquear el celular, escuchá esto.",
-     "Te piden la clave del celular. ¿Qué decís?"
-    ],
-    "cierres": [
-     "Si te pasó, comentá CONSULTA o mandanos un mensaje.",
-     "Mandáselo a tu hijo. Y si te pasó, comentá CONSULTA."
-    ],
-    "hookIdx": 0,
-    "recomendacion": "grabar A — penal todavía no tuvo un reel en el estudio, y «qué hacer si te para la policía» rindió en las tres cuentas de penalistas que miré. Le puede pasar a cualquiera.",
-    "versiones": [
-     {
-      "v": "B",
-      "titulo": "¿Estás obligado a mostrarlo?",
-      "mecanica": "imagen en blanco y negro y el abogado",
-      "meta": "Duración ≈35 s",
-      "ej": "DgIGqRtstrQ",
-      "ejde": "«¿Sabés qué hacer si la policía te detiene?» · @pumara_asoc (penalistas, Tucumán) · 89,8 mil vistas; varios de sus videos rondan los 3 mil",
-      "nota": "Tres segundos de imagen en blanco y negro con la pregunta encima, y corte al abogado en su escritorio, de traje, mirando a cámara. Un plano distinto por cada parte.",
-      "lineas": [
-       [
-        "0:00",
-        "P",
-        "¿LA POLICÍA TE PUEDE REVISAR EL CELULAR?",
-        "Gancho · un control en la calle, en blanco y negro"
-       ],
-       [
-        "0:03",
-        "V",
-        "Muchos lo muestran porque piensan que, si se niegan, quedan como culpables.",
-        "Problema"
-       ],
-       [
-        "0:09",
-        "V",
-        "Negarte no te hace culpable. Tu celular es privado, igual que tu casa.",
-        "A validar · Explica el problema"
-       ],
-       [
-        "0:15",
-        "V",
-        "Para revisarlo necesitan la orden de un juez.",
-        "A validar · Muestra la solución"
-       ],
-       [
-        "0:19",
-        "V",
-        "Si no la tienen, decí que no lo autorizás. Con respeto y una sola vez.",
-        "A validar · Explica la solución"
-       ],
-       [
-        "0:25",
-        "V",
-        "Y si hay una orden, no la discutas ahí. Llamá a un abogado para que la lea.",
-        "A validar · Explica la solución"
-       ]
-      ],
-      "cierre": "Si te pasó, comentá CONSULTA o mandanos un mensaje.",
-      "hooks": [
-       "¿La policía te puede revisar el celular?",
-       "¿Estás obligado a dar la clave del celular?",
-       "Negarte a mostrar el celular no te hace culpable.",
-       "Tu celular es privado. También para la policía."
-      ],
-      "cierres": [
-       "Si te pasó, comentá CONSULTA o mandanos un mensaje.",
-       "¿Tenés una duda penal? Comentá CONSULTA y la vemos."
-      ],
-      "hookIdx": 0
-     },
-     {
-      "v": "C",
-      "titulo": "¿Legal o ilegal? Te para la policía",
-      "mecanica": "¿legal o ilegal?",
-      "meta": "Duración ≈40 s",
-      "ej": "DbE55sSRQzA",
-      "ejde": "«¿Legal o ilegal?» · @clemente.jimenez_ (penalista, México) · 21 mil me gusta",
-      "nota": "Sentado, con micrófono de mano, cámara fija. LEGAL a la izquierda y ILEGAL a la derecha, arriba. Cada situación entra como una foto redonda y queda pegada debajo de su palabra.",
-      "lineas": [
-       [
-        "0:00",
-        "E",
-        "Que la policía te revise el celular sin orden de un juez.",
-        "Gancho · en pantalla: LEGAL / ILEGAL"
-       ],
-       [
-        "0:03",
-        "V",
-        "Ilegal. Lo que hay adentro es privado.",
-        "A validar"
-       ],
-       [
-        "0:07",
-        "E",
-        "Que te pidan el documento en la calle.",
-        ""
-       ],
-       [
-        "0:09",
-        "V",
-        "Legal. Mostralo y seguí tranquilo.",
-        "A validar"
-       ],
-       [
-        "0:13",
-        "E",
-        "Filmar a la policía mientras trabaja.",
-        ""
-       ],
-       [
-        "0:15",
-        "V",
-        "Legal, si no te metés en el medio.",
-        "A validar"
-       ],
-       [
-        "0:19",
-        "E",
-        "Que te hagan borrar ese video.",
-        "Problema"
-       ],
-       [
-        "0:21",
-        "V",
-        "Ilegal. Y mucha gente lo borra por miedo.",
-        "A validar · Explica el problema"
-       ],
-       [
-        "0:26",
-        "V",
-        "Si te lo piden, decí que no y pedí hablar con tu abogado.",
-        "A validar · Muestra la solución"
-       ],
-       [
-        "0:31",
-        "V",
-        "Ese video puede ser la prueba de lo que pasó. Borrado no le sirve a nadie.",
-        "A validar · Explica la solución"
-       ]
-      ],
-      "cierre": "Si te pasó alguna, comentá CONSULTA o mandanos un mensaje.",
-      "hooks": [
-       "Que la policía te revise el celular sin orden de un juez. ¿Legal o ilegal?",
-       "Filmar a la policía. ¿Legal o ilegal?",
-       "Te hacen borrar un video. ¿Pueden?",
-       "Te piden el documento en la calle. ¿Estás obligado?"
-      ],
-      "cierres": [
-       "Si te pasó alguna, comentá CONSULTA o mandanos un mensaje.",
-       "¿Cuál no sabías? Comentá CONSULTA si te pasó."
       ],
       "hookIdx": 0
      }
@@ -1979,7 +1769,6 @@ window.GUIONES = {
    "R-25",
    "R-26",
    "R-27",
-   "R-28",
    "R-29",
    "R-30",
    "R-31",
@@ -1989,7 +1778,6 @@ window.GUIONES = {
    "R-25": "La presentación del estudio, con un solo formato: ya está elegido.",
    "R-26": "El formato con más vistas de toda la búsqueda.",
    "R-27": "Para enero, con la gente en la ruta. Al que comenta se le manda el fallo.",
-   "R-28": "El primer reel penal del estudio.",
    "R-29": "No hace falta grabar a nadie si va la versión A.",
    "R-30": "Se graba en diez minutos, en el escritorio.",
    "R-31": "Pieza suelta: la herencia rozó el millón de vistas en dos cuentas argentinas.",

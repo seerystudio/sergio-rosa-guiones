@@ -888,9 +888,9 @@ ORDEN = [t[0] for t in EN.TEMAS]
 PORQUE = EN.PORQUE
 
 D = {
-  'titulo': 'Ocho videos nuevos, con formatos que ya funcionaron.',
+  'titulo': 'Siete videos nuevos, con formatos que ya funcionaron.',
   'intro': [
-    'Actualizado el 22-12. Los guiones anteriores salieron. Estos ocho usan formatos que ya funcionaron en otras cuentas de abogados, la mayoría argentinas y varias de este mes.',
+    'Actualizado el 22-12. Los guiones anteriores salieron. Estos siete usan formatos que ya funcionaron en otras cuentas de abogados, la mayoría argentinas y varias de este mes.',
     'La presentación ya tiene su formato elegido. En los demás, tocá las letras A, B o C para cambiarlo: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia, con sus números.',
     'Son opciones para elegir: el orden es una sugerencia y se publica uno por semana.',
     'Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.',

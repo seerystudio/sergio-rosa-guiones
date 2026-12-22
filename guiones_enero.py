@@ -1,4 +1,4 @@
-"""Ocho videos nuevos (2026-12-22), cada uno en 2 o 3 formatos que funcionaron en otras cuentas de abogados.
+"""Siete videos nuevos (2026-12-22), cada uno en 2 o 3 formatos que funcionaron en otras cuentas de abogados.
 
 Los usa armar-tablero.py. Fuente y números de cada referencia: REELS-2027-01.md del cliente.
 Quién habla: V a cámara · O voz en off · E pregunta en off · P en pantalla · B imagen · J hace de jefe ·
@@ -18,18 +18,14 @@ FORMATOS = {
    'Sentado, plano cerrado, fondo liso. La placa de dos renglones se queda fija los primeros cinco segundos: arriba en negro lo prohibido, abajo en blanco a quién le habla.'),
  'legal': ('¿legal o ilegal?', 'DcvM0zntY0p', '«¿Legal o ilegal?» · @lozano.abogados (España) · 39,5 mil me gusta y 287 comentarios',
    'Sentado de frente, plano medio, cámara fija. Las palabras LEGAL e ILEGAL quedan en pantalla todo el video y se enciende la que corresponde. La pregunta la hace otra voz, detrás de cámara.'),
- 'legalpenal': ('¿legal o ilegal?', 'DbE55sSRQzA', '«¿Legal o ilegal?» · @clemente.jimenez_ (penalista, México) · 21 mil me gusta',
-   'Sentado, con micrófono de mano, cámara fija. LEGAL a la izquierda y ILEGAL a la derecha, arriba. Cada situación entra como una foto redonda y queda pegada debajo de su palabra.'),
  'fallo': ('contar un fallo como en la radio', 'DeXpncUJpT8', '«¿Qué pasa si tenés un accidente por culpa de un pozo?» · @abogadosiasalta con @abog.guillen (Salta) · 1,4 millones de vistas, 66,9 mil me gusta y 4.549 comentarios',
    'Sentado a una mesa con micrófono y el fallo impreso adelante. No mira a cámara: se lo cuenta a alguien que está al costado. La pregunta va en letras grandes los primeros cinco segundos y en el segundo tres entra la imagen de la ruta con el pozo.'),
  'animado': ('animado con la pregunta arriba', 'DhD1EzQRmrh', '«20 años juntos, sin casarse» · @somosabogados.ar (Argentina, 17-12) · 897 mil vistas y 8,6 mil me gusta',
    'Todo animado, con voz en off. Nadie se graba. La pregunta en una placa de dos renglones desde el primer cuadro y una escena nueva cada tres o cuatro segundos. En negro, blanco y dorado.'),
  'animadoart': ('animado con la pregunta arriba', 'DhETXWtx1s1', '«Te lastimaste en el trabajo, ¿quién me paga el mes?» · @estudiotajman (Argentina, 17-12) · 279 mil vistas y 24 mil me gusta; muchos de sus videos no llegan a mil',
    'Todo animado, con voz en off. Nadie se graba. La caída en el primer segundo, sin placa previa, y una escena nueva cada tres o cuatro segundos. En negro, blanco y dorado.'),
- 'escena': ('vos estás ahí', 'DhGzOw2hDbU', '«Qué hacer si te plantan droga» · @ignaciobarriosok (penalista, Argentina, 18-12) · 56,7 mil me gusta',
+ 'escena': ('vos estás ahí', 'DhGzOw2hDbU', 'Escena en primera persona con voz en off · @ignaciobarriosok (Argentina, 18-12) · se toma solo la forma de filmar · 56,7 mil me gusta',
    'Se ve lo que vería la persona: las manos, el objeto, el lugar. No aparece ninguna cara hasta el final. Voz en off grabada aparte, título gigante los primeros cuatro segundos y después una placa por paso.'),
- 'archivo': ('imagen en blanco y negro y el abogado', 'DgIGqRtstrQ', '«¿Sabés qué hacer si la policía te detiene?» · @pumara_asoc (penalistas, Tucumán) · 89,8 mil vistas; varios de sus videos rondan los 3 mil',
-   'Tres segundos de imagen en blanco y negro con la pregunta encima, y corte al abogado en su escritorio, de traje, mirando a cámara. Un plano distinto por cada parte.'),
  'pov': ('vos le preguntás al abogado', 'De-erbFjkp6', '«Me chocaron, pero no tengo licencia ni seguro» · @abogado.nicoparisi (La Plata) · 34,2 mil vistas; lo normal en su cuenta son 700',
    'La cámara es la persona que consulta: a la altura de los ojos, del otro lado del escritorio, y a veces se le ven las manos. Los primeros cuatro segundos en blanco y negro; pasa a color cuando el abogado contesta.'),
  'povcalle': ('vos le preguntás al abogado', 'Dd30ethiPvK', '«Me acaban de chocar, ¿le saco una foto al auto y listo?» · @abogado.nicoparisi (La Plata) · 44,3 mil vistas; lo normal en su cuenta son 700',
@@ -142,44 +138,6 @@ TEMAS = [
   'Si te pasó, comentá CHOQUE o mandanos un mensaje.',
   ['Venís en la moto, no ves el pozo y te vas al piso.', 'Te caíste por un pozo. No te vayas todavía.', 'Mañana ese pozo puede estar tapado.', 'Antes de levantar la moto, mirá esto.'],
   ['Si te pasó, comentá CHOQUE o mandanos un mensaje.', 'Si tenés la foto, comentá CHOQUE y la miramos.'], '≈38 s')]),
-
-('R-28', '¿La policía te puede revisar el celular?', 'amplio', 'CONSULTA', 'A',
- 'penal todavía no tuvo un reel en el estudio, y «qué hacer si te para la policía» rindió en las tres cuentas de penalistas que miré. Le puede pasar a cualquiera.', [
- ('A', 'escena', 'Te piden el celular', [
-  L('0:00', 'O', 'Te paran en la calle y te dicen: «Desbloqueá el celular».', 'Gancho · una linterna apunta a un celular en la mano · título: ¿TE PUEDEN REVISAR EL CELULAR?'),
-  L('0:05', 'O', 'Te ponés nervioso y lo desbloqueás.', 'Problema · el pulgar sobre la pantalla'),
-  L('0:09', 'O', 'Si lo entregás abierto, después pueden decir que estuviste de acuerdo.', AV + ' · Explica el problema'),
-  L('0:15', 'O', 'Para mirar lo que hay adentro hace falta la orden de un juez.', AV + ' · Muestra la solución · placa: ORDEN DE UN JUEZ'),
-  L('0:20', 'O', 'Sin esa orden podés decir que no. Tranquilo y sin forcejear.', AV + ' · Explica la solución'),
-  L('0:26', 'O', 'Alcanza con una frase: «No autorizo que lo revisen, quiero llamar a mi abogado».', AV + ' · Explica la solución · placa con la frase'),
-  L('0:33', 'V', 'Si te lo sacan igual, no discutas. Pedí que quede escrito en el acta y llamanos.', AV + ' · Explica la solución · aparece el abogado')],
-  'Si te pasó, comentá CONSULTA o mandanos un mensaje.',
-  ['Te paran en la calle y te dicen: «Desbloqueá el celular».', '«A ver, mostrame el celular.» ¿Estás obligado?', 'Antes de desbloquear el celular, escuchá esto.', 'Te piden la clave del celular. ¿Qué decís?'],
-  ['Si te pasó, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo a tu hijo. Y si te pasó, comentá CONSULTA.'], '≈42 s'),
- ('B', 'archivo', '¿Estás obligado a mostrarlo?', [
-  L('0:00', 'P', '¿LA POLICÍA TE PUEDE REVISAR EL CELULAR?', 'Gancho · un control en la calle, en blanco y negro'),
-  L('0:03', 'V', 'Muchos lo muestran porque piensan que, si se niegan, quedan como culpables.', 'Problema'),
-  L('0:09', 'V', 'Negarte no te hace culpable. Tu celular es privado, igual que tu casa.', AV + ' · Explica el problema'),
-  L('0:15', 'V', 'Para revisarlo necesitan la orden de un juez.', AV + ' · Muestra la solución'),
-  L('0:19', 'V', 'Si no la tienen, decí que no lo autorizás. Con respeto y una sola vez.', AV + ' · Explica la solución'),
-  L('0:25', 'V', 'Y si hay una orden, no la discutas ahí. Llamá a un abogado para que la lea.', AV + ' · Explica la solución')],
-  'Si te pasó, comentá CONSULTA o mandanos un mensaje.',
-  ['¿La policía te puede revisar el celular?', '¿Estás obligado a dar la clave del celular?', 'Negarte a mostrar el celular no te hace culpable.', 'Tu celular es privado. También para la policía.'],
-  ['Si te pasó, comentá CONSULTA o mandanos un mensaje.', '¿Tenés una duda penal? Comentá CONSULTA y la vemos.'], '≈35 s'),
- ('C', 'legalpenal', '¿Legal o ilegal? Te para la policía', [
-  L('0:00', 'E', 'Que la policía te revise el celular sin orden de un juez.', 'Gancho · en pantalla: LEGAL / ILEGAL'),
-  L('0:03', 'V', 'Ilegal. Lo que hay adentro es privado.', AV),
-  L('0:07', 'E', 'Que te pidan el documento en la calle.'),
-  L('0:09', 'V', 'Legal. Mostralo y seguí tranquilo.', AV),
-  L('0:13', 'E', 'Filmar a la policía mientras trabaja.'),
-  L('0:15', 'V', 'Legal, si no te metés en el medio.', AV),
-  L('0:19', 'E', 'Que te hagan borrar ese video.', 'Problema'),
-  L('0:21', 'V', 'Ilegal. Y mucha gente lo borra por miedo.', AV + ' · Explica el problema'),
-  L('0:26', 'V', 'Si te lo piden, decí que no y pedí hablar con tu abogado.', AV + ' · Muestra la solución'),
-  L('0:31', 'V', 'Ese video puede ser la prueba de lo que pasó. Borrado no le sirve a nadie.', AV + ' · Explica la solución')],
-  'Si te pasó alguna, comentá CONSULTA o mandanos un mensaje.',
-  ['Que la policía te revise el celular sin orden de un juez. ¿Legal o ilegal?', 'Filmar a la policía. ¿Legal o ilegal?', 'Te hacen borrar un video. ¿Pueden?', 'Te piden el documento en la calle. ¿Estás obligado?'],
-  ['Si te pasó alguna, comentá CONSULTA o mandanos un mensaje.', '¿Cuál no sabías? Comentá CONSULTA si te pasó.'], '≈40 s')]),
 
 ('R-29', 'Te lastimaste en el trabajo: ¿quién te paga el mes?', 'Roberto', 'ART', 'A',
  'un estudio argentino chico pasó de no llegar a mil vistas a 279 mil con esta misma pregunta, la semana pasada.', [
@@ -309,7 +267,6 @@ PORQUE = {
   'R-25': 'La presentación del estudio, con un solo formato: ya está elegido.',
   'R-26': 'El formato con más vistas de toda la búsqueda.',
   'R-27': 'Para enero, con la gente en la ruta. Al que comenta se le manda el fallo.',
-  'R-28': 'El primer reel penal del estudio.',
   'R-29': 'No hace falta grabar a nadie si va la versión A.',
   'R-30': 'Se graba en diez minutos, en el escritorio.',
   'R-31': 'Pieza suelta: la herencia rozó el millón de vistas en dos cuentas argentinas.',
