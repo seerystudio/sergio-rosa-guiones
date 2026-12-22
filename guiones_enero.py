@@ -32,8 +32,8 @@ FORMATOS = {
    'La cámara es la persona que consulta y se le ven las manos. El abogado está saliendo del estudio y le contesta ahí mismo. Un solo lugar, dos planos.'),
  'autitos': ('explicado con autitos', 'DSn2YZwgbx6', '«¿Qué pasa si chocás un auto de lujo?» · @boga_accidentes (Argentina) · 27,5 mil me gusta',
    'Dos autitos de juguete sobre el escritorio. Plano cerrado de las manos para el choque y plano medio para la explicación. Los autitos quedan a la vista todo el video.'),
- 'clip': ('el clip arriba y la abogada explica', 'Dd999d-hItI', '«Convivir no es casarse» · @abogada.formini (Rosario) · 930 mil vistas; lo normal en su cuenta son 3 mil',
-   'Los primeros segundos, pantalla partida: arriba el clip de televisión, abajo quien explica, escuchando. Cuando termina el clip, pasa a pantalla completa. El clip hay que elegirlo: alguien que diga que vive en pareja sin casarse. Si no aparece uno, se graba la frase con otra voz y una foto.'),
+ 'graficos': ('animado con gráficos', 'DhG4zyHBEco', '«¿Te pagaron correctamente el aguinaldo?» · @nahuelaltieri (abogado laboralista, 18-12) · elegido por el estilo',
+   'Todo animado, con voz en off. Nadie se graba. Un solo objeto en el centro (el recibo, las barras, el calendario) que cambia mientras se explica. Título arriba, subtítulo palabra por palabra abajo con la palabra clave en dorado, y una línea fina de avance en el borde de arriba. Fondo negro, blanco y dorado. Sin montos: las barras van sin números.'),
 }
 
 # (código, tema, persona, palabra, recomendada, por qué, [versiones])
@@ -204,30 +204,20 @@ TEMAS = [
   ['Este auto no tiene seguro. Y este lo choca de atrás. ¿Quién paga?', 'Te chocan y no tenés seguro. ¿Perdiste?', '¿Quién paga este choque? Uno de los dos no tiene seguro.', 'No tener seguro no quiere decir que la culpa sea tuya.'],
   ['Si te chocaron así, comentá CHOQUE o mandanos un mensaje.', 'Mandáselo al que anda sin seguro. Y si te chocaron, comentá CHOQUE.'], '≈38 s')]),
 
-('R-31', 'Veinte años juntos, sin casarse: ¿hereda la casa?', 'Mónica', 'CONSULTA', 'A',
- 'dos cuentas argentinas lo contaron con formatos distintos y las dos rozaron el millón de vistas. Sucesiones está fuera del plan fijo: esta va como pieza suelta, si el estudio la aprueba.', [
- ('A', 'clip', 'Convivir no es estar casado', [
-  L('0:00', 'N', '«No estamos casados, pero es como si fuera mi marido.»', 'Gancho · el clip arriba, quien explica abajo · la frase exacta depende del clip'),
-  L('0:06', 'V', 'Para vos puede ser tu marido. Para la ley, no.', AV + ' · Problema · pasa a pantalla completa'),
-  L('0:11', 'V', 'Si él fallece y no dejó un testamento, vos no heredás. Aunque hayan pasado veinte años.', AV + ' · Explica el problema'),
-  L('0:18', 'V', 'La casa que estaba a su nombre va para su familia.', AV + ' · Explica el problema'),
-  L('0:23', 'V', 'Se puede evitar, y hay que hacerlo en vida.', 'Muestra la solución'),
-  L('0:27', 'V', 'Con un testamento, te puede dejar una parte. Si compran algo, que estén los dos en la escritura.', AV + ' · Explica la solución'),
-  L('0:35', 'V', 'Y si ya pasó, consultá antes de irte de la casa. Hay casos en los que podés quedarte un tiempo.', AV + ' · Explica la solución')],
-  'Si convivís y no están casados, comentá CONSULTA o mandanos un mensaje.',
-  ['«No estamos casados, pero es como si fuera mi marido.»', '«Total, hace años que vivimos juntos.»', '«Los papeles no cambian nada.» Escuchá esto.', 'Convivir y estar casados no es lo mismo cuando uno falta.'],
-  ['Si convivís y no están casados, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo a tu pareja. Y si tenés una duda, comentá CONSULTA.'], '≈45 s'),
- ('B', 'animado', 'Veinte años juntos, sin casarse', [
-  L('0:00', 'O', 'Veinte años juntos, sin casarse. Él fallece. ¿Ella se queda con la casa?', 'Gancho · placa: 20 AÑOS JUNTOS / SIN CASARSE'),
-  L('0:06', 'O', 'Si la casa era de él y no hay testamento, no la hereda.', AV + ' · Problema'),
-  L('0:11', 'O', 'Los años juntos no la convierten en heredera. La casa va para los hijos de él.', AV + ' · Explica el problema · si no tiene hijos, otros familiares'),
-  L('0:18', 'O', '¿La pueden sacar al otro día?'),
-  L('0:20', 'O', 'No siempre. Si no tiene otro lugar, puede pedir quedarse un tiempo.', AV + ' · Muestra la solución'),
-  L('0:26', 'O', 'Y si la compraron entre los dos, su parte sigue siendo de ella.', AV + ' · Explica la solución · la escritura con dos nombres'),
-  L('0:32', 'O', 'Para no llegar a eso, él puede dejarlo escrito en un testamento.', AV + ' · Explica la solución')],
-  'Si estás en esa situación, comentá CONSULTA o mandanos un mensaje.',
-  ['Veinte años juntos, sin casarse. Él fallece. ¿Ella se queda con la casa?', 'Vivían juntos hace veinte años. Los hijos de él le pidieron la casa.', '¿De quién es la casa si nunca se casaron?', 'Cuidó esa casa veinte años. No está a su nombre.'],
-  ['Si estás en esa situación, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo a alguien que convive. Y si tenés una duda, comentá CONSULTA.'], '≈40 s')]),
+('R-33', 'Te pagan una parte en mano', 'Diego', 'DESPIDO', 'A',
+ 'es el formato elegido (22-12).', [
+ ('A', 'graficos', 'Lo que no dice tu recibo', [
+  L('0:00', 'O', 'Te pagan una parte por recibo y otra en mano. ¿Sabés qué pasa si te echan?', 'Gancho · un recibo de sueldo en el centro y al lado un sobre con billetes · título: UNA PARTE EN MANO'),
+  L('0:06', 'O', 'Te hacen la cuenta con lo que dice el recibo. El sobre no aparece.', AV + ' · Problema · el recibo se ilumina y el sobre se borra'),
+  L('0:11', 'O', 'La indemnización sale de tu sueldo. Si en el papel ganás menos, te pagan menos.', AV + ' · Explica el problema · dos barras: una baja, «lo que dice el recibo», y una alta, «lo que cobrás»'),
+  L('0:17', 'O', 'Con el aguinaldo pasa lo mismo.', AV + ' · Explica el problema · las mismas barras, con el título AGUINALDO'),
+  L('0:20', 'O', 'Esa parte también se puede reclamar. Pero hay que poder mostrarla.', AV + ' · Muestra la solución · la barra baja crece hasta igualar a la alta'),
+  L('0:26', 'O', 'Guardá los mensajes donde te avisan del pago. Y si un compañero cobra igual que vos, puede contarlo.', AV + ' · Explica la solución · un chat y, al lado, dos personas'),
+  L('0:33', 'O', 'Anotá cuánto te dieron cada mes. Con el tiempo, nadie se acuerda.', AV + ' · Explica la solución · un calendario que se va llenando'),
+  L('0:38', 'O', 'Y si ya te dieron la liquidación, traela antes de firmar.', AV + ' · Explica la solución · la liquidación con la línea de la firma vacía')],
+  'Si cobrás una parte en mano, comentá DESPIDO o mandanos un mensaje.',
+  ['Te pagan una parte por recibo y otra en mano. ¿Sabés qué pasa si te echan?', 'Tu recibo dice que ganás menos de lo que ganás.', 'Hay una parte de tu sueldo que no figura en ningún lado.', '«Te doy una parte en mano, así te conviene.» ¿A quién le conviene?'],
+  ['Si cobrás una parte en mano, comentá DESPIDO o mandanos un mensaje.', 'Mandáselo a un compañero que cobra igual. Y si te echaron, comentá DESPIDO.'], '≈45 s')]),
 ]
 
 PORQUE = {
@@ -236,5 +226,5 @@ PORQUE = {
   'R-27': 'Para enero, con la gente en la ruta. Al que comenta se le manda el fallo.',
   'R-29': 'No hace falta grabar a nadie si va la versión A.',
   'R-30': 'Se graba en diez minutos, en el escritorio.',
-  'R-31': 'Pieza suelta: la herencia rozó el millón de vistas en dos cuentas argentinas.',
+  'R-33': 'No hace falta grabar a nadie: es todo animado.',
 }

@@ -4,7 +4,7 @@ window.GUIONES = {
  "titulo": "Siete videos, con formatos que ya funcionaron.",
  "intro": [
   "Actualizado el 22-12. De los guiones anteriores queda solo «La noticia, explicada por el penalista». Los otros seis son nuevos y usan formatos que ya funcionaron en otras cuentas de abogados, la mayoría argentinas y varias de este mes.",
-  "La presentación ya tiene su formato elegido. En los demás, tocá las letras A, B o C para cambiarlo: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia, con sus números.",
+  "La presentación y «Te pagan una parte en mano» ya tienen su formato elegido. En los demás, tocá las letras A, B o C para cambiarlo: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia, con sus números.",
   "Son opciones para elegir: el orden es una sugerencia y se publica uno por semana.",
   "Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.",
   "Lo marcado «A validar» lo tiene que confirmar Sergio antes de publicar. Ninguno lleva montos, plazos ni artículos de ley."
@@ -922,137 +922,77 @@ window.GUIONES = {
     ]
    },
    {
-    "r": "R-31",
-    "tipo": "El clip arriba y la abogada explica · Mónica · CONSULTA",
-    "titulo": "Veinte años juntos, sin casarse: ¿hereda la casa?",
-    "meta": "Duración ≈45 s · Mónica · cierra en CONSULTA",
-    "ej": "Dd999d-hItI",
-    "ejde": "«Convivir no es casarse» · @abogada.formini (Rosario) · 930 mil vistas; lo normal en su cuenta son 3 mil",
-    "nota": "Los primeros segundos, pantalla partida: arriba el clip de televisión, abajo quien explica, escuchando. Cuando termina el clip, pasa a pantalla completa. El clip hay que elegirlo: alguien que diga que vive en pareja sin casarse. Si no aparece uno, se graba la frase con otra voz y una foto.",
+    "r": "R-33",
+    "tipo": "Animado con gráficos · Diego · DESPIDO",
+    "titulo": "Te pagan una parte en mano",
+    "meta": "Duración ≈45 s · Diego · cierra en DESPIDO",
+    "ej": "DhG4zyHBEco",
+    "ejde": "«¿Te pagaron correctamente el aguinaldo?» · @nahuelaltieri (abogado laboralista, 18-12) · elegido por el estilo",
+    "nota": "Todo animado, con voz en off. Nadie se graba. Un solo objeto en el centro (el recibo, las barras, el calendario) que cambia mientras se explica. Título arriba, subtítulo palabra por palabra abajo con la palabra clave en dorado, y una línea fina de avance en el borde de arriba. Fondo negro, blanco y dorado. Sin montos: las barras van sin números.",
     "lineas": [
      [
       "0:00",
-      "N",
-      "«No estamos casados, pero es como si fuera mi marido.»",
-      "Gancho · el clip arriba, quien explica abajo · la frase exacta depende del clip"
+      "O",
+      "Te pagan una parte por recibo y otra en mano. ¿Sabés qué pasa si te echan?",
+      "Gancho · un recibo de sueldo en el centro y al lado un sobre con billetes · título: UNA PARTE EN MANO"
      ],
      [
       "0:06",
-      "V",
-      "Para vos puede ser tu marido. Para la ley, no.",
-      "A validar · Problema · pasa a pantalla completa"
+      "O",
+      "Te hacen la cuenta con lo que dice el recibo. El sobre no aparece.",
+      "A validar · Problema · el recibo se ilumina y el sobre se borra"
      ],
      [
       "0:11",
-      "V",
-      "Si él fallece y no dejó un testamento, vos no heredás. Aunque hayan pasado veinte años.",
-      "A validar · Explica el problema"
+      "O",
+      "La indemnización sale de tu sueldo. Si en el papel ganás menos, te pagan menos.",
+      "A validar · Explica el problema · dos barras: una baja, «lo que dice el recibo», y una alta, «lo que cobrás»"
      ],
      [
-      "0:18",
-      "V",
-      "La casa que estaba a su nombre va para su familia.",
-      "A validar · Explica el problema"
+      "0:17",
+      "O",
+      "Con el aguinaldo pasa lo mismo.",
+      "A validar · Explica el problema · las mismas barras, con el título AGUINALDO"
      ],
      [
-      "0:23",
-      "V",
-      "Se puede evitar, y hay que hacerlo en vida.",
-      "Muestra la solución"
+      "0:20",
+      "O",
+      "Esa parte también se puede reclamar. Pero hay que poder mostrarla.",
+      "A validar · Muestra la solución · la barra baja crece hasta igualar a la alta"
      ],
      [
-      "0:27",
-      "V",
-      "Con un testamento, te puede dejar una parte. Si compran algo, que estén los dos en la escritura.",
-      "A validar · Explica la solución"
+      "0:26",
+      "O",
+      "Guardá los mensajes donde te avisan del pago. Y si un compañero cobra igual que vos, puede contarlo.",
+      "A validar · Explica la solución · un chat y, al lado, dos personas"
      ],
      [
-      "0:35",
-      "V",
-      "Y si ya pasó, consultá antes de irte de la casa. Hay casos en los que podés quedarte un tiempo.",
-      "A validar · Explica la solución"
+      "0:33",
+      "O",
+      "Anotá cuánto te dieron cada mes. Con el tiempo, nadie se acuerda.",
+      "A validar · Explica la solución · un calendario que se va llenando"
+     ],
+     [
+      "0:38",
+      "O",
+      "Y si ya te dieron la liquidación, traela antes de firmar.",
+      "A validar · Explica la solución · la liquidación con la línea de la firma vacía"
      ]
     ],
-    "cierre": "Si convivís y no están casados, comentá CONSULTA o mandanos un mensaje.",
+    "cierre": "Si cobrás una parte en mano, comentá DESPIDO o mandanos un mensaje.",
     "hooks": [
-     "«No estamos casados, pero es como si fuera mi marido.»",
-     "«Total, hace años que vivimos juntos.»",
-     "«Los papeles no cambian nada.» Escuchá esto.",
-     "Convivir y estar casados no es lo mismo cuando uno falta."
+     "Te pagan una parte por recibo y otra en mano. ¿Sabés qué pasa si te echan?",
+     "Tu recibo dice que ganás menos de lo que ganás.",
+     "Hay una parte de tu sueldo que no figura en ningún lado.",
+     "«Te doy una parte en mano, así te conviene.» ¿A quién le conviene?"
     ],
     "cierres": [
-     "Si convivís y no están casados, comentá CONSULTA o mandanos un mensaje.",
-     "Mandáselo a tu pareja. Y si tenés una duda, comentá CONSULTA."
+     "Si cobrás una parte en mano, comentá DESPIDO o mandanos un mensaje.",
+     "Mandáselo a un compañero que cobra igual. Y si te echaron, comentá DESPIDO."
     ],
     "hookIdx": 0,
-    "recomendacion": "grabar A — dos cuentas argentinas lo contaron con formatos distintos y las dos rozaron el millón de vistas. Sucesiones está fuera del plan fijo: esta va como pieza suelta, si el estudio la aprueba.",
-    "versiones": [
-     {
-      "v": "B",
-      "titulo": "Veinte años juntos, sin casarse",
-      "mecanica": "animado con la pregunta arriba",
-      "meta": "Duración ≈40 s",
-      "ej": "DhD1EzQRmrh",
-      "ejde": "«20 años juntos, sin casarse» · @somosabogados.ar (Argentina, 17-12) · 897 mil vistas y 8,6 mil me gusta",
-      "nota": "Todo animado, con voz en off. Nadie se graba. La pregunta en una placa de dos renglones desde el primer cuadro y una escena nueva cada tres o cuatro segundos. En negro, blanco y dorado.",
-      "lineas": [
-       [
-        "0:00",
-        "O",
-        "Veinte años juntos, sin casarse. Él fallece. ¿Ella se queda con la casa?",
-        "Gancho · placa: 20 AÑOS JUNTOS / SIN CASARSE"
-       ],
-       [
-        "0:06",
-        "O",
-        "Si la casa era de él y no hay testamento, no la hereda.",
-        "A validar · Problema"
-       ],
-       [
-        "0:11",
-        "O",
-        "Los años juntos no la convierten en heredera. La casa va para los hijos de él.",
-        "A validar · Explica el problema · si no tiene hijos, otros familiares"
-       ],
-       [
-        "0:18",
-        "O",
-        "¿La pueden sacar al otro día?",
-        ""
-       ],
-       [
-        "0:20",
-        "O",
-        "No siempre. Si no tiene otro lugar, puede pedir quedarse un tiempo.",
-        "A validar · Muestra la solución"
-       ],
-       [
-        "0:26",
-        "O",
-        "Y si la compraron entre los dos, su parte sigue siendo de ella.",
-        "A validar · Explica la solución · la escritura con dos nombres"
-       ],
-       [
-        "0:32",
-        "O",
-        "Para no llegar a eso, él puede dejarlo escrito en un testamento.",
-        "A validar · Explica la solución"
-       ]
-      ],
-      "cierre": "Si estás en esa situación, comentá CONSULTA o mandanos un mensaje.",
-      "hooks": [
-       "Veinte años juntos, sin casarse. Él fallece. ¿Ella se queda con la casa?",
-       "Vivían juntos hace veinte años. Los hijos de él le pidieron la casa.",
-       "¿De quién es la casa si nunca se casaron?",
-       "Cuidó esa casa veinte años. No está a su nombre."
-      ],
-      "cierres": [
-       "Si estás en esa situación, comentá CONSULTA o mandanos un mensaje.",
-       "Mandáselo a alguien que convive. Y si tenés una duda, comentá CONSULTA."
-      ],
-      "hookIdx": 0
-     }
-    ]
+    "recomendacion": "grabar A — es el formato elegido (22-12).",
+    "versiones": []
    },
    {
     "r": "R-23",
@@ -1779,7 +1719,7 @@ window.GUIONES = {
    "R-27",
    "R-29",
    "R-30",
-   "R-31",
+   "R-33",
    "R-23"
   ],
   "porque": {
@@ -1788,7 +1728,7 @@ window.GUIONES = {
    "R-27": "Para enero, con la gente en la ruta. Al que comenta se le manda el fallo.",
    "R-29": "No hace falta grabar a nadie si va la versión A.",
    "R-30": "Se graba en diez minutos, en el escritorio.",
-   "R-31": "Pieza suelta: la herencia rozó el millón de vistas en dos cuentas argentinas.",
+   "R-33": "No hace falta grabar a nadie: es todo animado.",
    "R-23": "El penalista comenta la noticia del momento."
   }
  },
