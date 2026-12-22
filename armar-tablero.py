@@ -878,35 +878,36 @@ H += [
   publicado('T01', 'Publicado el 10-12 · 741 vistas al 11-12 · en colaboración', 'Dgx_RnkxxGy'),
 ]
 
-ORDEN = ['R-21', 'R-22', 'R-23', 'R-24']
-PORQUE = {
-  'R-21': 'Semana del 15-12. El video del equipo: los cuatro se presentan.',
-  'R-22': 'Semana del 22-12. Tránsito no tuvo reel desde agosto y arrancan las rutas de las vacaciones.',
-  'R-23': 'Semana del 29-12. El penalista comenta la noticia del momento.',
-  'R-24': 'Semana del 05-01. Los cuatro otra vez, ya presentados en R-21.',
-}
+# ── Enero 2027 (22-12): ocho videos nuevos con formatos de otras cuentas. R-21 a R-24 quedaron afuera (no gustaron) ──
+import guiones_enero as EN
+F.update(EN.FORMATOS)
+for r, tit, per, pal, rec, porque, vs in EN.TEMAS:
+    T.append(tema(r, tit, per, pal, rec, porque, [ver(v, f, t, lin, cie, hk, ci, 'Duración ' + dur) for v, f, t, lin, cie, hk, ci, dur in vs]))
+    POR_TEMA[r] = T[-1]
+ORDEN = [t[0] for t in EN.TEMAS]
+PORQUE = EN.PORQUE
 
 D = {
-  'titulo': 'Diciembre y enero: el equipo y tres más.',
+  'titulo': 'Ocho videos nuevos, con formatos que ya funcionaron.',
   'intro': [
-    'Actualizado el 11-12. Arriba, «Para grabar ahora»: el video del equipo, en el que cada uno se presenta, y tres más para las semanas que siguen. Uno por semana.',
-    'Abajo, «Hechos»: los siete que ya se publicaron, con sus números.',
-    'Cada guion tiene a la derecha el video que lo inspiró. Tocá las letras A, B o C para cambiar de formato. Todos siguen el mismo orden: gancho, el problema, por qué pasa, la solución, cómo se hace y el cierre.',
+    'Actualizado el 22-12. Los guiones anteriores salieron. Estos ocho usan formatos que ya funcionaron en otras cuentas de abogados, la mayoría argentinas y varias de este mes.',
+    'La presentación ya tiene su formato elegido. En los demás, tocá las letras A, B o C para cambiarlo: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia, con sus números.',
+    'Son opciones para elegir: el orden es una sugerencia y se publica uno por semana.',
     'Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.',
-    'Lo marcado «A validar» lo tiene que confirmar Sergio antes de publicar. Ninguno lleva cifras ni artículos de ley.',
+    'Lo marcado «A validar» lo tiene que confirmar Sergio antes de publicar. Ninguno lleva montos, plazos ni artículos de ley.',
   ],
   'reglas': [
-    'Un reel por semana, los martes.',
+    'Un reel por semana.',
     'Todos cierran pidiendo un comentario con la palabra (CHOQUE, ART, DESPIDO o CONSULTA) o un mensaje.',
     'Cuando un reel se graba, tocá «Marcar hecho» y pasa a la fila «Hechos».',
   ],
   'refs': [],
-  'tanda': {'titulo': 'Para grabar ahora', 'resumen': 'El orden sugerido, uno por semana, con su referencia al lado',
+  'tanda': {'titulo': 'Para grabar ahora', 'resumen': 'El orden sugerido, con su referencia al lado',
             'items': [POR_TEMA[r] for r in ORDEN] + H, 'variaciones': []},
   'jornada': {'orden': ORDEN, 'porque': PORQUE},
   'hechos': [h['r'] for h in H],
 }
-src = ('/* Guiones de noviembre-diciembre 2026 · Sergio Rosa y Asociados. Lo genera armar-tablero.py: no editar a mano.\n'
-       '   Fuente: vault-obsidian-git/clientes/sergio-rosa/REELS-2026-11.md y REELS-2026-12.md. */\nwindow.GUIONES = ' + json.dumps(D, ensure_ascii=False, indent=1) + ';\n')
+src = ('/* Guiones de enero 2027 · Sergio Rosa y Asociados. Lo genera armar-tablero.py: no editar a mano.\n'
+       '   Fuente: vault-obsidian-git/clientes/sergio-rosa/REELS-2027-01.md. */\nwindow.GUIONES = ' + json.dumps(D, ensure_ascii=False, indent=1) + ';\n')
 open('guiones.js', 'w', encoding='utf8').write(src)
 print('ok', len(T), 'temas,', sum(1 + len(t['versiones']) for t in T), 'versiones,', len(H), 'hechos')

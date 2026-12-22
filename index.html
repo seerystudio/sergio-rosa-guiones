@@ -452,7 +452,7 @@ body.list .piez{width:auto}
 </head>
 <body>
 <div class="bar">
-  <h1><i></i>Sergio Rosa y Asociados<small>guiones · diciembre-enero</small></h1>
+  <h1><i></i>Sergio Rosa y Asociados<small>guiones · enero</small></h1>
   <span class="sp"></span>
   <select class="chip" id="jump" aria-label="Ir al formato"></select>
   <button class="chip" id="enviar">Enviar <span id="prog"></span></button>
@@ -485,7 +485,7 @@ body.list .piez{width:auto}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="alerta" id="alerta" hidden>Este navegador no está guardando lo que escribís (puede ser una ventana privada). Antes de cerrar, tocá «Enviar» o bajate un respaldo.</div>
 
-<script src="guiones.js?v=2026-12-11d"></script>
+<script src="guiones.js?v=2026-12-22d"></script>
 <script>
 const D = window.GUIONES;
 const $ = s => document.querySelector(s);
@@ -690,13 +690,13 @@ function poolGuiones(){
 }
 function cardTanda(G, ahora){
   const ok = !!hecho[G.r];
-  const quien = q => q === 'E' ? 'Pregunta en off' : q === 'B' ? 'Imagen' : q === 'C' ? 'Chat de WhatsApp' : q === 'P' ? 'En pantalla' : q === 'S' ? 'Sin abogado' : q === 'K' ? 'Con abogado' : q === 'J' ? 'Hace de jefe' : q === 'W' ? 'Hace de empleado' : 'A cámara';
+  const quien = q => q === 'E' ? 'Pregunta en off' : q === 'B' ? 'Imagen' : q === 'C' ? 'Chat de WhatsApp' : q === 'P' ? 'En pantalla' : q === 'S' ? 'Sin abogado' : q === 'K' ? 'Con abogado' : q === 'J' ? 'Hace de jefe' : q === 'W' ? 'Hace de empleado' : q === 'O' ? 'Voz en off' : q === 'N' ? 'El clip de arriba' : q === 'D' ? 'El abogado, en la mesa' : q === 'M' ? 'El otro, en la mesa' : 'A cámara';
   const por = ahora && D.jornada.porque ? D.jornada.porque[G.r] : '';
   const vs = [{v: 'A', titulo: G.titulo, mecanica: 'la de la tanda', puntaje: null}].concat(G.versiones || []);
   const rec = ((G.recomendacion || '').match(/grabar\s+([ABCD])/) || [])[1];
   const sel = vs.some(x => x.v === ver[G.r]) ? ver[G.r] : (vs.some(x => x.v === rec) ? rec : 'A');
   const guion = (X, base, conOpc) => `
-        <ol>${X.lineas.map((l, i) => `<li class="${l[1] === 'E' || l[1] === 'C' || l[1] === 'P' || l[1] === 'J' ? 'e' : 'v'}${l[1] === 'C' ? ' chat' : ''}"><span class="t">${esc(l[0])}</span><div><div class="q">${quien(l[1])}</div>${E(base + '|' + i, l[2], 'tx')}${l[3] ? `<span class="nt">${esc(l[3])}</span>` : ''}</div></li>`).join('')}</ol>
+        <ol>${X.lineas.map((l, i) => `<li class="${l[1] === 'E' || l[1] === 'C' || l[1] === 'P' || l[1] === 'J' || l[1] === 'N' || l[1] === 'M' ? 'e' : 'v'}${l[1] === 'C' ? ' chat' : ''}"><span class="t">${esc(l[0])}</span><div><div class="q">${quien(l[1])}</div>${E(base + '|' + i, l[2], 'tx')}${l[3] ? `<span class="nt">${esc(l[3])}</span>` : ''}</div></li>`).join('')}</ol>
         <div class="cierres"><div><b>Cierre:</b> ${E(base + '|cierre', X.cierre)}</div></div>
         ${conOpc ? opciones(X, base) : ''}`;
   const tabs = vs.length > 1 ? `<div class="vtabs" role="group" aria-label="Versiones">${vs.map(x => `<button type="button" data-vsel="${esc(G.r)}" data-v="${x.v}" aria-pressed="${x.v === sel}">${x.v}${x.v === 'A' ? ' · ' + esc((G.tipo || '').split(' · ')[0].toLowerCase()) : ' · ' + esc(x.mecanica)}${x.puntaje ? ` <small>${x.puntaje}/10</small>` : ''}</button>`).join('')}</div>
@@ -715,7 +715,7 @@ function cardTanda(G, ahora){
     </div>`).join('');
   const refs = [Object.assign({}, G, {v: 'A', mecanica: G.tipo})].concat(G.versiones || []);
   const lado = `<aside class="card ref refside" aria-label="Reel de referencia de ${esc(G.r)}">${refs.map(X => `<div class="vblk" data-vr="${esc(G.r)}" data-v="${X.v}"${sel === X.v ? '' : ' hidden'}>
-      <p class="who">Referencia · versión <b>${X.v}</b></p>
+      <p class="who">Referencia${refs.length > 1 ? ` · versión <b>${X.v}</b>` : ''}</p>
       ${X.ej ? `<h4 class="refde">${esc(X.ejde)}</h4>
       <div class="vid" data-embed="${esc(X.ej)}"><div class="ph"><button type="button">▶ Ver la referencia</button><a href="https://www.instagram.com/reel/${esc(X.ej)}/" target="_blank" rel="noopener">abrir en Instagram ↗</a></div></div>` : '<p class="sin">Esta versión no tiene reel de referencia todavía.</p>'}
     </div>`).join('')}</aside>`;
