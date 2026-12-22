@@ -1,4 +1,4 @@
-"""Siete videos nuevos (2026-12-22), cada uno en 2 o 3 formatos que funcionaron en otras cuentas de abogados.
+"""Seis videos nuevos (2026-12-22), cada uno en 2 o 3 formatos que funcionaron en otras cuentas de abogados.
 
 Los usa armar-tablero.py. Fuente y números de cada referencia: REELS-2027-01.md del cliente.
 Quién habla: V a cámara · O voz en off · E pregunta en off · P en pantalla · B imagen · J hace de jefe ·
@@ -34,10 +34,6 @@ FORMATOS = {
    'Dos autitos de juguete sobre el escritorio. Plano cerrado de las manos para el choque y plano medio para la explicación. Los autitos quedan a la vista todo el video.'),
  'clip': ('el clip arriba y la abogada explica', 'Dd999d-hItI', '«Convivir no es casarse» · @abogada.formini (Rosario) · 930 mil vistas; lo normal en su cuenta son 3 mil',
    'Los primeros segundos, pantalla partida: arriba el clip de televisión, abajo quien explica, escuchando. Cuando termina el clip, pasa a pantalla completa. El clip hay que elegirlo: alguien que diga que vive en pareja sin casarse. Si no aparece uno, se graba la frase con otra voz y una foto.'),
- 'cafe': ('charla en un café', 'DSxeS9hihFG', '«¿Bizum yo? Ni loco» · @eomequipojuridico (España) · 1,6 millones de vistas y 29 mil me gusta',
-   'Dos personas en la mesa de un café de San Pedro. Un plano de los dos al principio y después uno de cada uno. Hablan entre ellos: nadie mira a cámara hasta el cierre.'),
- 'pantalla': ('el organismo en la pantalla', 'DTGgnNyikKk', '«Hacienda me va a odiar por decir esto» · @eomequipojuridico (España) · 4,6 millones de vistas y 109 mil me gusta',
-   'De pie al lado de un televisor o una pantalla del estudio con un esquema simple: a la izquierda «entró plata», a la derecha dos caminos. Señala cada uno mientras lo explica. El esquema se ve entero en el segundo tres.'),
 }
 
 # (código, tema, persona, palabra, recomendada, por qué, [versiones])
@@ -232,35 +228,6 @@ TEMAS = [
   'Si estás en esa situación, comentá CONSULTA o mandanos un mensaje.',
   ['Veinte años juntos, sin casarse. Él fallece. ¿Ella se queda con la casa?', 'Vivían juntos hace veinte años. Los hijos de él le pidieron la casa.', '¿De quién es la casa si nunca se casaron?', 'Cuidó esa casa veinte años. No está a su nombre.'],
   ['Si estás en esa situación, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo a alguien que convive. Y si tenés una duda, comentá CONSULTA.'], '≈40 s')]),
-
-('R-32', '«Yo no acepto transferencias, me agarra ARCA»', 'amplio', 'CONSULTA', 'A',
- 'es la especialidad del titular y nunca tuvo un reel. La cuenta de referencia tiene tres videos por encima del millón, dos sobre impuestos.', [
- ('A', 'cafe', '«Transferencia no, que me agarra ARCA»', [
-  L('0:00', 'D', 'Pago yo y me transferís tu parte.', 'Gancho · los dos en la mesa del café'),
-  L('0:02', 'M', '¿Transferencia? Ni loco. Me agarra ARCA.', 'Gancho'),
-  L('0:05', 'D', '¿Por un café?'),
-  L('0:07', 'M', 'Por lo que sea. Mi cuñado cerró la cuenta por eso.', 'Problema'),
-  L('0:11', 'D', 'ARCA puede ver los movimientos. Pero que te entre plata no quiere decir que ganaste plata.', AV + ' · Explica el problema'),
-  L('0:18', 'M', '¿Y cómo saben la diferencia?'),
-  L('0:20', 'D', 'Te la preguntan. Y ahí tenés que poder mostrar de dónde salió.', AV + ' · Explica el problema'),
-  L('0:26', 'M', '¿Y si vendo cosas y me pagan ahí?'),
-  L('0:28', 'D', 'Eso ya es un negocio. Va en otra cuenta, y se declara.', AV + ' · Muestra la solución'),
-  L('0:33', 'M', '¿Y con lo demás?'),
-  L('0:35', 'D', 'Guardá el comprobante de lo que vendiste o te prestaron. Si algún día preguntan, contestás con eso.', AV + ' · Explica la solución')],
-  'Si te llegó un aviso de ARCA, comentá CONSULTA o mandanos un mensaje.',
-  ['¿Transferencia? Ni loco. Me agarra ARCA.', 'Dame efectivo, que ARCA me mira todo.', 'Cerré la cuenta para que ARCA no me vea.', '¿Me vas a transferir? ¿Vos querés que me caiga ARCA?'],
-  ['Si te llegó un aviso de ARCA, comentá CONSULTA o mandanos un mensaje.', '¿Tenés un cuñado así? Mandáselo. Y si te llegó un aviso, comentá CONSULTA.'], '≈45 s'),
- ('B', 'pantalla', 'Lo que ARCA mira cuando te transfieren', [
-  L('0:00', 'V', 'Esto es lo que mira ARCA cuando te entra una transferencia.', 'Gancho · el logo de ARCA grande en la pantalla'),
-  L('0:04', 'V', 'Te entró plata. Desde afuera, no saben si es un sueldo o si vendiste la moto.', AV + ' · Problema · en la pantalla: ENTRÓ PLATA'),
-  L('0:11', 'V', 'Si no coincide con lo que declarás, te pueden pedir que lo expliques.', AV + ' · Explica el problema'),
-  L('0:17', 'V', 'Y ahí hay dos caminos.', 'Muestra la solución · se abren las dos flechas'),
-  L('0:20', 'V', 'En este tenés el papel de lo que vendiste. Lo mostrás y se termina ahí.', AV + ' · Explica la solución'),
-  L('0:26', 'V', 'En este no guardaste nada, y empieza un problema que se podía evitar.', AV + ' · Explica la solución'),
-  L('0:32', 'V', 'Si ya te llegó la notificación, no contestes de apuro. Lo que respondas queda.', AV + ' · Explica la solución')],
-  'Si te llegó un aviso de ARCA, comentá CONSULTA o mandanos un mensaje.',
-  ['Esto es lo que mira ARCA cuando te entra una transferencia.', 'Te llegó un aviso de ARCA. No contestes todavía.', 'Vendiste la moto y te transfirieron. ¿Y ahora?', 'A ARCA no le importa cuánto te entró. Le importa si lo podés explicar.'],
-  ['Si te llegó un aviso de ARCA, comentá CONSULTA o mandanos un mensaje.', 'Antes de contestarle a ARCA, comentá CONSULTA.'], '≈40 s')]),
 ]
 
 PORQUE = {
@@ -270,5 +237,4 @@ PORQUE = {
   'R-29': 'No hace falta grabar a nadie si va la versión A.',
   'R-30': 'Se graba en diez minutos, en el escritorio.',
   'R-31': 'Pieza suelta: la herencia rozó el millón de vistas en dos cuentas argentinas.',
-  'R-32': 'La especialidad del titular, en una mesa de café.',
 }

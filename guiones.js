@@ -1,9 +1,9 @@
 /* Guiones de enero 2027 · Sergio Rosa y Asociados. Lo genera armar-tablero.py: no editar a mano.
    Fuente: vault-obsidian-git/clientes/sergio-rosa/REELS-2027-01.md. */
 window.GUIONES = {
- "titulo": "Siete videos nuevos, con formatos que ya funcionaron.",
+ "titulo": "Siete videos, con formatos que ya funcionaron.",
  "intro": [
-  "Actualizado el 22-12. Los guiones anteriores salieron. Estos siete usan formatos que ya funcionaron en otras cuentas de abogados, la mayoría argentinas y varias de este mes.",
+  "Actualizado el 22-12. De los guiones anteriores queda solo «La noticia, explicada por el penalista». Los otros seis son nuevos y usan formatos que ya funcionaron en otras cuentas de abogados, la mayoría argentinas y varias de este mes.",
   "La presentación ya tiene su formato elegido. En los demás, tocá las letras A, B o C para cambiarlo: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia, con sus números.",
   "Son opciones para elegir: el orden es una sugerencia y se publica uno por semana.",
   "Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.",
@@ -1055,157 +1055,165 @@ window.GUIONES = {
     ]
    },
    {
-    "r": "R-32",
-    "tipo": "Charla en un café · amplio · CONSULTA",
-    "titulo": "«Yo no acepto transferencias, me agarra ARCA»",
-    "meta": "Duración ≈45 s · amplio · cierra en CONSULTA",
-    "ej": "DSxeS9hihFG",
-    "ejde": "«¿Bizum yo? Ni loco» · @eomequipojuridico (España) · 1,6 millones de vistas y 29 mil me gusta",
-    "nota": "Dos personas en la mesa de un café de San Pedro. Un plano de los dos al principio y después uno de cada uno. Hablan entre ellos: nadie mira a cámara hasta el cierre.",
+    "r": "R-23",
+    "tipo": "Comentar la noticia · amplio · CONSULTA",
+    "titulo": "La noticia, explicada por el penalista",
+    "meta": "Duración ≈40 s · amplio · cierra en CONSULTA",
+    "ej": "Dffuchyqcni",
+    "ejde": "«Narco créditos» · @dr.abdala.abogado (2,7 M, 15,5 mil compartidos, orgánico)",
+    "nota": "Sentado, plano cerrado, una palabra gigante arriba con el tema de la noticia. Habla como si se lo contara a un amigo. Solo casos públicos.",
     "lineas": [
      [
       "0:00",
-      "D",
-      "Pago yo y me transferís tu parte.",
-      "Gancho · los dos en la mesa del café"
+      "V",
+      "¿Viste lo de …? Te explico qué puede pasar ahora.",
+      "Hook · en pantalla, gigante: la palabra de la noticia"
      ],
      [
-      "0:02",
-      "M",
-      "¿Transferencia? Ni loco. Me agarra ARCA.",
-      "Gancho"
-     ],
-     [
-      "0:05",
-      "D",
-      "¿Por un café?",
-      ""
-     ],
-     [
-      "0:07",
-      "M",
-      "Por lo que sea. Mi cuñado cerró la cuenta por eso.",
+      "0:04",
+      "V",
+      "Lo que pasó, en una frase.",
       "Problema"
      ],
      [
-      "0:11",
-      "D",
-      "ARCA puede ver los movimientos. Pero que te entre plata no quiere decir que ganaste plata.",
+      "0:08",
+      "V",
+      "Qué es eso para la ley, en palabras de la calle, y por qué es grave.",
       "A validar · Explica el problema"
      ],
      [
-      "0:18",
-      "M",
-      "¿Y cómo saben la diferencia?",
-      ""
-     ],
-     [
-      "0:20",
-      "D",
-      "Te la preguntan. Y ahí tenés que poder mostrar de dónde salió.",
-      "A validar · Explica el problema"
-     ],
-     [
-      "0:26",
-      "M",
-      "¿Y si vendo cosas y me pagan ahí?",
-      ""
-     ],
-     [
-      "0:28",
-      "D",
-      "Eso ya es un negocio. Va en otra cuenta, y se declara.",
+      "0:16",
+      "V",
+      "Qué se hace en un caso así: denuncia, abogado, qué no tocar.",
       "A validar · Muestra la solución"
      ],
      [
-      "0:33",
-      "M",
-      "¿Y con lo demás?",
-      ""
+      "0:23",
+      "V",
+      "Por qué ese paso importa y qué pasa si no se hace.",
+      "A validar · Explica la solución"
      ],
      [
-      "0:35",
-      "D",
-      "Guardá el comprobante de lo que vendiste o te prestaron. Si algún día preguntan, contestás con eso.",
-      "A validar · Explica la solución"
+      "0:30",
+      "V",
+      "Si alguna vez te pasa algo parecido, eso es lo primero.",
+      ""
      ]
     ],
-    "cierre": "Si te llegó un aviso de ARCA, comentá CONSULTA o mandanos un mensaje.",
+    "cierre": "Si tenés una duda, comentá CONSULTA o mandanos un mensaje.",
     "hooks": [
-     "¿Transferencia? Ni loco. Me agarra ARCA.",
-     "Dame efectivo, que ARCA me mira todo.",
-     "Cerré la cuenta para que ARCA no me vea.",
-     "¿Me vas a transferir? ¿Vos querés que me caiga ARCA?"
+     "¿Viste lo de …? Te explico qué puede pasar ahora.",
+     "Todos hablan de …. Esto es lo que nadie explica.",
+     "Lo de … no es tan simple. Te cuento."
     ],
     "cierres": [
-     "Si te llegó un aviso de ARCA, comentá CONSULTA o mandanos un mensaje.",
-     "¿Tenés un cuñado así? Mandáselo. Y si te llegó un aviso, comentá CONSULTA."
+     "Si tenés una duda, comentá CONSULTA o mandanos un mensaje.",
+     "Mandáselo a alguien que está hablando de esto."
     ],
     "hookIdx": 0,
-    "recomendacion": "grabar A — es la especialidad del titular y nunca tuvo un reel. La cuenta de referencia tiene tres videos por encima del millón, dos sobre impuestos.",
+    "recomendacion": "grabar A — es la única cuenta del nicho con orgánico enorme (@dr.abdala.abogado, 2,7 M y 15,5 mil compartidos) y es penal, la materia del estudio que todavía no tuvo un reel. La noticia la elige el penalista la semana que se graba: solo casos públicos, sin nombrar culpables.",
     "versiones": [
      {
       "v": "B",
-      "titulo": "Lo que ARCA mira cuando te transfieren",
-      "mecanica": "el organismo en la pantalla",
-      "meta": "Duración ≈40 s",
-      "ej": "DTGgnNyikKk",
-      "ejde": "«Hacienda me va a odiar por decir esto» · @eomequipojuridico (España) · 4,6 millones de vistas y 109 mil me gusta",
-      "nota": "De pie al lado de un televisor o una pantalla del estudio con un esquema simple: a la izquierda «entró plata», a la derecha dos caminos. Señala cada uno mientras lo explica. El esquema se ve entero en el segundo tres.",
+      "titulo": "¿Qué hacés si te pasa lo de la noticia?",
+      "mecanica": "pregunta en placa",
+      "meta": "Duración ≈35 s",
+      "ej": "De7zcEUIAs5",
+      "ejde": "«¿Quién cobra la indemnización cuando fallece el trabajador?» · @derechosart (128 mil, 13 veces su normal)",
+      "nota": "La pregunta escrita grande desde el primer cuadro; el abogado contesta de frente, plano cerrado.",
       "lineas": [
        [
         "0:00",
-        "V",
-        "Esto es lo que mira ARCA cuando te entra una transferencia.",
-        "Gancho · el logo de ARCA grande en la pantalla"
+        "P",
+        "¿QUÉ HACÉS SI TE PASA ESTO?",
+        "Hook · la pregunta grande desde el primer cuadro, con la palabra de la noticia"
        ],
        [
-        "0:04",
+        "0:03",
         "V",
-        "Te entró plata. Desde afuera, no saben si es un sueldo o si vendiste la moto.",
-        "A validar · Problema · en la pantalla: ENTRÓ PLATA"
+        "Esta semana todos hablan de …. Pero lo que importa es qué harías vos.",
+        "Problema"
        ],
        [
-        "0:11",
+        "0:08",
         "V",
-        "Si no coincide con lo que declarás, te pueden pedir que lo expliques.",
+        "Lo que la mayoría hace mal en un caso así, y por qué después complica todo.",
         "A validar · Explica el problema"
        ],
        [
-        "0:17",
+        "0:16",
         "V",
-        "Y ahí hay dos caminos.",
-        "Muestra la solución · se abren las dos flechas"
+        "Lo que hay que hacer, en orden.",
+        "A validar · Muestra la solución"
        ],
        [
-        "0:20",
+        "0:24",
         "V",
-        "En este tenés el papel de lo que vendiste. Lo mostrás y se termina ahí.",
-        "A validar · Explica la solución"
-       ],
-       [
-        "0:26",
-        "V",
-        "En este no guardaste nada, y empieza un problema que se podía evitar.",
-        "A validar · Explica la solución"
-       ],
-       [
-        "0:32",
-        "V",
-        "Si ya te llegó la notificación, no contestes de apuro. Lo que respondas queda.",
+        "Por qué ese orden: qué se cuida con cada paso.",
         "A validar · Explica la solución"
        ]
       ],
-      "cierre": "Si te llegó un aviso de ARCA, comentá CONSULTA o mandanos un mensaje.",
+      "cierre": "Si te pasó algo así, comentá CONSULTA o mandanos un mensaje.",
       "hooks": [
-       "Esto es lo que mira ARCA cuando te entra una transferencia.",
-       "Te llegó un aviso de ARCA. No contestes todavía.",
-       "Vendiste la moto y te transfirieron. ¿Y ahora?",
-       "A ARCA no le importa cuánto te entró. Le importa si lo podés explicar."
+       "¿Qué hacés si te pasa lo de …?",
+       "Lo de … le puede pasar a cualquiera. Esto es lo que hacés.",
+       "Esta semana todos hablan de …. Lo que importa es esto."
       ],
       "cierres": [
-       "Si te llegó un aviso de ARCA, comentá CONSULTA o mandanos un mensaje.",
-       "Antes de contestarle a ARCA, comentá CONSULTA."
+       "Si te pasó algo así, comentá CONSULTA o mandanos un mensaje.",
+       "Mandáselo a alguien que lo necesite."
+      ],
+      "hookIdx": 0
+     },
+     {
+      "v": "C",
+      "titulo": "¿Es verdad lo que dicen de la noticia?",
+      "mecanica": "¿es verdad?",
+      "meta": "Duración ≈35 s",
+      "ej": "DfDWRLStGwO",
+      "ejde": "«¿Ya no hay multas con la Ley Bases?» · @ani.petratti.abogada",
+      "nota": "Sentado a una mesa con el celular en la mano, como si leyera la pregunta. La pregunta en una caja en el primer cuadro; papeles de b-roll a la mitad.",
+      "lineas": [
+       [
+        "0:00",
+        "P",
+        "¿Es verdad que …?",
+        "Hook · la frase que circula, en una caja"
+       ],
+       [
+        "0:03",
+        "V",
+        "Es lo que más se repite esta semana con lo de ….",
+        "Problema · con el celular en la mano"
+       ],
+       [
+        "0:07",
+        "V",
+        "Qué parte es cierta y qué parte no, y por qué se confunde.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:15",
+        "V",
+        "Lo que dice la ley de verdad, en una frase.",
+        "A validar · Muestra la solución"
+       ],
+       [
+        "0:21",
+        "V",
+        "Qué quiere decir eso para vos, en la vida de todos los días.",
+        "A validar · Explica la solución"
+       ]
+      ],
+      "cierre": "Si tenés una duda, comentá CONSULTA o mandanos un mensaje.",
+      "hooks": [
+       "¿Es verdad que …?",
+       "Lo que se dice de … no es tan así.",
+       "Esto se repite mucho esta semana. Y está mal."
+      ],
+      "cierres": [
+       "Si tenés una duda, comentá CONSULTA o mandanos un mensaje.",
+       "Mandáselo al que lo compartió."
       ],
       "hookIdx": 0
      }
@@ -1772,7 +1780,7 @@ window.GUIONES = {
    "R-29",
    "R-30",
    "R-31",
-   "R-32"
+   "R-23"
   ],
   "porque": {
    "R-25": "La presentación del estudio, con un solo formato: ya está elegido.",
@@ -1781,7 +1789,7 @@ window.GUIONES = {
    "R-29": "No hace falta grabar a nadie si va la versión A.",
    "R-30": "Se graba en diez minutos, en el escritorio.",
    "R-31": "Pieza suelta: la herencia rozó el millón de vistas en dos cuentas argentinas.",
-   "R-32": "La especialidad del titular, en una mesa de café."
+   "R-23": "El penalista comenta la noticia del momento."
   }
  },
  "hechos": [

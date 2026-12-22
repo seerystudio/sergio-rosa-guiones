@@ -878,19 +878,19 @@ H += [
   publicado('T01', 'Publicado el 10-12 · 741 vistas al 11-12 · en colaboración', 'Dgx_RnkxxGy'),
 ]
 
-# ── Enero 2027 (22-12): ocho videos nuevos con formatos de otras cuentas. R-21 a R-24 quedaron afuera (no gustaron) ──
+# ── Enero 2027 (22-12): seis videos nuevos con formatos de otras cuentas, más R-23. R-21, R-22 y R-24 quedaron afuera (no gustaron) ──
 import guiones_enero as EN
 F.update(EN.FORMATOS)
 for r, tit, per, pal, rec, porque, vs in EN.TEMAS:
     T.append(tema(r, tit, per, pal, rec, porque, [ver(v, f, t, lin, cie, hk, ci, 'Duración ' + dur) for v, f, t, lin, cie, hk, ci, dur in vs]))
     POR_TEMA[r] = T[-1]
-ORDEN = [t[0] for t in EN.TEMAS]
-PORQUE = EN.PORQUE
+ORDEN = [t[0] for t in EN.TEMAS] + ['R-23']  # R-23 ya estaba y se queda
+PORQUE = {**EN.PORQUE, 'R-23': 'El penalista comenta la noticia del momento.'}
 
 D = {
-  'titulo': 'Siete videos nuevos, con formatos que ya funcionaron.',
+  'titulo': 'Siete videos, con formatos que ya funcionaron.',
   'intro': [
-    'Actualizado el 22-12. Los guiones anteriores salieron. Estos siete usan formatos que ya funcionaron en otras cuentas de abogados, la mayoría argentinas y varias de este mes.',
+    'Actualizado el 22-12. De los guiones anteriores queda solo «La noticia, explicada por el penalista». Los otros seis son nuevos y usan formatos que ya funcionaron en otras cuentas de abogados, la mayoría argentinas y varias de este mes.',
     'La presentación ya tiene su formato elegido. En los demás, tocá las letras A, B o C para cambiarlo: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia, con sus números.',
     'Son opciones para elegir: el orden es una sugerencia y se publica uno por semana.',
     'Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.',
