@@ -5,6 +5,7 @@ window.GUIONES = {
  "intro": [
   "Actualizado el 22-12. De los guiones anteriores queda solo «La noticia, explicada por el penalista». Los otros seis son nuevos y usan formatos que ya funcionaron en otras cuentas de abogados, la mayoría argentinas y varias de este mes.",
   "La presentación y «Te pagan una parte en mano» ya tienen su formato elegido. En los demás, tocá las letras A, B o C para cambiarlo: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia, con sus números.",
+  "Tres guiones ya tienen una muestra animada para ver al lado: el pozo (R-27), la lesión en el trabajo (R-29) y el sueldo en mano (R-33).",
   "Son opciones para elegir: el orden es una sugerencia y se publica uno por semana.",
   "Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.",
   "Lo marcado «A validar» lo tiene que confirmar Sergio antes de publicar. Ninguno lleva montos, plazos ni artículos de ley."
@@ -1740,5 +1741,25 @@ window.GUIONES = {
   "F-25",
   "T09",
   "T01"
- ]
+ ],
+ "muestras": {
+  "R-27": {
+   "v": "B",
+   "archivo": "r27",
+   "titulo": "Un pozo te rompió la moto",
+   "nota": "Es una prueba para ver el estilo. La voz es provisoria y falta que Sergio valide el texto."
+  },
+  "R-29": {
+   "v": "A",
+   "archivo": "r29",
+   "titulo": "¿Y ahora quién me paga el mes?",
+   "nota": "Es una prueba para ver el estilo. La voz es provisoria y falta que Sergio valide el texto."
+  },
+  "R-33": {
+   "v": "A",
+   "archivo": "r33",
+   "titulo": "Lo que no dice tu recibo",
+   "nota": "Es una prueba para ver el estilo. La voz es provisoria y falta que Sergio valide el texto."
+  }
+ }
 };

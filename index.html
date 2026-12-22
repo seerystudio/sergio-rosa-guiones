@@ -75,6 +75,9 @@ select.chip option{background:var(--negro-2);color:var(--hueso)}
 .fijo .guardado{font-size:12px;color:var(--gris-2);margin:6px 0 0;min-height:1em}
 .ref .who b{color:var(--hueso);font-weight:600}
 .vid{position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:var(--negro-3);border:1px solid var(--linea);display:grid;place-items:center}
+.vid video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;object-fit:contain}
+.muestra{border-bottom:1px solid var(--linea);padding-bottom:16px}
+.muestra .mnota{margin:10px 0 0;font-size:13px;color:var(--gris)}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
 .vid .ph{display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--gris);text-align:center;padding:22px;font-size:14px}
 .vid .ph button{border:1px solid var(--naranja);background:var(--naranja);color:#fff;border-radius:100px;padding:12px 22px;font-weight:600;transition:transform .3s var(--sal)}
@@ -237,6 +240,7 @@ body.list .par .g{flex:0 0 450px;max-width:450px}
   body.list .par .g{flex:none;width:100%;max-width:none}
   body.list .refside{order:-1;width:auto;align-self:stretch;position:static}
   body.list .refside .vid{max-width:220px}
+  body.list .refside .muestra .vid{max-width:none}
 }
 body.list .vid{max-width:300px;margin:0 auto;width:100%}
 .scripts{display:flex;gap:24px;align-items:flex-start}
@@ -714,7 +718,14 @@ function cardTanda(G, ahora){
       ${X.nota ? `<div class="sec"><p class="lab">Grabación</p><p class="gnota" style="margin:0">${esc(X.nota)}</p></div>` : ''}
     </div>`).join('');
   const refs = [Object.assign({}, G, {v: 'A', mecanica: G.tipo})].concat(G.versiones || []);
-  const lado = `<aside class="card ref refside" aria-label="Reel de referencia de ${esc(G.r)}">${refs.map(X => `<div class="vblk" data-vr="${esc(G.r)}" data-v="${X.v}"${sel === X.v ? '' : ' hidden'}>
+  const M = (D.muestras || {})[G.r];
+  const muestra = M ? `<div class="muestra">
+      <p class="who">Muestra animada${refs.length > 1 ? ` · versión <b>${esc(M.v)}</b>` : ''}</p>
+      <h4 class="refde">${esc(M.titulo)}</h4>
+      <div class="vid"><video controls playsinline preload="none" poster="muestras/${esc(M.archivo)}.jpg" src="muestras/${esc(M.archivo)}.mp4" aria-label="Muestra animada: ${esc(M.titulo)}"></video></div>
+      <p class="mnota">${esc(M.nota)}</p>
+    </div>` : '';
+  const lado = `<aside class="card ref refside" aria-label="${M ? 'Muestra animada y reel' : 'Reel'} de referencia de ${esc(G.r)}">${muestra}${refs.map(X => `<div class="vblk" data-vr="${esc(G.r)}" data-v="${X.v}"${sel === X.v ? '' : ' hidden'}>
       <p class="who">Referencia${refs.length > 1 ? ` · versión <b>${X.v}</b>` : ''}</p>
       ${X.ej ? `<h4 class="refde">${esc(X.ejde)}</h4>
       <div class="vid" data-embed="${esc(X.ej)}"><div class="ph"><button type="button">▶ Ver la referencia</button><a href="https://www.instagram.com/reel/${esc(X.ej)}/" target="_blank" rel="noopener">abrir en Instagram ↗</a></div></div>` : '<p class="sin">Esta versión no tiene reel de referencia todavía.</p>'}
@@ -1556,7 +1567,7 @@ const zoomAt = (f, cx, cy) => {
 const pts = new Map(); let last = null, pinch = null;
 vp.addEventListener('pointerdown', e => {
   if (document.body.classList.contains('list')) return;
-  if (e.target.closest('button,a,input,label,summary,select,iframe,pre,textarea,details,.beats,.cap')) return;
+  if (e.target.closest('button,a,input,label,summary,select,iframe,video,pre,textarea,details,.beats,.cap')) return;
   vp.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]);
   last = [e.clientX, e.clientY]; vp.classList.add('drag');
 });

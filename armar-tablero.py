@@ -887,11 +887,20 @@ for r, tit, per, pal, rec, porque, vs in EN.TEMAS:
 ORDEN = [t[0] for t in EN.TEMAS] + ['R-23']  # R-23 ya estaba y se queda
 PORQUE = {**EN.PORQUE, 'R-23': 'El penalista comenta la noticia del momento.'}
 
+# Animados de muestra (22-12): salen de vault-obsidian-git/clientes/sergio-rosa/animados-2026-12, achicados a 720 px en muestras/
+NM = 'Es una prueba para ver el estilo. La voz es provisoria y falta que Sergio valide el texto.'
+MUESTRAS = {
+  'R-27': {'v': 'B', 'archivo': 'r27', 'titulo': 'Un pozo te rompió la moto', 'nota': NM},
+  'R-29': {'v': 'A', 'archivo': 'r29', 'titulo': '¿Y ahora quién me paga el mes?', 'nota': NM},
+  'R-33': {'v': 'A', 'archivo': 'r33', 'titulo': 'Lo que no dice tu recibo', 'nota': NM},
+}
+
 D = {
   'titulo': 'Siete videos, con formatos que ya funcionaron.',
   'intro': [
     'Actualizado el 22-12. De los guiones anteriores queda solo «La noticia, explicada por el penalista». Los otros seis son nuevos y usan formatos que ya funcionaron en otras cuentas de abogados, la mayoría argentinas y varias de este mes.',
     'La presentación y «Te pagan una parte en mano» ya tienen su formato elegido. En los demás, tocá las letras A, B o C para cambiarlo: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia, con sus números.',
+    'Tres guiones ya tienen una muestra animada para ver al lado: el pozo (R-27), la lesión en el trabajo (R-29) y el sueldo en mano (R-33).',
     'Son opciones para elegir: el orden es una sugerencia y se publica uno por semana.',
     'Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.',
     'Lo marcado «A validar» lo tiene que confirmar Sergio antes de publicar. Ninguno lleva montos, plazos ni artículos de ley.',
@@ -906,6 +915,7 @@ D = {
             'items': [POR_TEMA[r] for r in ORDEN] + H, 'variaciones': []},
   'jornada': {'orden': ORDEN, 'porque': PORQUE},
   'hechos': [h['r'] for h in H],
+  'muestras': MUESTRAS,
 }
 src = ('/* Guiones de enero 2027 · Sergio Rosa y Asociados. Lo genera armar-tablero.py: no editar a mano.\n'
        '   Fuente: vault-obsidian-git/clientes/sergio-rosa/REELS-2027-01.md. */\nwindow.GUIONES = ' + json.dumps(D, ensure_ascii=False, indent=1) + ';\n')
