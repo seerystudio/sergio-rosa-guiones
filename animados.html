@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Videos animados · Sergio Rosa y Asociados</title>
+<meta name="description" content="Tres videos animados de prueba para Sergio Rosa y Asociados.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:'General Sans';src:url(assets/generalsans-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'General Sans';src:url(assets/generalsans-600.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Cabinet Grotesk';src:url(assets/cabinetgrotesk-800.woff2) format('woff2');font-weight:800;font-display:swap}
+:root{--negro:#0E0E0E;--negro-3:#1C1C1C;--hueso:#F5F4F2;--gris:#A2A29E;--naranja:#FF4D00;--linea:rgba(255,255,255,.11);--linea-2:rgba(255,255,255,.2);
+  --sans:'General Sans',system-ui,sans-serif;--tit:'Cabinet Grotesk','General Sans',system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--hueso);background:var(--negro);font-size:16px;line-height:1.5;letter-spacing:-.011em;-webkit-font-smoothing:antialiased}
+:focus-visible{outline:2px solid var(--naranja);outline-offset:3px}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;background:var(--negro);border-bottom:1px solid var(--linea)}
+.bar b{font-family:var(--tit);font-size:19px;font-weight:800;letter-spacing:-.03em;display:flex;align-items:center;gap:10px}
+.bar b i{width:8px;height:8px;border-radius:50%;background:var(--naranja);flex:none}
+.bar a{border:1px solid var(--linea-2);border-radius:100px;padding:7px 14px;font-size:13px;font-weight:600;white-space:nowrap;color:var(--hueso);text-decoration:none}
+.bar a:hover{border-color:var(--naranja)}
+main{max-width:1160px;margin:0 auto;padding:44px 20px 72px}
+h1{font-family:var(--tit);font-size:clamp(34px,5vw,54px);font-weight:800;letter-spacing:-.035em;line-height:1;margin:0 0 14px}
+main>p{max-width:58ch;margin:0 0 36px;color:var(--gris)}
+.fila{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+video{display:block;width:100%;aspect-ratio:9/16;border-radius:12px;border:1px solid var(--linea);background:var(--negro-3);object-fit:cover}
+h2{font-family:var(--tit);font-size:22px;font-weight:800;letter-spacing:-.025em;line-height:1.15;margin:14px 0 2px}
+.fila p{margin:0;font-size:14px;color:var(--gris)}
+@media (max-width:760px){main{padding-top:32px}.fila{grid-template-columns:minmax(0,380px);justify-content:center;gap:40px}}
+</style>
+</head>
+<body>
+<div class="bar"><b><i></i>Sergio Rosa y Asociados</b><a href="./">Ver los guiones</a></div>
+<main>
+  <h1>Videos animados</h1>
+  <p>Tres pruebas para ver el estilo. La voz es provisoria y Sergio todavía tiene que validar lo que dicen.</p>
+  <div class="fila">
+    <article><video controls playsinline preload="none" poster="muestras/r27.jpg" src="muestras/r27.mp4" aria-label="Un pozo te rompió la moto"></video><h2>Un pozo te rompió la moto</h2><p>32 segundos</p></article>
+    <article><video controls playsinline preload="none" poster="muestras/r29.jpg" src="muestras/r29.mp4" aria-label="¿Y ahora quién me paga el mes?"></video><h2>¿Y ahora quién me paga el mes?</h2><p>35 segundos</p></article>
+    <article><video controls playsinline preload="none" poster="muestras/r33.jpg" src="muestras/r33.mp4" aria-label="Lo que no dice tu recibo"></video><h2>Lo que no dice tu recibo</h2><p>40 segundos</p></article>
+  </div>
+</main>
+<script>
+/* suena uno por vez */
+const vs = [...document.querySelectorAll('video')];
+vs.forEach(v => v.addEventListener('play', () => vs.forEach(o => { if (o !== v) o.pause(); })));
+</script>
+</body>
+</html>

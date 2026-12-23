@@ -45,6 +45,8 @@ a{color:inherit}
 .seg button[aria-pressed="true"]{background:var(--hueso);color:var(--negro)}
 .chip{border:1px solid var(--linea-2);background:rgba(255,255,255,.03);border-radius:100px;padding:7px 14px;font-size:13px;font-weight:600;white-space:nowrap;color:var(--hueso)}
 .chip[aria-pressed="true"]{border-color:var(--naranja);background:var(--naranja);color:#fff}
+a.chip{text-decoration:none}
+a.chip:hover{border-color:var(--naranja)}
 select.chip{appearance:none}
 select.chip option{background:var(--negro-2);color:var(--hueso)}
 
@@ -75,9 +77,6 @@ select.chip option{background:var(--negro-2);color:var(--hueso)}
 .fijo .guardado{font-size:12px;color:var(--gris-2);margin:6px 0 0;min-height:1em}
 .ref .who b{color:var(--hueso);font-weight:600}
 .vid{position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:var(--negro-3);border:1px solid var(--linea);display:grid;place-items:center}
-.vid video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;object-fit:contain}
-.muestra{border-bottom:1px solid var(--linea);padding-bottom:16px}
-.muestra .mnota{margin:10px 0 0;font-size:13px;color:var(--gris)}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
 .vid .ph{display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--gris);text-align:center;padding:22px;font-size:14px}
 .vid .ph button{border:1px solid var(--naranja);background:var(--naranja);color:#fff;border-radius:100px;padding:12px 22px;font-weight:600;transition:transform .3s var(--sal)}
@@ -244,7 +243,6 @@ body.list .par .g{flex:0 0 450px;max-width:450px}
   body.list .par .g{flex:none;width:100%;max-width:none}
   body.list .refside{order:-1;width:auto;align-self:stretch;position:static}
   body.list .refside .vid{max-width:220px}
-  body.list .refside .muestra .vid{max-width:none}
 }
 body.list .vid{max-width:300px;margin:0 auto;width:100%}
 .scripts{display:flex;gap:24px;align-items:flex-start}
@@ -258,7 +256,8 @@ body.onlypicks .row:not(:has(.g.pick)){display:none}
   .chip,.seg button{padding:6px 10px;font-size:12px}
   select.chip{max-width:84px}
 }
-@media (max-width:480px){.seg{display:none}}
+.solo-cel{display:none}
+@media (max-width:480px){.seg,.bar .sm{display:none}.solo-cel{display:inline}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
 /* respuestas */
@@ -460,8 +459,9 @@ body.list .piez{width:auto}
 </head>
 <body>
 <div class="bar">
-  <h1><i></i>Sergio Rosa y Asociados<small>guiones · enero</small></h1>
+  <h1><i></i><span>Sergio Rosa<span class="sm"> y Asociados</span></span><small>guiones · enero</small></h1>
   <span class="sp"></span>
+  <a class="chip" href="animados.html"><span class="sm">Videos animados</span><span class="solo-cel">Animados</span></a>
   <select class="chip" id="jump" aria-label="Ir al formato"></select>
   <button class="chip" id="enviar">Enviar <span id="prog"></span></button>
   <div class="seg" role="group" aria-label="Vista">
@@ -493,7 +493,7 @@ body.list .piez{width:auto}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="alerta" id="alerta" hidden>Este navegador no está guardando lo que escribís (puede ser una ventana privada). Antes de cerrar, tocá «Enviar» o bajate un respaldo.</div>
 
-<script src="guiones.js?v=2026-12-23c"></script>
+<script src="guiones.js?v=2026-12-23d"></script>
 <script>
 const D = window.GUIONES;
 const $ = s => document.querySelector(s);
@@ -699,25 +699,25 @@ function poolGuiones(){
   }));
   return out;
 }
-function cardTanda(G, ahora, anim){
+function cardTanda(G, ahora){
   const ok = !!hecho[G.r];
   const quien = q => q === 'E' ? 'Pregunta en off' : q === 'B' ? 'Imagen' : q === 'C' ? 'Chat de WhatsApp' : q === 'P' ? 'En pantalla' : q === 'S' ? 'Sin abogado' : q === 'K' ? 'Con abogado' : q === 'J' ? 'Hace de jefe' : q === 'W' ? 'Hace de empleado' : q === 'O' ? 'Voz en off' : q === 'N' ? 'El clip de arriba' : q === 'D' ? 'El abogado, en la mesa' : q === 'M' ? 'El otro, en la mesa' : 'A cámara';
   const por = ahora && D.jornada.porque ? D.jornada.porque[G.r] : '';
-  const v0 = G.v || 'A', base0 = anim || v0 === 'A' ? G.r : G.r + '-' + v0;
+  const v0 = G.v || 'A', base0 = v0 === 'A' ? G.r : G.r + '-' + v0;
   const vs = [{v: v0, titulo: G.titulo, mecanica: 'la de la tanda', puntaje: null}].concat(G.versiones || []);
-  const rec = ((G.recomendacion || '').match(/grabar\s+([ABCD])/) || [])[1];
+  const rec = ((G.recomendacion || '').match(/grabar\s+([A-E])/) || [])[1];
   const sel = vs.some(x => x.v === ver[G.r]) ? ver[G.r] : (vs.some(x => x.v === rec) ? rec : v0);
   const guion = (X, base, conOpc) => `
-        <ol>${X.lineas.map((l, i) => `<li class="${l[1] === 'E' || l[1] === 'C' || l[1] === 'P' || l[1] === 'J' || l[1] === 'N' || l[1] === 'M' ? 'e' : 'v'}${l[1] === 'C' ? ' chat' : ''}"><span class="t">${esc(l[0])}</span><div><div class="q">${quien(l[1])}</div>${E(base + '|' + i, l[2], 'tx')}${l[3] ? `<span class="nt">${esc(l[3])}</span>` : ''}</div></li>`).join('')}</ol>
+        <ol>${X.lineas.map((l, i) => `<li class="${l[1] === 'E' || l[1] === 'C' || l[1] === 'P' || l[1] === 'J' || l[1] === 'N' || l[1] === 'M' || l[1] === '1' ? 'e' : 'v'}${l[1] === 'C' ? ' chat' : ''}"><span class="t">${esc(l[0])}</span><div><div class="q">${(X.voces || {})[l[1]] ? esc(X.voces[l[1]]) : quien(l[1])}</div>${E(base + '|' + i, l[2], 'tx')}${l[3] ? `<span class="nt">${esc(l[3])}</span>` : ''}</div></li>`).join('')}</ol>
         <div class="cierres"><div><b>Cierre:</b> ${E(base + '|cierre', X.cierre)}</div></div>
         <p class="copiafin"><button type="button" class="imp copia" data-copiarguion="${esc(G.r)}">Copiar guion</button></p>
         ${conOpc ? opciones(X, base) : ''}`;
   const tabs = vs.length > 1 ? `<div class="vtabs" role="group" aria-label="Versiones">${vs.map(x => `<button type="button" data-vsel="${esc(G.r)}" data-v="${x.v}" aria-pressed="${x.v === sel}">${x.v}${x.v === v0 ? ' · ' + esc((G.tipo || '').split(' · ')[0].toLowerCase()) : ' · ' + esc(x.mecanica)}${x.puntaje ? ` <small>${x.puntaje}/10</small>` : ''}</button>`).join('')}</div>
         ${G.recomendacion ? `<p class="recom"><b>Recomendación:</b> ${esc(G.recomendacion)}</p>` : ''}` : '';
   const bloqueA = `<div class="vblk" data-vr="${esc(G.r)}" data-v="${v0}"${sel === v0 ? '' : ' hidden'}>
-      <div class="sec grab"><p class="lab"><b>${anim ? 'Guion del video' : 'Guion para grabar'}</b> · tocá cualquier texto para cambiarlo, se guarda solo</p>${guion(G, base0, true)}
+      <div class="sec grab"><p class="lab"><b>Guion para grabar</b> · tocá cualquier texto para cambiarlo, se guarda solo</p>${guion(G, base0, true)}
       </div>
-      ${G.nota ? `<div class="sec"><p class="lab">${anim ? 'Cómo está hecho' : 'Grabación'}</p><p class="gnota" style="margin:0">${esc(G.nota)}</p></div>` : ''}
+      ${G.nota ? `<div class="sec"><p class="lab">Grabación</p><p class="gnota" style="margin:0">${esc(G.nota)}</p></div>` : ''}
     </div>`;
   const otros = (G.versiones || []).map(X => `<div class="vblk" data-vr="${esc(G.r)}" data-v="${X.v}"${sel === X.v ? '' : ' hidden'}>
       <div class="sec grab"><p class="lab"><b>Versión ${X.v} · ${esc(X.titulo)}</b></p>
@@ -727,21 +727,14 @@ function cardTanda(G, ahora, anim){
       ${X.nota ? `<div class="sec"><p class="lab">Grabación</p><p class="gnota" style="margin:0">${esc(X.nota)}</p></div>` : ''}
     </div>`).join('');
   const refs = [Object.assign({}, G, {v: v0, mecanica: G.tipo})].concat(G.versiones || []);
-  const M = G.muestra;
-  const muestra = M ? `<div class="muestra">
-      <p class="who">El video</p>
-      <h4 class="refde">${esc(M.titulo)}</h4>
-      <div class="vid"><video controls playsinline preload="none" poster="muestras/${esc(M.archivo)}.jpg" src="muestras/${esc(M.archivo)}.mp4" aria-label="Video animado: ${esc(M.titulo)}"></video></div>
-      <p class="mnota">${esc(M.nota)}</p>
-    </div>` : '';
-  const lado = `<aside class="card ref refside" aria-label="${M ? 'Video animado y reel' : 'Reel'} de referencia de ${esc(G.r)}">${muestra}${refs.map(X => `<div class="vblk" data-vr="${esc(G.r)}" data-v="${X.v}"${sel === X.v ? '' : ' hidden'}>
+  const lado = `<aside class="card ref refside" aria-label="Reel de referencia de ${esc(G.r)}">${refs.map(X => `<div class="vblk" data-vr="${esc(G.r)}" data-v="${X.v}"${sel === X.v ? '' : ' hidden'}>
       <p class="who">Referencia${refs.length > 1 ? ` · versión <b>${X.v}</b>` : ''}</p>
       ${X.ej ? `<h4 class="refde">${esc(X.ejde)}</h4>
       <div class="vid" data-embed="${esc(X.ej)}"><div class="ph"><button type="button">▶ Ver la referencia</button><a href="https://www.instagram.com/reel/${esc(X.ej)}/" target="_blank" rel="noopener">abrir en Instagram ↗</a></div></div>` : '<p class="sin">Esta versión no tiene reel de referencia todavía.</p>'}
     </div>`).join('')}</aside>`;
   return `<div class="par"><article class="card g tanda${ahora ? ' grabar' : ''}${ok ? ' esHecho' : ''}" data-k="${esc(G.r)}">
       <header>
-        <span class="var">${esc(G.tipo)}</span>${ok ? '<span class="tag-grabar hecho">Hecho</span>' : ahora ? `<span class="tag-grabar">Semana ${ORDEN.filter(r => !hecho[r]).indexOf(G.r) + 1} de ${ORDEN.filter(r => !hecho[r]).length}</span>` : anim ? '<span class="tag-grabar luego">Animado</span>' : '<span class="tag-grabar luego">Más adelante</span>'}${anim ? '' : `<button type="button" class="bhecho" data-hecho="${esc(G.r)}" aria-pressed="${ok}" title="${ok ? 'Volver a la lista para grabar' : 'Mover a la fila Hechos'}">${ok ? '✓ Hecho · desmarcar' : 'Marcar hecho'}</button>`}<button type="button" class="imp copia" data-copiarguion="${esc(G.r)}" title="Copia la versión que estás viendo, con tus cambios">Copiar guion</button><button type="button" class="imp" data-imprimir="${esc(G.r)}" title="Imprime la versión elegida, con tiempos, en formato SRT">Imprimir · SRT</button>
+        <span class="var">${esc(G.tipo)}</span>${ok ? '<span class="tag-grabar hecho">Hecho</span>' : ahora ? `<span class="tag-grabar">Semana ${ORDEN.filter(r => !hecho[r]).indexOf(G.r) + 1} de ${ORDEN.filter(r => !hecho[r]).length}</span>` : '<span class="tag-grabar luego">Más adelante</span>'}<button type="button" class="bhecho" data-hecho="${esc(G.r)}" aria-pressed="${ok}" title="${ok ? 'Volver a la lista para grabar' : 'Mover a la fila Hechos'}">${ok ? '✓ Hecho · desmarcar' : 'Marcar hecho'}</button><button type="button" class="imp copia" data-copiarguion="${esc(G.r)}" title="Copia la versión que estás viendo, con tus cambios">Copiar guion</button><button type="button" class="imp" data-imprimir="${esc(G.r)}" title="Imprime la versión elegida, con tiempos, en formato SRT">Imprimir · SRT</button>
         <h3>${esc(G.r)} · ${esc(G.titulo)}</h3>
         <p class="angle">${esc(G.meta)}${G.de ? ' · también en la fila del guion ' + esc(G.de) : ''}</p>
         ${por ? `<p class="porque">${esc(por)}</p>` : ''}
@@ -780,10 +773,7 @@ function renderTanda(){
   return `<section class="row" id="rG">
     <div class="row-title"><span class="n">▶</span><span class="f">${esc(D.tanda.titulo)}</span><span class="m">${esc(D.tanda.resumen)}</span></div>
     <div class="scripts">${ahora.map(G => cardTanda(G, true)).join('')}</div>
-  </section>` + (D.animados ? `<section class="row" id="rA">
-    <div class="row-title"><span class="n">◆</span><span class="f">${esc(D.animados.titulo)}</span><span class="m">${esc(D.animados.resumen)}</span></div>
-    <div class="scripts">${D.animados.items.map(G => cardTanda(G, false, true)).join('')}</div>
-  </section>` : '') + (luego.length ? `<section class="row" id="rM">
+  </section>` + (luego.length ? `<section class="row" id="rM">
     <div class="row-title"><span class="n">⏸</span><span class="f">Para más adelante</span><span class="m">Los otros temas, por si algún abogado prefiere uno de estos. Cualquiera puede reemplazar a uno de arriba</span></div>
     <div class="scripts">${luego.map(G => cardTanda(G, false)).join('')}</div>
   </section>` : '') + `<section class="row" id="rH">
@@ -1059,7 +1049,7 @@ function irAPieza(id){
 }
 
 /* el recorrido de arriba y las flechas entre una fila y la siguiente */
-const RECORRIDO = (D.tanda ? [{id: 'G', t: 'Para grabar ahora'}, ...(D.animados ? [{id: 'A', t: D.animados.titulo}] : []), {id: 'H', t: 'Hechos'}] : [])
+const RECORRIDO = (D.tanda ? [{id: 'G', t: 'Para grabar ahora'}, {id: 'H', t: 'Hechos'}] : [])
   .concat(D.fijados ? [{id: 'F', t: 'Los 3 fijados'}] : [])
   .concat(D.refs.map(r => ({id: r.n, t: String(r.n).padStart(2,'0') + ' · ' + r.formato})))
   .concat(D.ideas ? [{id: D.ideas.n, t: 'Otros formatos'}] : [])
@@ -1067,8 +1057,7 @@ const RECORRIDO = (D.tanda ? [{id: 'G', t: 'Para grabar ahora'}, ...(D.animados 
   ;
 const FLUJO = {
   '0': 'Lo primero: lo que se graba ahora',
-  'G': 'Los que no hace falta grabar',
-  'A': 'Los que ya se publicaron',
+  'G': 'Los que ya se publicaron',
   'M': 'Y para las próximas, más ideas con los mismos formatos',
   'V': 'Arriba de todo, en el perfil, van los tres fijados',
   'P': 'Arriba de todo van los tres videos fijados',
@@ -1247,7 +1236,7 @@ function render(){
     ${renderRef(r)}
     <div class="scripts">${r.guiones.map(g => renderScript(r, g)).join('')}</div>
   </section>`).join('') + renderIdeas() + renderIdeas(D.estudios, 'est');
-  $('#jump').innerHTML = `<option value="0">Ir a…</option>` + (D.tanda ? `<option value="G">▶ · Para grabar ahora</option>${D.animados ? '<option value="A">◆ · Videos animados</option>' : ''}<option value="H">✓ · Hechos</option>` : '') + (P ? `<option value="P">IG · El perfil</option>` : '') + (D.fijados ? `<option value="F">★ · Los 3 fijados</option>` : '') + D.refs.map(r => `<option value="${r.n}">${String(r.n).padStart(2,'0')} · ${esc(r.formato)}</option>`).join('') + (D.ideas ? `<option value="${D.ideas.n}">${String(D.ideas.n).padStart(2,'0')} · ${esc(D.ideas.titulo)}</option>` : '') + (D.estudios ? `<option value="${D.estudios.n}">${String(D.estudios.n).padStart(2,'0')} · ${esc(D.estudios.titulo)}</option>` : '');
+  $('#jump').innerHTML = `<option value="0">Ir a…</option>` + (D.tanda ? `<option value="G">▶ · Para grabar ahora</option><option value="H">✓ · Hechos</option>` : '') + (P ? `<option value="P">IG · El perfil</option>` : '') + (D.fijados ? `<option value="F">★ · Los 3 fijados</option>` : '') + D.refs.map(r => `<option value="${r.n}">${String(r.n).padStart(2,'0')} · ${esc(r.formato)}</option>`).join('') + (D.ideas ? `<option value="${D.ideas.n}">${String(D.ideas.n).padStart(2,'0')} · ${esc(D.ideas.titulo)}</option>` : '') + (D.estudios ? `<option value="${D.estudios.n}">${String(D.estudios.n).padStart(2,'0')} · ${esc(D.estudios.titulo)}</option>` : '');
   prog();
 }
 /* guiones editables: lo que se escribe se guarda en sv-ed (viaja a la planilla) y se copia a la otra tarjeta del mismo reel */
@@ -1431,13 +1420,14 @@ function textoGuion(r){
   const filas = [...f.blk.querySelectorAll('.grab > ol > li')].map(li => [li.querySelector('.q').textContent.trim(), ((li.querySelector('[data-ed]') || {}).textContent || '').trim()]).filter(x => x[1]);
   const cie = ((f.blk.querySelector('.cierres [data-ed]') || {}).textContent || '').trim();
   const voces = new Set(filas.map(x => x[0]));
-  if (cie) filas.push([voces.size === 1 ? [...voces][0] : voces.has('Voz en off') && !voces.has('A cámara') ? 'Voz en off' : 'A cámara', cie]);
-  const tit = f.card.querySelector('h3').textContent.trim() + (f.varias ? ' · versión ' + f.v + (f.sub ? ' · ' + f.sub.replace(/^Versión [A-D] · /, '') : '') : '');
+  if (cie) filas.push([voces.size === 1 ? [...voces][0] : voces.has('A cámara') ? 'A cámara' : voces.has('Voz en off') ? 'Voz en off' : filas[filas.length - 1][0], cie]);
+  const tit = f.card.querySelector('h3').textContent.trim() + (f.varias ? ' · versión ' + f.v + (f.sub ? ' · ' + f.sub.replace(/^Versión [A-E] · /, '') : '') : '');
   return tit + '\n\n' + filas.map(x => voces.size > 1 ? x[0] + ': ' + x[1] : x[1]).join('\n');
 }
 document.addEventListener('click', e => {
-  const b = e.target.closest('[data-copiarguion]'); if (!b || b.textContent !== 'Copiar guion') return;
-  alPortapapeles(textoGuion(b.dataset.copiarguion)); avisarCopia(b);
+  const b = e.target.closest('[data-copiarguion]'); if (!b) return;
+  alPortapapeles(textoGuion(b.dataset.copiarguion));
+  b.textContent = 'Copiado ✓'; clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = 'Copiar guion'; }, 1600);
 });
 function srtDe(r){
   const fi = fichaDe(r); if (!fi) return null;
@@ -1451,7 +1441,7 @@ function srtDe(r){
     tx: ((li.querySelector('[data-ed]') || {}).textContent || '').trim()
   })).filter(f => f.q !== 'Imagen' && f.tx);
   const cie = ((blk.querySelector('.cierres [data-ed]') || {}).textContent || '').trim();
-  if (cie) filas.push({t: null, q: 'A cámara', tx: cie});
+  if (cie) filas.push({t: null, q: filas.some(f => f.q === 'A cámara') || !filas.length ? 'A cámara' : filas[filas.length - 1].q, tx: cie});
   let prev = 0;
   const bloques = filas.map((f, i) => {
     const ini = f.t == null ? prev : f.t;
@@ -1476,14 +1466,14 @@ document.addEventListener('click', e => {
     a{color:#C23A00;font-weight:700}
     pre{white-space:pre-wrap;margin:0;font:inherit}
     @media print{body{margin:18mm}.np{display:none}}
-  </style></head><body><h1>${esc(x.titulo)}</h1><p>Versión ${esc(x.v)}${x.sub ? ' · ' + esc(x.sub.replace(/^Versión [A-D] · /, '')) : ''} · formato SRT<span class="np"> · <a href="${url}" download="${esc(nombre)}.srt">Descargar el .srt</a></span></p><pre>${esc(x.srt)}</pre><script>setTimeout(function(){print()},350)<\/script></body></html>`);
+  </style></head><body><h1>${esc(x.titulo)}</h1><p>Versión ${esc(x.v)}${x.sub ? ' · ' + esc(x.sub.replace(/^Versión [A-E] · /, '')) : ''} · formato SRT<span class="np"> · <a href="${url}" download="${esc(nombre)}.srt">Descargar el .srt</a></span></p><pre>${esc(x.srt)}</pre><script>setTimeout(function(){print()},350)<\/script></body></html>`);
   w.document.close();
 });
 
 /* enviar */
 function textoTodo(){
   const L = ['GUIONES · Sergio Rosa y Asociados', ''];
-  ORDEN.filter(r => !hecho[r]).concat(D.animados ? D.animados.items.map(x => x.r) : []).forEach(r => { const t = textoGuion(r); if (t) L.push(t, ''); });
+  ORDEN.filter(r => !hecho[r]).forEach(r => { const t = textoGuion(r); if (t) L.push(t, ''); });
   D.refs.forEach(r => r.guiones.forEach(g => {
     const key = r.n + g.v;
     L.push('== ' + String(r.n).padStart(2,'0') + g.v + ' · ' + r.formato + ' · ' + g.titulo);

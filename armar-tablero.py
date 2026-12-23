@@ -26,10 +26,10 @@ def de_octubre(k):
 
 
 F = {  # formato: (mecánica, reel de referencia, de quién, cómo se graba)
- 'pyr': ('pregunta y respuesta', 'Dd2bqaeRFmN', '«¿Esto se denuncia o no?» · @clemente.jimenez_', 'Sergio de frente en el escritorio; Emanuel pregunta desde atrás de la cámara. Respuestas cortas, se corta seco entre pregunta y respuesta.'),
+ 'pyr': ('pregunta y respuesta', 'Dd2bqaeRFmN', '«¿Esto se denuncia o no?» · @clemente.jimenez_', 'El abogado de frente en el escritorio; alguien pregunta desde atrás de la cámara. Respuestas cortas, se corta seco entre pregunta y respuesta.'),
  'jamas': ('jamás', 'DeHHucjoZG8', '«Jamás te vayas de una empresa sin reclamar esto» · @juanmalorente_laboralista', 'De pie al lado de la ventana, plano medio. Corte con zoom y placa en cada número.'),
  'sipodes': ('sí, podés', 'Dd1KV0LIqb4', '«Sí, podés irte con indemnización» · @juanmalorente_laboralista', 'De pie al lado de la ventana, plano medio. Corte con zoom y placa en cada número.'),
- 'pov': ('POV', 'Dbo8iYZR1M7', 'POV: la consulta', 'Cámara a la altura de quien se sienta enfrente; Emanuel pregunta en off y el abogado contesta a cámara.'),
+ 'pov': ('POV', 'Dbo8iYZR1M7', 'POV: la consulta', 'Cámara a la altura de quien se sienta enfrente; alguien pregunta en off y el abogado contesta a cámara.'),
  'coment': ('contestando un comentario', 'DaTxtkvuAlz', 'Contestando un comentario · @nahuelaltieri', 'El comentario en pantalla al principio; el abogado lo lee y contesta de frente.'),
  'pizarron': ('pizarrón', 'DdSDh_hD9SU', 'El pizarrón · @laboralista.ok', 'Plano entero; escribe en el pizarrón mientras explica. Pizarrón limpio y fibrón que se lea.'),
  'placa': ('pregunta en placa', 'De7zcEUIAs5', '«¿Quién cobra la indemnización cuando fallece el trabajador?» · @derechosart (128 mil, 13 veces su normal)', 'La pregunta escrita grande desde el primer cuadro; el abogado contesta de frente, plano cerrado.'),
@@ -880,38 +880,25 @@ H += [
 # ── Enero 2027 (22-12): seis videos nuevos con formatos de otras cuentas, más R-23. R-21, R-22 y R-24 quedaron afuera (no gustaron) ──
 import guiones_enero as EN
 F.update(EN.FORMATOS)
-# Animados de muestra (22-12): salen de vault-obsidian-git/clientes/sergio-rosa/animados-2026-12, achicados a 720 px en muestras/
-# Van en su propia fila, «Videos animados», con su guion. La letra de cada versión no cambia aunque la animada salga de la lista.
-MUESTRAS = {
-  'R-27': {'v': 'B', 'archivo': 'r27', 'dur': 'Dura 32 s'},
-  'R-29': {'v': 'A', 'archivo': 'r29', 'dur': 'Dura 35 s'},
-  'R-33': {'v': 'A', 'archivo': 'r33', 'dur': 'Dura 40 s'},
-}
-NM = 'Es una prueba para ver el estilo. La voz es provisoria y falta que Sergio valide el texto.'
-ANIMADOS, ORDEN = [], []
+ORDEN = []
 for r, tit, per, pal, rec, porque, vs in EN.TEMAS:
-    M = MUESTRAS.get(r)
-    hechas = [ver(v, f, t, lin, cie, hk, ci, 'Duración ' + dur) for v, f, t, lin, cie, hk, ci, dur in vs]
-    grabar = [x for x in hechas if not (M and x['v'] == M['v'])]
-    if grabar:
-        T.append(tema(r, tit, per, pal, rec, porque, grabar)); POR_TEMA[r] = T[-1]; ORDEN.append(r)
-    if M:
-        a = next(x for x in hechas if x['v'] == M['v'])
-        a['meta'] = M['dur']
-        it = tema(r + ('-' + M['v'] if grabar else ''), a['titulo'], per, pal, '', '', [a])
-        it['recomendacion'] = ''
-        it['muestra'] = {'archivo': M['archivo'], 'titulo': a['titulo'], 'nota': NM}
-        ANIMADOS.append(it)
+    hechas = []
+    for v, f, t2, lin, cie, hk, ci, dur in vs:
+        x = ver(v, f, t2, lin, cie, hk, ci, 'Duración ' + dur)
+        if t2 in EN.VOCES: x['voces'] = EN.VOCES[t2]
+        hechas.append(x)
+    it = tema(r, tit, per, pal, rec, porque, hechas)
+    if 'voces' in hechas[0]: it['voces'] = hechas[0]['voces']
+    T.append(it); POR_TEMA[r] = it; ORDEN.append(r)
 ORDEN.append('R-23')  # ya estaba y se queda
 PORQUE = {**EN.PORQUE, 'R-23': 'El penalista comenta la noticia del momento.'}
 
 D = {
-  'titulo': 'Guiones para grabar y videos animados.',
+  'titulo': 'Guiones para grabar.',
   'intro': [
-    'Actualizado el 23-12. Arriba están los guiones para grabar, con formatos que ya funcionaron en otras cuentas de abogados. Los tres videos animados van aparte, en su propia fila: no hace falta grabar a nadie.',
-    'En los guiones con varias versiones, tocá las letras para cambiar de formato: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia, con sus números.',
+    'Actualizado el 23-12. Cada video viene en varios formatos: teleprompter, dinámico con micrófono, top 10, elegir entre dos opciones y el banco de dos. Tocá las letras para cambiar: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia.',
     'Con «Copiar guion» te llevás el texto de la versión que estás viendo, con tus cambios, listo para pegar en WhatsApp o en el teleprompter.',
-    'Son opciones para elegir: el orden es una sugerencia y se publica uno por semana.',
+    'Son opciones para elegir: el orden es una sugerencia y se publica uno por semana. La versión recomendada de cada video usa un formato distinto, para no repetir.',
     'Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.',
     'Lo marcado «A validar» lo tiene que confirmar Sergio antes de publicar. Ninguno lleva montos, plazos ni artículos de ley.',
   ],
@@ -925,7 +912,6 @@ D = {
             'items': [POR_TEMA[r] for r in ORDEN] + H, 'variaciones': []},
   'jornada': {'orden': ORDEN, 'porque': PORQUE},
   'hechos': [h['r'] for h in H],
-  'animados': {'titulo': 'Videos animados', 'resumen': 'Ya hechos, para ver el estilo. Cada uno con su guion', 'items': ANIMADOS},
 }
 src = ('/* Guiones de enero 2027 · Sergio Rosa y Asociados. Lo genera armar-tablero.py: no editar a mano.\n'
        '   Fuente: vault-obsidian-git/clientes/sergio-rosa/REELS-2027-01.md. */\nwindow.GUIONES = ' + json.dumps(D, ensure_ascii=False, indent=1) + ';\n')
