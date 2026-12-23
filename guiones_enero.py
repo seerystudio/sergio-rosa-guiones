@@ -10,6 +10,8 @@ AV = 'A validar'
 FORMATOS = {
  'problema': ('el problema primero, después el equipo', 'DduVFonpSP-', '«Conoce quiénes somos» · @actua_legal · 15,9 mil vistas · el video de equipo de abogados con más vistas que encontré',
    'De pie en la oficina, plano medio, con el logo atrás. La primera mitad la dice una sola persona. Después cada uno dice su nombre en un plano propio, con la misma luz y el mismo fondo.'),
+ 'primera': ('la primera vez en el estudio', 'De-erbFjkp6', '«Me chocaron, pero no tengo licencia ni seguro» · @abogado.nicoparisi (La Plata) · se toma solo la forma de filmar · 34,2 mil vistas; lo normal en su cuenta son 700',
+   'La cámara es la persona que entra por primera vez: se ve la puerta, el escritorio y a veces sus manos. No se le ve la cara. El abogado le contesta mirándola. En la última respuesta se ven los cuatro, con una placa por persona.'),
  'jefe': ('lo que tu jefe no quiere que sepas', 'DgGRlT9NK1K', '«Lo que tu jefe no quiere que sepas» · @errantipestrin (Argentina, 23-11) · 5,9 millones de vistas; lo normal en su cuenta son 10 mil',
    'Dos personas del estudio y dos planos: el jefe en la puerta, el empleado en el escritorio. Nunca aparecen juntos. Tono seco, como una charla de trabajo cualquiera. Arriba, fijo todo el video: LO QUE TU JEFE NO QUIERE QUE SEPAS.'),
  'jefe2': ('lo que tu jefe no quiere que sepas', 'DgI20jgCNw8', '«¿Tu jefe te cambia el horario de un día para el otro?» · @errantipestrin (Argentina, 24-11) · 295 mil vistas; lo normal en su cuenta son 10 mil',
@@ -40,21 +42,37 @@ FORMATOS = {
 # versión = (letra, formato, título, líneas, cierre, arranques, cierres, duración)
 TEMAS = [
 ('R-25', 'El estudio: con quién vas a hablar', 'amplio', 'CONSULTA', 'A',
- 'es el formato elegido (22-12).', [
+ 'es el formato elegido el 22-12 y muestra a los cuatro. La B contesta las dudas de alguien que nunca consultó.', [
  ('A', 'problema', 'No sabés ni a quién llamar', [
-  L('0:00', 'V', 'Te chocaron y no sabés ni a quién llamar primero.', 'Gancho · en pantalla: ¿A QUIÉN LLAMO?'),
-  L('0:04', 'V', 'Un amigo te dice una cosa. El seguro te dice otra.', 'Problema'),
-  L('0:09', 'V', 'Y ninguno de los dos leyó tus papeles.', 'Explica el problema'),
-  L('0:13', 'V', 'En el estudio empezamos por ahí. Nos contás qué pasó y leemos lo que tengas.', 'Muestra la solución'),
-  L('0:20', 'V', 'Después te decimos si hay algo para reclamar y cuál es el primer paso.', AV + ' · Explica la solución'),
+  L('0:00', 'V', 'Te llegó una carta documento y no sabés ni a quién llamar.', 'Gancho · en pantalla: ¿A QUIÉN LLAMO?'),
+  L('0:05', 'V', 'Un amigo te dice una cosa. En internet dice otra.', 'Problema'),
+  L('0:09', 'V', 'Y ninguno leyó tus papeles.', 'Explica el problema'),
+  L('0:12', 'V', 'En el estudio empezamos por ahí. Nos contás qué pasó y leemos lo que tengas.', 'Muestra la solución'),
+  L('0:18', 'V', 'Puede ser un divorcio o una herencia. Empezamos siempre igual.', 'Muestra la solución'),
+  L('0:22', 'V', 'Después te decimos qué se puede hacer y cuál es el primer paso.', AV + ' · Explica la solución'),
   L('0:27', 'V', 'Sergio Rosa, derecho tributario.', 'Placa: Dr. Sergio H Rosa'),
   L('0:30', 'V', 'Matías Seery, derecho penal.', 'Placa con el nombre completo'),  # guardian:ok se presenta con su nombre
   L('0:33', 'V', 'Ayelén Barzala, abogada.', 'Placa con el nombre completo'),  # guardian:ok se presenta con su nombre
   L('0:36', 'V', 'Lucía Patthey, abogada.', 'Placa con el nombre completo'),  # guardian:ok se presenta con su nombre
   L('0:39', 'V', 'Somos Sergio Rosa y Asociados. Hace treinta años que atendemos en San Pedro.', 'Los cuatro en el mismo plano')],
   'Si no sabés por dónde empezar, comentá CONSULTA o mandanos un mensaje.',
-  ['Te chocaron y no sabés ni a quién llamar primero.', 'Te echaron y no sabés ni qué preguntar.', 'Todos te dan consejos. Nadie leyó tus papeles.', 'Te llegó un telegrama y no sabés a quién mostrárselo.'],
-  ['Si no sabés por dónde empezar, comentá CONSULTA o mandanos un mensaje.', 'Comentá CONSULTA y empezamos por leer lo que tengas.'], '≈50 s')]),
+  ['Te llegó una carta documento y no sabés ni a quién llamar.', 'Hay que hacer una sucesión y en la familia nadie sabe por dónde empezar.', 'Te querés separar y no sabés qué pasa con la casa.', 'Todos te dan consejos. Nadie leyó tus papeles.'],
+  ['Si no sabés por dónde empezar, comentá CONSULTA o mandanos un mensaje.', 'Comentá CONSULTA y empezamos por leer lo que tengas.'], '≈50 s'),
+ ('B', 'primera', 'Nunca fui a un abogado', [
+  L('0:00', 'E', 'Nunca fui a un abogado. No sé ni cómo es.', 'Gancho · se abre la puerta del estudio · en pantalla: NUNCA FUI A UN ABOGADO'),
+  L('0:04', 'V', 'Pasá, sentate. ¿Qué te pasó?'),
+  L('0:06', 'E', 'Es que no sé si esto es para un abogado.', 'Problema'),
+  L('0:09', 'V', 'Le pasa a mucha gente. Lo van dejando, y cuando vienen ya firmaron algo.', AV + ' · Explica el problema'),
+  L('0:15', 'E', '¿Y qué tengo que traer?'),
+  L('0:17', 'V', 'Lo que tengas. Con una carta o un mensaje ya podemos empezar.', AV + ' · Muestra la solución'),
+  L('0:22', 'E', '¿Y después?'),
+  L('0:23', 'V', 'Lo leemos y te decimos si hay algo para hacer. Si no hay, también te lo decimos.', AV + ' · Explica la solución'),
+  L('0:29', 'E', '¿Y quién me va a atender?'),
+  L('0:31', 'V', 'Somos cuatro abogados. Según el tema, te atiende uno u otro.', AV + ' · Explica la solución · los cuatro en el mismo plano, placa con el nombre completo de cada uno'),
+  L('0:36', 'V', 'Y hace treinta años que el estudio está en San Pedro.', 'Los cuatro en el mismo plano')],
+  'Si tenés una duda y no sabés si es para un abogado, comentá CONSULTA o mandanos un mensaje.',
+  ['Nunca fui a un abogado. No sé ni cómo es.', 'No sé si lo mío es para un abogado.', 'Me llegó una carta documento. ¿Se la muestro a alguien?', 'Me da vergüenza preguntar, pero no entiendo este papel.'],
+  ['Si tenés una duda y no sabés si es para un abogado, comentá CONSULTA o mandanos un mensaje.', 'Comentá CONSULTA y contanos qué te pasó.'], '≈48 s')]),
 
 ('R-26', '«Desde mañana no vengas más»', 'Diego', 'DESPIDO', 'A',
  'es el formato con más vistas de toda la búsqueda, es argentino y es de hace un mes. Lo copió una abogada española y también le explotó (199 mil me gusta).', [
@@ -221,7 +239,7 @@ TEMAS = [
 ]
 
 PORQUE = {
-  'R-25': 'La presentación del estudio, con un solo formato: ya está elegido.',
+  'R-25': 'La presentación del estudio, para cualquier consulta.',
   'R-26': 'El formato con más vistas de toda la búsqueda.',
   'R-27': 'Para enero, con la gente en la ruta. Al que comenta se le manda el fallo.',
   'R-29': 'La duda es el sueldo. Se graba con dos personas o como consulta en la puerta del estudio.',

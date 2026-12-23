@@ -33,31 +33,37 @@ window.GUIONES = {
      [
       "0:00",
       "V",
-      "Te chocaron y no sabés ni a quién llamar primero.",
+      "Te llegó una carta documento y no sabés ni a quién llamar.",
       "Gancho · en pantalla: ¿A QUIÉN LLAMO?"
      ],
      [
-      "0:04",
+      "0:05",
       "V",
-      "Un amigo te dice una cosa. El seguro te dice otra.",
+      "Un amigo te dice una cosa. En internet dice otra.",
       "Problema"
      ],
      [
       "0:09",
       "V",
-      "Y ninguno de los dos leyó tus papeles.",
+      "Y ninguno leyó tus papeles.",
       "Explica el problema"
      ],
      [
-      "0:13",
+      "0:12",
       "V",
       "En el estudio empezamos por ahí. Nos contás qué pasó y leemos lo que tengas.",
       "Muestra la solución"
      ],
      [
-      "0:20",
+      "0:18",
       "V",
-      "Después te decimos si hay algo para reclamar y cuál es el primer paso.",
+      "Puede ser un divorcio o una herencia. Empezamos siempre igual.",
+      "Muestra la solución"
+     ],
+     [
+      "0:22",
+      "V",
+      "Después te decimos qué se puede hacer y cuál es el primer paso.",
       "A validar · Explica la solución"
      ],
      [
@@ -93,18 +99,108 @@ window.GUIONES = {
     ],
     "cierre": "Si no sabés por dónde empezar, comentá CONSULTA o mandanos un mensaje.",
     "hooks": [
-     "Te chocaron y no sabés ni a quién llamar primero.",
-     "Te echaron y no sabés ni qué preguntar.",
-     "Todos te dan consejos. Nadie leyó tus papeles.",
-     "Te llegó un telegrama y no sabés a quién mostrárselo."
+     "Te llegó una carta documento y no sabés ni a quién llamar.",
+     "Hay que hacer una sucesión y en la familia nadie sabe por dónde empezar.",
+     "Te querés separar y no sabés qué pasa con la casa.",
+     "Todos te dan consejos. Nadie leyó tus papeles."
     ],
     "cierres": [
      "Si no sabés por dónde empezar, comentá CONSULTA o mandanos un mensaje.",
      "Comentá CONSULTA y empezamos por leer lo que tengas."
     ],
     "hookIdx": 0,
-    "recomendacion": "grabar A — es el formato elegido (22-12).",
-    "versiones": []
+    "recomendacion": "grabar A — es el formato elegido el 22-12 y muestra a los cuatro. La B contesta las dudas de alguien que nunca consultó.",
+    "versiones": [
+     {
+      "v": "B",
+      "titulo": "Nunca fui a un abogado",
+      "mecanica": "la primera vez en el estudio",
+      "meta": "Duración ≈48 s",
+      "ej": "De-erbFjkp6",
+      "ejde": "«Me chocaron, pero no tengo licencia ni seguro» · @abogado.nicoparisi (La Plata) · se toma solo la forma de filmar · 34,2 mil vistas; lo normal en su cuenta son 700",
+      "nota": "La cámara es la persona que entra por primera vez: se ve la puerta, el escritorio y a veces sus manos. No se le ve la cara. El abogado le contesta mirándola. En la última respuesta se ven los cuatro, con una placa por persona.",
+      "lineas": [
+       [
+        "0:00",
+        "E",
+        "Nunca fui a un abogado. No sé ni cómo es.",
+        "Gancho · se abre la puerta del estudio · en pantalla: NUNCA FUI A UN ABOGADO"
+       ],
+       [
+        "0:04",
+        "V",
+        "Pasá, sentate. ¿Qué te pasó?",
+        ""
+       ],
+       [
+        "0:06",
+        "E",
+        "Es que no sé si esto es para un abogado.",
+        "Problema"
+       ],
+       [
+        "0:09",
+        "V",
+        "Le pasa a mucha gente. Lo van dejando, y cuando vienen ya firmaron algo.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:15",
+        "E",
+        "¿Y qué tengo que traer?",
+        ""
+       ],
+       [
+        "0:17",
+        "V",
+        "Lo que tengas. Con una carta o un mensaje ya podemos empezar.",
+        "A validar · Muestra la solución"
+       ],
+       [
+        "0:22",
+        "E",
+        "¿Y después?",
+        ""
+       ],
+       [
+        "0:23",
+        "V",
+        "Lo leemos y te decimos si hay algo para hacer. Si no hay, también te lo decimos.",
+        "A validar · Explica la solución"
+       ],
+       [
+        "0:29",
+        "E",
+        "¿Y quién me va a atender?",
+        ""
+       ],
+       [
+        "0:31",
+        "V",
+        "Somos cuatro abogados. Según el tema, te atiende uno u otro.",
+        "A validar · Explica la solución · los cuatro en el mismo plano, placa con el nombre completo de cada uno"
+       ],
+       [
+        "0:36",
+        "V",
+        "Y hace treinta años que el estudio está en San Pedro.",
+        "Los cuatro en el mismo plano"
+       ]
+      ],
+      "cierre": "Si tenés una duda y no sabés si es para un abogado, comentá CONSULTA o mandanos un mensaje.",
+      "hooks": [
+       "Nunca fui a un abogado. No sé ni cómo es.",
+       "No sé si lo mío es para un abogado.",
+       "Me llegó una carta documento. ¿Se la muestro a alguien?",
+       "Me da vergüenza preguntar, pero no entiendo este papel."
+      ],
+      "cierres": [
+       "Si tenés una duda y no sabés si es para un abogado, comentá CONSULTA o mandanos un mensaje.",
+       "Comentá CONSULTA y contanos qué te pasó."
+      ],
+      "hookIdx": 0
+     }
+    ]
    },
    {
     "r": "R-26",
@@ -1528,7 +1624,7 @@ window.GUIONES = {
    "R-23"
   ],
   "porque": {
-   "R-25": "La presentación del estudio, con un solo formato: ya está elegido.",
+   "R-25": "La presentación del estudio, para cualquier consulta.",
    "R-26": "El formato con más vistas de toda la búsqueda.",
    "R-27": "Para enero, con la gente en la ruta. Al que comenta se le manda el fallo.",
    "R-29": "La duda es el sueldo. Se graba con dos personas o como consulta en la puerta del estudio.",

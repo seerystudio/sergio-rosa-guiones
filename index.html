@@ -493,7 +493,7 @@ body.list .piez{width:auto}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="alerta" id="alerta" hidden>Este navegador no está guardando lo que escribís (puede ser una ventana privada). Antes de cerrar, tocá «Enviar» o bajate un respaldo.</div>
 
-<script src="guiones.js?v=2026-12-23a"></script>
+<script src="guiones.js?v=2026-12-23c"></script>
 <script>
 const D = window.GUIONES;
 const $ = s => document.querySelector(s);
@@ -559,7 +559,7 @@ async function bajar(){
     if (o.estado && o.fecha > leerN('sr2-cambio') && !huboCambio){
       CLAVES.forEach(k => { if (k in o.estado) localStorage.setItem(k, JSON.stringify(o.estado[k])); else localStorage.removeItem(k); });
       anotarN('sr2-cambio', o.fecha); anotarN('sr2-subido', o.fecha);
-      resp = store.get('sr2-resp', {}); ed = store.get('sr2-ed', {}); ver = store.get('sr2-ver', {}); hecho = leerHecho(); fijo = store.get('sr2-fijo', {}); conf = store.get('sr2-conf', {}); hkx = store.get('sr2-hkx', {});
+      resp = store.get('sr2-resp', {}); ed = leerEd(); ver = store.get('sr2-ver', {}); hecho = leerHecho(); fijo = store.get('sr2-fijo', {}); conf = store.get('sr2-conf', {}); hkx = store.get('sr2-hkx', {});
       perfil = cargarPerfil(store.get('sr2-perfil', {})); delete perfil.foto;
       piezas = store.get(PZK, []);
       render(); despuesDeRender(); if (!document.body.classList.contains('list')) apply();
@@ -577,7 +577,8 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
 let resp = store.get('sr2-resp', {});
 /* textos de los guiones editables en la página. Cada edición guarda el texto nuevo y el original de ese momento:
    si después el guion cambia en guiones.js, la edición vieja no pisa la versión nueva. */
-let ed = store.get('sr2-ed', {});
+const leerEd = () => { const o = store.get('sr2-ed', {}); if ((o['R-26-B|0'] || {}).t === 'EDITADO POR MI') delete o['R-26-B|0']; return o; }; /* 23-12: resto de una prueba nuestra */
+let ed = leerEd();
 let ver = store.get('sr2-ver', {}); /* versión elegida de cada reel: A, B o C */
 /* reels ya grabados: se mueven a la fila «Hechos». Los publicados van siempre, salvo que se hayan desmarcado a mano (false) */
 const leerHecho = () => Object.assign(Object.fromEntries((D.hechos || []).map(r => [r, true])), store.get('sr2-hecho', null) || {});
