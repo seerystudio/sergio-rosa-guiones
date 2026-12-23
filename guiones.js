@@ -183,6 +183,796 @@ window.GUIONES = {
     ]
    },
    {
+    "r": "R-34",
+    "v": "A",
+    "tipo": "Tres segundos para decidir · Diego · DESPIDO",
+    "titulo": "¿Te pueden echar estando de vacaciones?",
+    "meta": "Duración ≈33 s · Diego · cierra en DESPIDO",
+    "ej": "DXxZXssJQwm",
+    "ejde": "«¿Es delito?» · @dr.abdala.abogado · 2 mil me gusta y 290 comentarios",
+    "nota": "De pie, al aire libre, cámara en mano y muy cerca. Señala a cámara, cuenta el caso rápido y frena. En pantalla corre 3, 2, 1. En la referencia se va sin contestar; acá la respuesta va después de la cuenta.",
+    "lineas": [
+     [
+      "0:00",
+      "V",
+      "Pará. Te doy tres segundos para decidir si esto vale.",
+      "Gancho · en pantalla: ¿VALE?"
+     ],
+     [
+      "0:04",
+      "V",
+      "Un hombre está en la playa con la familia. Le suena el teléfono y es el jefe: «No vuelvas».",
+      "Problema"
+     ],
+     [
+      "0:11",
+      "V",
+      "¿Vale o no vale?",
+      "En pantalla: 3, 2, 1"
+     ],
+     [
+      "0:13",
+      "V",
+      "Echarlo, lo pueden echar. Que esté de vacaciones no lo impide.",
+      "A validar · Explica el problema"
+     ],
+     [
+      "0:17",
+      "V",
+      "Pero el preaviso no corre mientras está de vacaciones. Y si no hubo motivo, la indemnización le corresponde igual.",
+      "A validar · Explica el problema"
+     ],
+     [
+      "0:24",
+      "V",
+      "Así que no contestes desde la playa. Guardá el mensaje y mandánoslo primero.",
+      "A validar · Muestra la solución y la explica"
+     ]
+    ],
+    "cierre": "Si te pasó, comentá DESPIDO o mandanos un mensaje.",
+    "hooks": [
+     "Pará. Te doy tres segundos para decidir si esto vale.",
+     "Tres segundos: te echan por teléfono y estás en la playa.",
+     "Te suena el teléfono en plenas vacaciones. Es tu jefe."
+    ],
+    "cierres": [
+     "Si te pasó, comentá DESPIDO o mandanos un mensaje.",
+     "¿Vos qué hubieras dicho? Si te pasó, comentá DESPIDO."
+    ],
+    "hookIdx": 0,
+    "recomendacion": "grabar A — es de temporada y obliga a decidir antes de escuchar la respuesta.",
+    "versiones": [
+     {
+      "v": "B",
+      "titulo": "¿Te llamaron en las vacaciones para echarte?",
+      "mecanica": "la mesa de café",
+      "meta": "Duración ≈37 s",
+      "ej": "DV9hhY3EbKK",
+      "ejde": "«¿En serio vas a emprender?» · @abogadocecilio · 5,4 mil me gusta",
+      "nota": "Sentado a una mesa de café, afuera, con un pocillo adelante. Le habla a alguien que está de espaldas a la cámara y no contesta. Tono de charla entre conocidos. Subtítulo chico y alternar plano medio con primer plano.",
+      "lineas": [
+       [
+        "0:00",
+        "V",
+        "¿En serio te llamaron en las vacaciones para echarte?",
+        "Gancho"
+       ],
+       [
+        "0:03",
+        "V",
+        "Bueno, lo primero: no le contestes ahora, con la bronca.",
+        "Problema"
+       ],
+       [
+        "0:07",
+        "V",
+        "Echarte te pueden echar igual. Eso no cambia porque estés de vacaciones.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:12",
+        "V",
+        "Lo que no pueden es hacerte correr el preaviso mientras descansás. Empieza a contar cuando volvés.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:18",
+        "V",
+        "Guardá el mensaje y fijate qué fecha tiene.",
+        "Muestra la solución"
+       ],
+       [
+        "0:21",
+        "V",
+        "Y cuando te den la liquidación, mirá que estén pagos los días que no te llegaste a tomar.",
+        "A validar · Explica la solución"
+       ],
+       [
+        "0:28",
+        "V",
+        "Mandame una foto de todo ahora, y después andá a la playa.",
+        "Explica la solución"
+       ]
+      ],
+      "cierre": "Si te pasó, comentá DESPIDO o mandanos un mensaje.",
+      "hooks": [
+       "¿En serio te llamaron en las vacaciones para echarte?",
+       "No me digas que te echaron en las vacaciones.",
+       "A ver, mostrame ese mensaje que te mandó tu jefe."
+      ],
+      "cierres": [
+       "Si te pasó, comentá DESPIDO o mandanos un mensaje.",
+       "Si a un amigo le pasó, mandáselo. Y si te pasó a vos, comentá DESPIDO."
+      ],
+      "hookIdx": 0
+     },
+     {
+      "v": "C",
+      "titulo": "El sobre debajo de la puerta",
+      "mecanica": "teleprompter, día por día",
+      "meta": "Duración ≈33 s",
+      "ej": "CzsLyJKMxE0",
+      "ejde": "«¿Qué es el fideicomiso?» · @jorgecervantesmx",
+      "nota": "Sentado, plano medio y fijo, leyendo en el teleprompter. En la placa blanca va el día (DÍA 1, DÍA 4, DÍA 10) y cambia a medida que avanza la historia.",
+      "lineas": [
+       [
+        "0:00",
+        "V",
+        "Día uno. Salís de vacaciones.",
+        "Gancho · placa: DÍA 1"
+       ],
+       [
+        "0:02",
+        "V",
+        "Día cuatro. Llega un telegrama a tu casa, y vos no estás.",
+        "Placa: DÍA 4"
+       ],
+       [
+        "0:06",
+        "V",
+        "Día diez. Volvés y lo encontrás debajo de la puerta. Estás despedido.",
+        "Problema · placa: DÍA 10"
+       ],
+       [
+        "0:11",
+        "V",
+        "¿Desde cuándo? Esa fecha importa, porque el preaviso no corre mientras estás de vacaciones.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:17",
+        "V",
+        "Por eso el sobre no se tira. Ahí dice qué día llegó.",
+        "A validar · Muestra la solución"
+       ],
+       [
+        "0:21",
+        "V",
+        "Guardalo junto con el papel donde te avisaron las vacaciones. Con esos dos se arma la cuenta.",
+        "A validar · Explica la solución"
+       ]
+      ],
+      "cierre": "Si volviste y te encontraste con esto, comentá DESPIDO o mandanos un mensaje.",
+      "hooks": [
+       "Día uno. Salís de vacaciones.",
+       "Volvés de vacaciones y hay un sobre debajo de la puerta.",
+       "Te fuiste con trabajo y volviste despedido."
+      ],
+      "cierres": [
+       "Si volviste y te encontraste con esto, comentá DESPIDO o mandanos un mensaje.",
+       "¿Te llegó un telegrama? Comentá DESPIDO y lo leemos."
+      ],
+      "hookIdx": 0
+     }
+    ]
+   },
+   {
+    "r": "R-30",
+    "v": "A",
+    "tipo": "El banco: el mismo hecho, dos versiones · Carlos · CHOQUE",
+    "titulo": "Te chocaron y no tenés seguro",
+    "meta": "Duración ≈41 s · Carlos · cierra en CHOQUE",
+    "ej": "DalNb38xFNN",
+    "ejde": "«Emprendedor y empresario» · @dr.juanpablogalvez · 5,4 mil me gusta",
+    "nota": "Dos personas sentadas en un banco de plaza, plano general fijo, con su cartel arriba; se pone dorado el del que habla. No son dos casos parecidos: es el mismo hecho, contado desde cada lado. Recién al final se miran.",
+    "lineas": [
+     [
+      "0:00",
+      "1",
+      "Lo choqué de atrás. Venía mirando el celular.",
+      "Gancho"
+     ],
+     [
+      "0:03",
+      "2",
+      "Estaba parado en el semáforo. Y no tenía seguro.",
+      "Problema"
+     ],
+     [
+      "0:06",
+      "1",
+      "Cuando me lo dijo, le contesté: «Entonces no me podés reclamar nada».",
+      "Explica el problema"
+     ],
+     [
+      "0:11",
+      "2",
+      "Me dio vergüenza. Casi me voy.",
+      "Explica el problema"
+     ],
+     [
+      "0:14",
+      "1",
+      "Yo quería que se fuera.",
+      ""
+     ],
+     [
+      "0:16",
+      "2",
+      "Pero antes le saqué una foto a la patente.",
+      "A validar · Muestra la solución"
+     ],
+     [
+      "0:19",
+      "1",
+      "Al final tuvo que responder mi seguro.",
+      "A validar · Explica la solución"
+     ],
+     [
+      "0:22",
+      "2",
+      "A mí me podían hacer una multa por andar sin seguro. Pero el choque lo causó él.",
+      "A validar · Explica la solución"
+     ],
+     [
+      "0:29",
+      "1",
+      "¿Y a vos quién te avisó?",
+      "se miran por primera vez"
+     ],
+     [
+      "0:31",
+      "2",
+      "Le mandé las fotos al estudio antes de arreglar el auto.",
+      ""
+     ]
+    ],
+    "cierre": "Si te chocaron y no tenías seguro, comentá CHOQUE o mandanos un mensaje.",
+    "hooks": [
+     "Lo choqué de atrás. Venía mirando el celular.",
+     "Lo choqué yo. Pero le dije que la culpa era de él.",
+     "Me chocaron y el que tenía miedo era yo."
+    ],
+    "cierres": [
+     "Si te chocaron y no tenías seguro, comentá CHOQUE o mandanos un mensaje.",
+     "¿Te pasó? Comentá CHOQUE y mandanos las fotos."
+    ],
+    "hookIdx": 0,
+    "recomendacion": "grabar A — cuentan el mismo choque desde los dos lados y se entiende sin audio.",
+    "versiones": [
+     {
+      "v": "B",
+      "titulo": "Se me venció el seguro",
+      "mecanica": "dinámico, pregunta el abogado",
+      "meta": "Duración ≈36 s",
+      "ej": "DgdaAxtH3A8",
+      "ejde": "«¿Cuál es el peor error cuando querés ganar más dinero?» · @ferloymx",
+      "nota": "En la calle, al lado de un auto estacionado, en movimiento y con una toma distinta por respuesta. Al revés que en la referencia: el abogado lleva el micrófono y le pregunta al dueño del auto, que no se la cree. Las respuestas del dueño, en blanco y negro.",
+      "lineas": [
+       [
+        "0:00",
+        "V",
+        "¿Este auto es tuyo? ¿Tiene seguro?",
+        "Gancho · esta vez pregunta el abogado, señalando el auto"
+       ],
+       [
+        "0:02",
+        "E",
+        "Se me venció el mes pasado.",
+        "Problema"
+       ],
+       [
+        "0:05",
+        "V",
+        "¿Y si ahora viene uno y te choca?",
+        ""
+       ],
+       [
+        "0:08",
+        "E",
+        "Y… me la tengo que bancar.",
+        "Explica el problema"
+       ],
+       [
+        "0:10",
+        "V",
+        "No. Si el choque lo causó él, tiene que responder su seguro.",
+        "A validar · Muestra la solución"
+       ],
+       [
+        "0:15",
+        "E",
+        "¿Aunque yo esté en falta?",
+        ""
+       ],
+       [
+        "0:17",
+        "V",
+        "Aunque estés en falta. A vos te pueden hacer una multa, y es otro tema.",
+        "A validar · Explica la solución"
+       ],
+       [
+        "0:23",
+        "E",
+        "Ah, buenísimo. Entonces no lo renuevo.",
+        ""
+       ],
+       [
+        "0:26",
+        "V",
+        "Renovalo hoy. Si mañana chocás vos, el arreglo del otro sale de tu bolsillo.",
+        "A validar · Explica la solución"
+       ]
+      ],
+      "cierre": "Si te chocaron y no tenías seguro, comentá CHOQUE o mandanos un mensaje.",
+      "hooks": [
+       "¿Este auto es tuyo? ¿Tiene seguro?",
+       "¿Hace cuánto que andás sin seguro?",
+       "¿Qué hacés si te chocan ahora mismo?"
+      ],
+      "cierres": [
+       "Si te chocaron y no tenías seguro, comentá CHOQUE o mandanos un mensaje.",
+       "¿Te pasó? Comentá CHOQUE y mandanos las fotos."
+      ],
+      "hookIdx": 0,
+      "voces": {
+       "E": "El dueño del auto"
+      }
+     },
+     {
+      "v": "C",
+      "titulo": "«Sin seguro no me podés reclamar nada»",
+      "mecanica": "teleprompter, desarma una frase",
+      "meta": "Duración ≈38 s",
+      "ej": "CzsLyJKMxE0",
+      "ejde": "«¿Qué es el fideicomiso?» · @jorgecervantesmx",
+      "nota": "Sentado, plano medio y fijo, saco y micrófono de solapa, leyendo en el teleprompter. Empieza con la frase que le dijeron a la persona, en una placa blanca, y después separa las dos cosas que esa frase mezcla.",
+      "lineas": [
+       [
+        "0:00",
+        "V",
+        "«Sin seguro no me podés reclamar nada.»",
+        "Gancho · la frase en la placa, entre comillas"
+       ],
+       [
+        "0:02",
+        "V",
+        "Te lo dice el que te acaba de chocar. Y vos, que no tenías seguro, le creés.",
+        "Problema"
+       ],
+       [
+        "0:09",
+        "V",
+        "Pero está mezclando dos cosas.",
+        "Explica el problema"
+       ],
+       [
+        "0:11",
+        "V",
+        "Una es tu falta: andar sin seguro. Por eso te pueden hacer una multa.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:17",
+        "V",
+        "La otra es quién causó el choque. Si fue él, el que responde es su seguro.",
+        "A validar · Muestra la solución"
+       ],
+       [
+        "0:23",
+        "V",
+        "Así que no te vayas. Pedile los datos del seguro y sacale una foto a la patente.",
+        "A validar · Explica la solución"
+       ],
+       [
+        "0:29",
+        "V",
+        "Y no le firmes nada ahí, aunque te ofrezca plata.",
+        "Explica la solución"
+       ]
+      ],
+      "cierre": "Si te lo dijeron a vos, comentá CHOQUE o mandanos un mensaje.",
+      "hooks": [
+       "«Sin seguro no me podés reclamar nada.»",
+       "«Arreglemos acá, total vos no tenés seguro.»",
+       "Te chocan, y el que se quiere ir sos vos."
+      ],
+      "cierres": [
+       "Si te lo dijeron a vos, comentá CHOQUE o mandanos un mensaje.",
+       "Mandáselo al que anda sin seguro. Y si te chocaron, comentá CHOQUE."
+      ],
+      "hookIdx": 0
+     },
+     {
+      "v": "D",
+      "titulo": "Sin seguro: cuándo podés reclamar",
+      "mecanica": "elegir entre dos opciones",
+      "meta": "Duración ≈48 s",
+      "ej": "DbcPElHRNu0",
+      "ejde": "«Cárcel o no cárcel» · @clemente.jimenez_ · su otro video con este formato, «Legal o ilegal», tiene 21 mil me gusta",
+      "nota": "Sentado, cámara fija, micrófono en mano. Arriba, las dos opciones escritas todo el video. Arranca directo con el primer caso, sin presentar el tema: eso ya está escrito arriba. Dice la situación, contesta en una o dos palabras y da el porqué. Una foto redonda de cada caso aparece abajo y sube al lado que corresponde.",
+      "lineas": [
+       [
+        "0:00",
+        "V",
+        "Te chocan de atrás en un semáforo y vos no tenés seguro. Podés reclamar. Responde el seguro del que te chocó.",
+        "A validar · Problema · arranca directo, sin presentación · arriba, todo el video: PODÉS RECLAMAR / NO PODÉS, y el título NO TENÍAS SEGURO"
+       ],
+       [
+        "0:08",
+        "V",
+        "Pasás en rojo y chocás a otro. No podés. Y encima el arreglo sale de tu bolsillo.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:14",
+        "V",
+        "Vas de acompañante y el que maneja no tiene seguro. Podés reclamar. Vos no tenés la culpa de eso.",
+        "A validar"
+       ],
+       [
+        "0:22",
+        "V",
+        "Te chocan con el registro vencido. Podés reclamar. Tener el registro vencido no causó el choque.",
+        "A validar"
+       ],
+       [
+        "0:28",
+        "V",
+        "Te chocan y firmás en la calle que está todo bien. Acá se complica. Por eso no se firma nada ahí.",
+        "A validar · la foto queda en el medio"
+       ],
+       [
+        "0:36",
+        "V",
+        "No tener seguro es una falta, y te pueden multar. Que te hayan chocado es otra cosa.",
+        "A validar · Muestra la solución y la explica"
+       ]
+      ],
+      "cierre": "Si no sabés de qué lado estás, comentá CHOQUE o mandanos un mensaje.",
+      "hooks": [
+       "Te chocan de atrás en un semáforo y vos no tenés seguro. Podés reclamar. Responde el seguro del que te chocó.",
+       "Te chocan con el registro vencido. Podés reclamar.",
+       "Vas de acompañante y el que maneja no tiene seguro. Podés reclamar."
+      ],
+      "cierres": [
+       "Si no sabés de qué lado estás, comentá CHOQUE o mandanos un mensaje.",
+       "¿Cuál te pasó a vos? Comentá CHOQUE."
+      ],
+      "hookIdx": 0
+     },
+     {
+      "v": "E",
+      "titulo": "Top 10: lo que más te complica después de un choque",
+      "mecanica": "top 10",
+      "meta": "Duración ≈58 s",
+      "ej": "DajR77LDNRo",
+      "ejde": "«Ranking de habilidades de la vida» · @pedro.castre · 105 mil me gusta y 1.718 comentarios",
+      "nota": "Sentado, cámara fija. Los números del 1 al 10 a la izquierda, vacíos desde el primer cuadro. Arranca directo con la primera, sin presentar el tema: eso ya lo dice el título. Nombra la cosa, dice el puesto y por qué, en desorden, y una foto redonda ocupa ese lugar. El 1 queda para el final: es lo que sostiene el video.",
+      "lineas": [
+       [
+        "0:00",
+        "V",
+        "No tener seguro. Nueve. Te pueden hacer una multa, pero si te chocaron igual podés reclamar.",
+        "A validar · Problema · arranca directo, sin presentación · título fijo: LO QUE MÁS TE COMPLICA DESPUÉS DE UN CHOQUE"
+       ],
+       [
+        "0:06",
+        "V",
+        "Tirar la factura del arreglo. Siete. Ahí dice cuánto gastaste.",
+        "A validar"
+       ],
+       [
+        "0:10",
+        "V",
+        "Discutir a los gritos. Diez. No cambia quién chocó a quién.",
+        ""
+       ],
+       [
+        "0:14",
+        "V",
+        "Mover los autos sin sacar una foto. Cinco. Ya no se ve cómo quedaron.",
+        "A validar"
+       ],
+       [
+        "0:20",
+        "V",
+        "No pedirle el teléfono al que lo vio. Seis. Después no lo encontrás más.",
+        "A validar"
+       ],
+       [
+        "0:25",
+        "V",
+        "Aguantarte el dolor. Cuatro. Si no vas a la guardia, no queda escrito.",
+        "A validar"
+       ],
+       [
+        "0:30",
+        "V",
+        "Arreglar el auto antes de consultar. Ocho. Si no hay fotos, no se ven los golpes.",
+        "A validar"
+       ],
+       [
+        "0:36",
+        "V",
+        "Decir «fue culpa mía» por los nervios. Tres. Después lo pueden usar en tu contra.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:42",
+        "V",
+        "Firmar en la calle que está todo bien. Dos. Después cuesta mucho reclamar.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:47",
+        "V",
+        "Irte sin la patente del otro. La número uno. Sin ese dato no sabés a quién reclamarle.",
+        "A validar · Muestra la solución y la explica"
+       ]
+      ],
+      "cierre": "Si te chocaron, comentá CHOQUE o mandanos un mensaje.",
+      "hooks": [
+       "No tener seguro. Nueve. Te pueden hacer una multa, pero si te chocaron igual podés reclamar.",
+       "Decir «fue culpa mía» por los nervios. Tres.",
+       "Tirar la factura del arreglo. Siete."
+      ],
+      "cierres": [
+       "Si te chocaron, comentá CHOQUE o mandanos un mensaje.",
+       "¿Cuál hiciste? Comentá CHOQUE y lo vemos."
+      ],
+      "hookIdx": 0
+     }
+    ],
+    "voces": {
+     "1": "Chocó",
+     "2": "Sin seguro"
+    }
+   },
+   {
+    "r": "R-35",
+    "v": "A",
+    "tipo": "Dinámico, en una obra · Roberto · ART",
+    "titulo": "Te descompusiste de calor trabajando",
+    "meta": "Duración ≈43 s · Roberto · cierra en ART",
+    "ej": "DgdaAxtH3A8",
+    "ejde": "«¿Cuál es el peor error cuando querés ganar más dinero?» · @ferloymx",
+    "nota": "En una obra, con casco. El micrófono lo tiene un compañero del que se descompuso: se ve su mano. Una toma por respuesta, siempre caminando. Las preguntas, en blanco y negro.",
+    "lineas": [
+     [
+      "0:00",
+      "E",
+      "Ayer se desmayó un compañero por el calor. ¿Eso es un accidente?",
+      "Gancho"
+     ],
+     [
+      "0:04",
+      "V",
+      "¿Dónde estaba?",
+      ""
+     ],
+     [
+      "0:06",
+      "E",
+      "Arriba del techo, al mediodía. El capataz dice que fue porque no desayunó.",
+      "Problema"
+     ],
+     [
+      "0:11",
+      "V",
+      "Eso lo tiene que decir un médico. El capataz no puede saberlo.",
+      "Explica el problema"
+     ],
+     [
+      "0:16",
+      "E",
+      "¿Y a quién se le avisa?",
+      ""
+     ],
+     [
+      "0:18",
+      "V",
+      "A la ART, el mismo día. Igual que si se hubiera caído del techo.",
+      "A validar · Muestra la solución"
+     ],
+     [
+      "0:24",
+      "E",
+      "Pero hoy ya vino a trabajar.",
+      ""
+     ],
+     [
+      "0:26",
+      "V",
+      "Que quede escrito igual. Si le vuelve a pasar, no arranca de cero.",
+      "A validar · Explica la solución"
+     ],
+     [
+      "0:31",
+      "E",
+      "¿Y nosotros qué hacemos con este calor?",
+      ""
+     ],
+     [
+      "0:34",
+      "V",
+      "Pidan agua y descansos a la sombra. Por mensaje, así queda.",
+      "A validar · Explica la solución"
+     ]
+    ],
+    "cierre": "Si te descompusiste trabajando, comentá ART o mandanos un mensaje.",
+    "hooks": [
+     "Ayer se desmayó un compañero por el calor. ¿Eso es un accidente?",
+     "Se me nubló la vista arriba del techo. ¿Aviso o sigo?",
+     "Hoy bajaron a uno mareado y nadie anotó nada."
+    ],
+    "cierres": [
+     "Si te descompusiste trabajando, comentá ART o mandanos un mensaje.",
+     "Mandáselo al que trabaja al sol. Y si te pasó, comentá ART."
+    ],
+    "hookIdx": 0,
+    "recomendacion": "grabar A — se filma en el lugar donde pasa y es un tema de enero.",
+    "versiones": [
+     {
+      "v": "B",
+      "titulo": "El capataz y el albañil",
+      "mecanica": "el banco: el mismo hecho, dos versiones",
+      "meta": "Duración ≈38 s",
+      "ej": "DalNb38xFNN",
+      "ejde": "«Emprendedor y empresario» · @dr.juanpablogalvez · 5,4 mil me gusta",
+      "nota": "Dos personas sentadas en un banco de plaza, plano general fijo, con su cartel arriba; se pone dorado el del que habla. No son dos casos parecidos: es el mismo hecho, contado desde cada lado. Recién al final se miran.",
+      "lineas": [
+       [
+        "0:00",
+        "1",
+        "Hacía calor, como todos los veranos.",
+        "Gancho"
+       ],
+       [
+        "0:02",
+        "2",
+        "A las dos de la tarde se me nubló la vista.",
+        "Problema"
+       ],
+       [
+        "0:06",
+        "1",
+        "Le dije que tomara agua y se sentara un rato.",
+        ""
+       ],
+       [
+        "0:10",
+        "2",
+        "Me desperté en el piso.",
+        ""
+       ],
+       [
+        "0:13",
+        "1",
+        "No llamé a nadie. Me pareció que no era para tanto.",
+        "Explica el problema"
+       ],
+       [
+        "0:17",
+        "2",
+        "Al otro día seguía mareado, y en ningún papel decía qué me había pasado.",
+        "Explica el problema"
+       ],
+       [
+        "0:22",
+        "1",
+        "La denuncia a la ART no la hice.",
+        ""
+       ],
+       [
+        "0:26",
+        "2",
+        "La hice yo. El trabajador también puede.",
+        "A validar · Muestra la solución"
+       ],
+       [
+        "0:29",
+        "1",
+        "¿Y te atendieron?",
+        "se miran por primera vez"
+       ],
+       [
+        "0:30",
+        "2",
+        "Sí. Pero tendría que haber avisado ese mismo mediodía.",
+        "A validar · Explica la solución"
+       ]
+      ],
+      "cierre": "Si te pasó, comentá ART o mandanos un mensaje.",
+      "hooks": [
+       "Hacía calor, como todos los veranos.",
+       "Le dije que era el calor y que ya se le iba a pasar.",
+       "Me despertaron con un baldazo de agua."
+      ],
+      "cierres": [
+       "Si te pasó, comentá ART o mandanos un mensaje.",
+       "Si nadie hizo la denuncia, comentá ART."
+      ],
+      "hookIdx": 0,
+      "voces": {
+       "1": "El capataz",
+       "2": "El albañil"
+      }
+     },
+     {
+      "v": "C",
+      "titulo": "Te descompone el calor: ¿va a la ART?",
+      "mecanica": "elegir entre dos opciones",
+      "meta": "Duración ≈45 s",
+      "ej": "DbcPElHRNu0",
+      "ejde": "«Cárcel o no cárcel» · @clemente.jimenez_ · su otro video con este formato, «Legal o ilegal», tiene 21 mil me gusta",
+      "nota": "Sentado, cámara fija, micrófono en mano. Arriba, las dos opciones escritas todo el video. Arranca directo con el primer caso, sin presentar el tema: eso ya está escrito arriba. Dice la situación, contesta en una o dos palabras y da el porqué. Una foto redonda de cada caso aparece abajo y sube al lado que corresponde.",
+      "lineas": [
+       [
+        "0:00",
+        "V",
+        "Insolarte un domingo en el río. No va a la ART. No estabas trabajando.",
+        "A validar · arranca directo, sin presentación · arriba, todo el video: VA A LA ART / NO VA, y el título TE DESCOMPUSO EL CALOR"
+       ],
+       [
+        "0:05",
+        "V",
+        "Desmayarte arriba de un techo, trabajando. Va a la ART, aunque te levantes enseguida.",
+        "A validar · Problema"
+       ],
+       [
+        "0:10",
+        "V",
+        "Marearte en la fábrica y que te manden a tu casa con una botella de agua. Va. Que te sientas mejor no borra lo que pasó.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:20",
+        "V",
+        "Que te baje la presión y te golpees al caer. Va, por el golpe también.",
+        "A validar"
+       ],
+       [
+        "0:26",
+        "V",
+        "Sentirte mal a la noche, después de todo el día al sol. Puede ir. Andá a la guardia y contá dónde estuviste.",
+        "A validar"
+       ],
+       [
+        "0:35",
+        "V",
+        "Para cualquiera de esos hace falta avisar ese día y por escrito.",
+        "A validar · Muestra la solución y la explica"
+       ]
+      ],
+      "cierre": "Si no sabés si lo tuyo va, comentá ART o mandanos un mensaje.",
+      "hooks": [
+       "Insolarte un domingo en el río. No va a la ART. No estabas trabajando.",
+       "Desmayarte arriba de un techo, trabajando. Va a la ART.",
+       "Marearte en la fábrica y que te manden a tu casa. Va."
+      ],
+      "cierres": [
+       "Si no sabés si lo tuyo va, comentá ART o mandanos un mensaje.",
+       "¿Te pasó este verano? Comentá ART."
+      ],
+      "hookIdx": 0
+     }
+    ],
+    "voces": {
+     "E": "El compañero"
+    }
+   },
+   {
     "r": "R-26",
     "v": "A",
     "tipo": "Elegir entre dos opciones · Diego · DESPIDO",
@@ -565,162 +1355,180 @@ window.GUIONES = {
     ]
    },
    {
-    "r": "R-30",
+    "r": "R-37",
     "v": "A",
-    "tipo": "El banco: el mismo choque, dos versiones · Carlos · CHOQUE",
-    "titulo": "Te chocaron y no tenés seguro",
-    "meta": "Duración ≈41 s · Carlos · cierra en CHOQUE",
-    "ej": "DalNb38xFNN",
-    "ejde": "«Emprendedor y empresario» · @dr.juanpablogalvez · 5,4 mil me gusta",
-    "nota": "Dos personas sentadas en un banco de plaza, plano general fijo, con su cartel arriba; se pone dorado el del que habla. No son dos casos parecidos: es el mismo choque, contado por el que chocó y por el que estaba parado. Recién al final se miran.",
+    "tipo": "Top 10 · Carlos · CHOQUE",
+    "titulo": "Te chocaron y se dio a la fuga",
+    "meta": "Duración ≈56 s · Carlos · cierra en CHOQUE",
+    "ej": "DajR77LDNRo",
+    "ejde": "«Ranking de habilidades de la vida» · @pedro.castre · 105 mil me gusta y 1.718 comentarios",
+    "nota": "Sentado, cámara fija. Los números del 1 al 10 a la izquierda, vacíos desde el primer cuadro. Arranca directo con la primera, sin presentar el tema: eso ya lo dice el título. Nombra la cosa, dice el puesto y por qué, en desorden, y una foto redonda ocupa ese lugar. El 1 queda para el final: es lo que sostiene el video.",
     "lineas": [
      [
       "0:00",
-      "1",
-      "Lo choqué de atrás. Venía mirando el celular.",
-      "Gancho"
+      "V",
+      "Salir a perseguirlo. Diez. Te ponés en peligro, y los que vieron todo se van.",
+      "Problema · arranca directo, sin presentación · título fijo: TE CHOCÓ Y SE FUE"
      ],
      [
-      "0:03",
-      "2",
-      "Estaba parado en el semáforo. Y no tenía seguro.",
-      "Problema"
-     ],
-     [
-      "0:06",
-      "1",
-      "Cuando me lo dijo, le contesté: «Entonces no me podés reclamar nada».",
-      "Explica el problema"
-     ],
-     [
-      "0:11",
-      "2",
-      "Me dio vergüenza. Casi me voy.",
-      "Explica el problema"
-     ],
-     [
-      "0:14",
-      "1",
-      "Yo quería que se fuera.",
+      "0:05",
+      "V",
+      "Preguntar en el grupo del barrio. Seis. Alguien puede haber visto el auto.",
       ""
      ],
      [
-      "0:16",
-      "2",
-      "Pero antes le saqué una foto a la patente.",
-      "A validar · Muestra la solución"
+      "0:10",
+      "V",
+      "Acordarte del color y del modelo. Cinco. Achica mucho la búsqueda.",
+      ""
      ],
      [
-      "0:19",
-      "1",
-      "Al final tuvo que responder mi seguro.",
-      "A validar · Explica la solución"
+      "0:15",
+      "V",
+      "Esperar a que vuelva. Nueve. Mientras esperás, se va todo el mundo.",
+      ""
      ],
      [
-      "0:22",
-      "2",
-      "A mí me podían hacer una multa por andar sin seguro. Pero el choque lo causó él.",
-      "A validar · Explica la solución"
+      "0:20",
+      "V",
+      "Lavar el auto. Ocho. Antes sacale fotos a la pintura que dejó el otro.",
+      "A validar"
      ],
      [
-      "0:29",
-      "1",
-      "¿Y a vos quién te avisó?",
-      "se miran por primera vez"
+      "0:25",
+      "V",
+      "Juntar los pedazos que quedaron en la calle. Siete. Pueden decir qué modelo era.",
+      "A validar"
      ],
      [
       "0:31",
-      "2",
-      "Le mandé las fotos al estudio antes de arreglar el auto.",
-      ""
+      "V",
+      "Avisarle a tu seguro. Cuatro. Hacelo rápido, aunque no sepas quién fue.",
+      "A validar"
+     ],
+     [
+      "0:35",
+      "V",
+      "Hablar con los que estaban. Tres. Alguno pudo haber anotado la patente.",
+      "A validar"
+     ],
+     [
+      "0:40",
+      "V",
+      "Hacer la denuncia. Dos. Sin eso, nadie lo empieza a buscar.",
+      "A validar · Muestra la solución"
+     ],
+     [
+      "0:44",
+      "V",
+      "Averiguar qué cámaras hay en la cuadra. La número uno. Las grabaciones se borran, así que va primero.",
+      "A validar · Muestra la solución y la explica"
      ]
     ],
-    "cierre": "Si te chocaron y no tenías seguro, comentá CHOQUE o mandanos un mensaje.",
+    "cierre": "Si te chocaron y se fueron, comentá CHOQUE o mandanos un mensaje.",
     "hooks": [
-     "Lo choqué de atrás. Venía mirando el celular.",
-     "Lo choqué yo. Pero le dije que la culpa era de él.",
-     "Me chocaron y el que tenía miedo era yo."
+     "Salir a perseguirlo. Diez. Te ponés en peligro, y los que vieron todo se van.",
+     "Esperar a que vuelva. Nueve.",
+     "Lavar el auto. Ocho."
     ],
     "cierres": [
-     "Si te chocaron y no tenías seguro, comentá CHOQUE o mandanos un mensaje.",
-     "¿Te pasó? Comentá CHOQUE y mandanos las fotos."
+     "Si te chocaron y se fueron, comentá CHOQUE o mandanos un mensaje.",
+     "¿Ya hiciste la denuncia? Comentá CHOQUE y vemos cómo sigue."
     ],
     "hookIdx": 0,
-    "recomendacion": "grabar A — cuentan el mismo choque desde los dos lados y se entiende sin audio.",
+    "recomendacion": "grabar A — el puesto uno sorprende y es urgente: si no se hace enseguida, se pierde.",
     "versiones": [
      {
       "v": "B",
-      "titulo": "Se me venció el seguro",
-      "mecanica": "dinámico, pregunta el abogado",
-      "meta": "Duración ≈36 s",
+      "titulo": "Mirá para arriba",
+      "mecanica": "dinámico, al lado del auto chocado",
+      "meta": "Duración ≈37 s",
       "ej": "DgdaAxtH3A8",
       "ejde": "«¿Cuál es el peor error cuando querés ganar más dinero?» · @ferloymx",
-      "nota": "En la calle, al lado de un auto estacionado, en movimiento y con una toma distinta por respuesta. Al revés que en la referencia: el abogado lleva el micrófono y le pregunta al dueño del auto, que no se la cree. Las respuestas del dueño, en blanco y negro.",
+      "nota": "En la calle, junto a un auto estacionado con un golpe. El dueño le muestra el daño y el abogado va señalando lo que hay alrededor. Tiene que haber una cámara de verdad en la cuadra.",
       "lineas": [
        [
         "0:00",
-        "V",
-        "¿Este auto es tuyo? ¿Tiene seguro?",
-        "Gancho · esta vez pregunta el abogado, señalando el auto"
-       ],
-       [
-        "0:02",
         "E",
-        "Se me venció el mes pasado.",
-        "Problema"
+        "Lo dejé estacionado acá. Volví y estaba así.",
+        "Gancho · muestra el golpe"
        ],
        [
-        "0:05",
+        "0:03",
         "V",
-        "¿Y si ahora viene uno y te choca?",
+        "¿Te dejaron una nota?",
         ""
        ],
        [
-        "0:08",
+        "0:05",
         "E",
-        "Y… me la tengo que bancar.",
-        "Explica el problema"
+        "Nada. Ya está, lo pago yo.",
+        "Problema"
+       ],
+       [
+        "0:07",
+        "V",
+        "Esperá. Mirá para arriba.",
+        "La cámara del video sube y se ve la cámara de seguridad"
+       ],
+       [
+        "0:09",
+        "E",
+        "¿Una cámara?",
+        ""
        ],
        [
         "0:10",
         "V",
-        "No. Si el choque lo causó él, tiene que responder su seguro.",
-        "A validar · Muestra la solución"
+        "Y en la esquina hay otra.",
+        "Muestra la solución"
        ],
        [
-        "0:15",
+        "0:13",
         "E",
-        "¿Aunque yo esté en falta?",
+        "¿Y me van a dar el video?",
         ""
        ],
        [
-        "0:17",
+        "0:16",
         "V",
-        "Aunque estés en falta. A vos te pueden hacer una multa, y es otro tema.",
-        "A validar · Explica la solución"
+        "A vos quizás no. Con la denuncia hecha, se puede pedir.",
+        "A validar · Explica el problema"
+       ],
+       [
+        "0:20",
+        "E",
+        "¿Y si no se ve la patente?",
+        ""
        ],
        [
         "0:23",
+        "V",
+        "Se ve el auto y la hora. Con eso ya se puede empezar a buscar.",
+        "A validar · Explica la solución"
+       ],
+       [
+        "0:29",
         "E",
-        "Ah, buenísimo. Entonces no lo renuevo.",
+        "Bueno, mañana voy.",
         ""
        ],
        [
-        "0:26",
+        "0:31",
         "V",
-        "Renovalo hoy. Si mañana chocás vos, el arreglo del otro sale de tu bolsillo.",
+        "Andá hoy. Esas grabaciones se borran.",
         "A validar · Explica la solución"
        ]
       ],
-      "cierre": "Si te chocaron y no tenías seguro, comentá CHOQUE o mandanos un mensaje.",
+      "cierre": "Si te pasó, comentá CHOQUE o mandanos un mensaje.",
       "hooks": [
-       "¿Este auto es tuyo? ¿Tiene seguro?",
-       "¿Hace cuánto que andás sin seguro?",
-       "¿Qué hacés si te chocan ahora mismo?"
+       "Lo dejé estacionado acá. Volví y estaba así.",
+       "Salí del súper y me encontré el auto así.",
+       "Me rompieron el espejo y no hay nadie."
       ],
       "cierres": [
-       "Si te chocaron y no tenías seguro, comentá CHOQUE o mandanos un mensaje.",
-       "¿Te pasó? Comentá CHOQUE y mandanos las fotos."
+       "Si te pasó, comentá CHOQUE o mandanos un mensaje.",
+       "¿Te chocaron estacionado? Comentá CHOQUE."
       ],
       "hookIdx": 0,
       "voces": {
@@ -729,213 +1537,274 @@ window.GUIONES = {
      },
      {
       "v": "C",
-      "titulo": "«Sin seguro no me podés reclamar nada»",
-      "mecanica": "teleprompter, desarma una frase",
-      "meta": "Duración ≈38 s",
-      "ej": "CzsLyJKMxE0",
-      "ejde": "«¿Qué es el fideicomiso?» · @jorgecervantesmx",
-      "nota": "Sentado, plano medio y fijo, saco y micrófono de solapa, leyendo en el teleprompter. Empieza con la frase que le dijeron a la persona, en una placa blanca, y después separa las dos cosas que esa frase mezcla.",
+      "titulo": "¿Lo seguís o te quedás?",
+      "mecanica": "tres segundos para decidir",
+      "meta": "Duración ≈30 s",
+      "ej": "DXxZXssJQwm",
+      "ejde": "«¿Es delito?» · @dr.abdala.abogado · 2 mil me gusta y 290 comentarios",
+      "nota": "De pie, al aire libre, cámara en mano y muy cerca. Señala a cámara, cuenta el caso rápido y frena. En pantalla corre 3, 2, 1. En la referencia se va sin contestar; acá la respuesta va después de la cuenta.",
       "lineas": [
        [
         "0:00",
         "V",
-        "«Sin seguro no me podés reclamar nada.»",
-        "Gancho · la frase en la placa, entre comillas"
-       ],
-       [
-        "0:02",
-        "V",
-        "Te lo dice el que te acaba de chocar. Y vos, que no tenías seguro, le creés.",
-        "Problema"
-       ],
-       [
-        "0:09",
-        "V",
-        "Pero está mezclando dos cosas.",
-        "Explica el problema"
-       ],
-       [
-        "0:11",
-        "V",
-        "Una es tu falta: andar sin seguro. Por eso te pueden hacer una multa.",
-        "A validar · Explica el problema"
-       ],
-       [
-        "0:17",
-        "V",
-        "La otra es quién causó el choque. Si fue él, el que responde es su seguro.",
-        "A validar · Muestra la solución"
-       ],
-       [
-        "0:23",
-        "V",
-        "Así que no te vayas. Pedile los datos del seguro y sacale una foto a la patente.",
-        "A validar · Explica la solución"
-       ],
-       [
-        "0:29",
-        "V",
-        "Y no le firmes nada ahí, aunque te ofrezca plata.",
-        "Explica la solución"
-       ]
-      ],
-      "cierre": "Si te lo dijeron a vos, comentá CHOQUE o mandanos un mensaje.",
-      "hooks": [
-       "«Sin seguro no me podés reclamar nada.»",
-       "«Arreglemos acá, total vos no tenés seguro.»",
-       "Te chocan, y el que se quiere ir sos vos."
-      ],
-      "cierres": [
-       "Si te lo dijeron a vos, comentá CHOQUE o mandanos un mensaje.",
-       "Mandáselo al que anda sin seguro. Y si te chocaron, comentá CHOQUE."
-      ],
-      "hookIdx": 0
-     },
-     {
-      "v": "D",
-      "titulo": "Sin seguro: cuándo podés reclamar",
-      "mecanica": "elegir entre dos opciones",
-      "meta": "Duración ≈48 s",
-      "ej": "DbcPElHRNu0",
-      "ejde": "«Cárcel o no cárcel» · @clemente.jimenez_ · su otro video con este formato, «Legal o ilegal», tiene 21 mil me gusta",
-      "nota": "Sentado, cámara fija, micrófono en mano. Arriba, las dos opciones escritas todo el video. Arranca directo con el primer caso, sin presentar el tema: eso ya está escrito arriba. Dice la situación, contesta en una o dos palabras y da el porqué. Una foto redonda de cada caso aparece abajo y sube al lado que corresponde.",
-      "lineas": [
-       [
-        "0:00",
-        "V",
-        "Te chocan de atrás en un semáforo y vos no tenés seguro. Podés reclamar. Responde el seguro del que te chocó.",
-        "A validar · Problema · arranca directo, sin presentación · arriba, todo el video: PODÉS RECLAMAR / NO PODÉS, y el título NO TENÍAS SEGURO"
-       ],
-       [
-        "0:08",
-        "V",
-        "Pasás en rojo y chocás a otro. No podés. Y encima el arreglo sale de tu bolsillo.",
-        "A validar · Explica el problema"
-       ],
-       [
-        "0:14",
-        "V",
-        "Vas de acompañante y el que maneja no tiene seguro. Podés reclamar. Vos no tenés la culpa de eso.",
-        "A validar"
-       ],
-       [
-        "0:22",
-        "V",
-        "Te chocan con el registro vencido. Podés reclamar. Tener el registro vencido no causó el choque.",
-        "A validar"
-       ],
-       [
-        "0:28",
-        "V",
-        "Te chocan y firmás en la calle que está todo bien. Acá se complica. Por eso no se firma nada ahí.",
-        "A validar · la foto queda en el medio"
-       ],
-       [
-        "0:36",
-        "V",
-        "No tener seguro es una falta, y te pueden multar. Que te hayan chocado es otra cosa.",
-        "A validar · Muestra la solución y la explica"
-       ]
-      ],
-      "cierre": "Si no sabés de qué lado estás, comentá CHOQUE o mandanos un mensaje.",
-      "hooks": [
-       "Te chocan de atrás en un semáforo y vos no tenés seguro. Podés reclamar. Responde el seguro del que te chocó.",
-       "Te chocan con el registro vencido. Podés reclamar.",
-       "Vas de acompañante y el que maneja no tiene seguro. Podés reclamar."
-      ],
-      "cierres": [
-       "Si no sabés de qué lado estás, comentá CHOQUE o mandanos un mensaje.",
-       "¿Cuál te pasó a vos? Comentá CHOQUE."
-      ],
-      "hookIdx": 0
-     },
-     {
-      "v": "E",
-      "titulo": "Top 10: lo que más te complica después de un choque",
-      "mecanica": "top 10",
-      "meta": "Duración ≈58 s",
-      "ej": "DajR77LDNRo",
-      "ejde": "«Ranking de habilidades de la vida» · @pedro.castre · 105 mil me gusta y 1.718 comentarios",
-      "nota": "Sentado, cámara fija. Los números del 1 al 10 a la izquierda, vacíos desde el primer cuadro. Arranca directo con la primera, sin presentar el tema: eso ya lo dice el título. Nombra la cosa, dice el puesto y por qué, en desorden, y una foto redonda ocupa ese lugar. El 1 queda para el final: es lo que sostiene el video.",
-      "lineas": [
-       [
-        "0:00",
-        "V",
-        "No tener seguro. Nueve. Te pueden hacer una multa, pero si te chocaron igual podés reclamar.",
-        "A validar · Problema · arranca directo, sin presentación · título fijo: LO QUE MÁS TE COMPLICA DESPUÉS DE UN CHOQUE"
+        "Te chocan, el otro acelera y se va. Tu auto todavía anda. ¿Lo seguís o te quedás?",
+        "Gancho · en pantalla: ¿LO SEGUÍS?, y después 3, 2, 1"
        ],
        [
         "0:06",
         "V",
-        "Tirar la factura del arreglo. Siete. Ahí dice cuánto gastaste.",
-        "A validar"
+        "Si lo seguís, te podés chocar otra vez. Y cuando volvés, los testigos ya se fueron.",
+        "Problema · Explica el problema"
        ],
        [
-        "0:10",
+        "0:12",
         "V",
-        "Discutir a los gritos. Diez. No cambia quién chocó a quién.",
-        ""
+        "Quedate. Ahí todavía hay gente que lo vio y alguna cámara que lo grabó.",
+        "A validar · Muestra la solución"
        ],
        [
-        "0:14",
+        "0:18",
         "V",
-        "Mover los autos sin sacar una foto. Cinco. Ya no se ve cómo quedaron.",
-        "A validar"
+        "Con eso hacés la denuncia ese mismo día.",
+        "A validar · Explica la solución"
        ],
        [
-        "0:20",
+        "0:21",
         "V",
-        "No pedirle el teléfono al que lo vio. Seis. Después no lo encontrás más.",
-        "A validar"
-       ],
-       [
-        "0:25",
-        "V",
-        "Aguantarte el dolor. Cuatro. Si no vas a la guardia, no queda escrito.",
-        "A validar"
-       ],
-       [
-        "0:30",
-        "V",
-        "Arreglar el auto antes de consultar. Ocho. Si no hay fotos, no se ven los golpes.",
-        "A validar"
-       ],
-       [
-        "0:36",
-        "V",
-        "Decir «fue culpa mía» por los nervios. Tres. Después lo pueden usar en tu contra.",
-        "A validar · Explica el problema"
-       ],
-       [
-        "0:42",
-        "V",
-        "Firmar en la calle que está todo bien. Dos. Después cuesta mucho reclamar.",
-        "A validar · Explica el problema"
-       ],
-       [
-        "0:47",
-        "V",
-        "Irte sin la patente del otro. La número uno. Sin ese dato no sabés a quién reclamarle.",
-        "A validar · Muestra la solución y la explica"
+        "Y avisale a tu seguro, aunque no sepas quién fue.",
+        "A validar · Explica la solución"
        ]
       ],
-      "cierre": "Si te chocaron, comentá CHOQUE o mandanos un mensaje.",
+      "cierre": "Si te chocaron y se escaparon, comentá CHOQUE o mandanos un mensaje.",
       "hooks": [
-       "No tener seguro. Nueve. Te pueden hacer una multa, pero si te chocaron igual podés reclamar.",
-       "Decir «fue culpa mía» por los nervios. Tres.",
-       "Tirar la factura del arreglo. Siete."
+       "Te chocan, el otro acelera y se va. Tu auto todavía anda. ¿Lo seguís o te quedás?",
+       "El que te chocó se está yendo. Tenés tres segundos.",
+       "Lo ves doblar en la esquina. ¿Qué hacés?"
       ],
       "cierres": [
-       "Si te chocaron, comentá CHOQUE o mandanos un mensaje.",
-       "¿Cuál hiciste? Comentá CHOQUE y lo vemos."
+       "Si te chocaron y se escaparon, comentá CHOQUE o mandanos un mensaje.",
+       "¿Vos qué hubieras hecho? Si te pasó, comentá CHOQUE."
       ],
       "hookIdx": 0
      }
+    ]
+   },
+   {
+    "r": "R-36",
+    "v": "A",
+    "tipo": "Teleprompter, una pregunta para hacer mañana · Roberto · ART",
+    "titulo": "Trabajás en la cosecha: ¿quién es tu ART?",
+    "meta": "Duración ≈38 s · Roberto · cierra en ART",
+    "ej": "CzsLyJKMxE0",
+    "ejde": "«¿Qué es el fideicomiso?» · @jorgecervantesmx",
+    "nota": "Sentado, plano medio y fijo, leyendo en el teleprompter. La pregunta queda en la placa blanca todo el video. Le da a la persona algo concreto para hacer y le explica qué significa cada respuesta.",
+    "lineas": [
+     [
+      "0:00",
+      "V",
+      "Si trabajás en la cosecha, mañana hacé esta pregunta: ¿cuál es mi ART?",
+      "Gancho · placa fija: ¿CUÁL ES MI ART?"
+     ],
+     [
+      "0:05",
+      "V",
+      "Si te dicen un nombre, guardá el teléfono en el celular.",
+      "Muestra la solución"
+     ],
+     [
+      "0:09",
+      "V",
+      "Si te contestan «acá nadie tiene», ahí hay un problema.",
+      "Problema"
+     ],
+     [
+      "0:13",
+      "V",
+      "Porque trabajar solo por la temporada no te deja sin cobertura. El que te contrata la tiene que pagar.",
+      "A validar · Explica el problema"
+     ],
+     [
+      "0:20",
+      "V",
+      "¿Y si estás en negro y te lastimás? También se puede reclamar.",
+      "A validar · Explica el problema"
+     ],
+     [
+      "0:25",
+      "V",
+      "Pero hay que mostrar que trabajabas ahí. Guardá el mensaje donde te avisan el horario, o sacate una foto en el lote.",
+      "A validar · Muestra la solución y la explica"
+     ]
     ],
-    "voces": {
-     "1": "Chocó",
-     "2": "Sin seguro"
-    }
+    "cierre": "Si te lastimaste en la cosecha, comentá ART o mandanos un mensaje.",
+    "hooks": [
+     "Si trabajás en la cosecha, mañana hacé esta pregunta: ¿cuál es mi ART?",
+     "¿Cuál es tu ART? Si no sabés, preguntalo mañana.",
+     "Hay un teléfono que tenés que tener antes de arrancar la cosecha."
+    ],
+    "cierres": [
+     "Si te lastimaste en la cosecha, comentá ART o mandanos un mensaje.",
+     "Mandáselo al que arranca la temporada. Y si te lastimaste, comentá ART."
+    ],
+    "hookIdx": 0,
+    "recomendacion": "grabar A — le deja a la persona algo para hacer al otro día y habla de un trabajo de la zona.",
+    "versiones": [
+     {
+      "v": "B",
+      "titulo": "¿Mi qué?",
+      "mecanica": "dinámico, en la entrada del campo",
+      "meta": "Duración ≈39 s",
+      "ej": "DgdaAxtH3A8",
+      "ejde": "«¿Cuál es el peor error cuando querés ganar más dinero?» · @ferloymx",
+      "nota": "En la tranquera o al costado de un lote. El abogado lleva el micrófono y le pregunta a alguien que trabaja en la cosecha. Se filma cuando termina la jornada, con permiso del lugar.",
+      "lineas": [
+       [
+        "0:00",
+        "V",
+        "¿Hace cuánto que venís a la cosecha?",
+        "Gancho · esta vez pregunta el abogado"
+       ],
+       [
+        "0:02",
+        "E",
+        "Ocho años.",
+        ""
+       ],
+       [
+        "0:04",
+        "V",
+        "¿Y cuál es tu ART?",
+        ""
+       ],
+       [
+        "0:06",
+        "E",
+        "¿Mi qué?",
+        "Problema"
+       ],
+       [
+        "0:08",
+        "V",
+        "La que te tiene que atender si te lastimás acá.",
+        ""
+       ],
+       [
+        "0:12",
+        "E",
+        "No, acá si te cortás te atás un trapo y seguís.",
+        "Explica el problema"
+       ],
+       [
+        "0:16",
+        "V",
+        "¿Y si es grave?",
+        ""
+       ],
+       [
+        "0:18",
+        "E",
+        "Voy al hospital y pierdo el día.",
+        "Explica el problema"
+       ],
+       [
+        "0:21",
+        "V",
+        "Ese día te lo tienen que pagar, y el tratamiento también.",
+        "A validar · Muestra la solución"
+       ],
+       [
+        "0:25",
+        "E",
+        "Pero yo vengo por la temporada nomás.",
+        ""
+       ],
+       [
+        "0:28",
+        "V",
+        "La temporada también se cubre. Avisá ese mismo día y pedí que hagan la denuncia.",
+        "A validar · Explica la solución"
+       ]
+      ],
+      "cierre": "Si te lastimaste en la cosecha, comentá ART o mandanos un mensaje.",
+      "hooks": [
+       "¿Hace cuánto que venís a la cosecha?",
+       "¿Qué hacés si te cortás acá, en el medio del lote?",
+       "¿Cuántas temporadas llevás trabajando en el campo?"
+      ],
+      "cierres": [
+       "Si te lastimaste en la cosecha, comentá ART o mandanos un mensaje.",
+       "¿Sabés cuál es tu ART? Si te lastimaste, comentá ART."
+      ],
+      "hookIdx": 0,
+      "voces": {
+       "E": "El que cosecha"
+      }
+     },
+     {
+      "v": "C",
+      "titulo": "Tu hijo arranca en la cosecha",
+      "mecanica": "la mesa de café",
+      "meta": "Duración ≈41 s",
+      "ej": "DV9hhY3EbKK",
+      "ejde": "«¿En serio vas a emprender?» · @abogadocecilio · 5,4 mil me gusta",
+      "nota": "Sentado a una mesa de café, afuera, con un pocillo adelante. Le habla a alguien que está de espaldas a la cámara y no contesta. Tono de charla entre conocidos. Subtítulo chico y alternar plano medio con primer plano.",
+      "lineas": [
+       [
+        "0:00",
+        "V",
+        "¿Así que tu hijo arranca en la cosecha? Qué bueno.",
+        "Gancho"
+       ],
+       [
+        "0:04",
+        "V",
+        "Decile que antes de ir pregunte cuál es la ART.",
+        "Muestra la solución"
+       ],
+       [
+        "0:08",
+        "V",
+        "Porque muchos piensan que, por ser unas semanas, no les corresponde nada.",
+        "Problema"
+       ],
+       [
+        "0:12",
+        "V",
+        "Entonces se lastiman, se vuelven a la casa y no le avisan a nadie.",
+        "Explica el problema"
+       ],
+       [
+        "0:18",
+        "V",
+        "Si le pasa algo, que lo escriba ese mismo día. Un mensaje al que lo llevó alcanza para que quede la fecha.",
+        "A validar · Explica la solución"
+       ],
+       [
+        "0:26",
+        "V",
+        "Y que no firme papeles en blanco, aunque ahí firmen todos.",
+        "A validar · Explica la solución"
+       ],
+       [
+        "0:31",
+        "V",
+        "Vos guardá ese mensaje también. Si él no puede, preguntás vos.",
+        "A validar · Explica la solución"
+       ]
+      ],
+      "cierre": "Si alguien de tu familia se lastimó en el campo, comentá ART o mandanos un mensaje.",
+      "hooks": [
+       "¿Así que tu hijo arranca en la cosecha? Qué bueno.",
+       "¿Con quién va a trabajar tu hijo esta temporada?",
+       "Tu marido vuelve de la cosecha con la mano vendada. ¿Y no dijo nada?"
+      ],
+      "cierres": [
+       "Si alguien de tu familia se lastimó en el campo, comentá ART o mandanos un mensaje.",
+       "Mandáselo a tu hijo. Y si ya se lastimó, comentá ART."
+      ],
+      "hookIdx": 0
+     }
+    ]
    },
    {
     "r": "R-23",
@@ -1655,14 +2524,22 @@ window.GUIONES = {
  "jornada": {
   "orden": [
    "R-25",
-   "R-26",
+   "R-34",
    "R-30",
+   "R-35",
+   "R-26",
+   "R-37",
+   "R-36",
    "R-23"
   ],
   "porque": {
    "R-25": "La presentación del estudio, con sus áreas y los cuatro abogados.",
    "R-26": "La duda más urgente: qué hacer el día que te echan sin darte un papel.",
    "R-30": "La duda que hace que la gente ni pregunte.",
+   "R-34": "De temporada: conviene publicarlo en enero.",
+   "R-35": "De temporada: conviene publicarlo en los días de más calor.",
+   "R-36": "Le habla a la gente que trabaja en el campo de la zona.",
+   "R-37": "Sirve para el que chocó con el auto andando y para el que lo encontró golpeado.",
    "R-23": "El penalista comenta la noticia del momento."
   }
  },

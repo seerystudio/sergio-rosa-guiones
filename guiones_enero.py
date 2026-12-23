@@ -33,8 +33,8 @@ FORMATOS.update({
    'Sentado, cámara fija. Los números del 1 al 10 a la izquierda, vacíos desde el primer cuadro. Arranca directo con la primera, sin presentar el tema: eso ya lo dice el título. Nombra la cosa, dice el puesto y por qué, en desorden, y una foto redonda ocupa ese lugar. El 1 queda para el final: es lo que sostiene el video.'),
  'banco': ('el banco: uno y otro', 'DalNb38xFNN', '«Emprendedor y empresario» · @dr.juanpablogalvez · 5,4 mil me gusta',
    'Dos personas sentadas en un banco de plaza, plano general fijo. Arriba de cada una, su cartel; se pone dorado el del que habla. Hablan a cámara por turnos y recién al final se miran.'),
- 'bancodos': ('el banco: el mismo choque, dos versiones', 'DalNb38xFNN', '«Emprendedor y empresario» · @dr.juanpablogalvez · 5,4 mil me gusta',
-   'Dos personas sentadas en un banco de plaza, plano general fijo, con su cartel arriba; se pone dorado el del que habla. No son dos casos parecidos: es el mismo choque, contado por el que chocó y por el que estaba parado. Recién al final se miran.'),
+ 'bancodos': ('el banco: el mismo hecho, dos versiones', 'DalNb38xFNN', '«Emprendedor y empresario» · @dr.juanpablogalvez · 5,4 mil me gusta',
+   'Dos personas sentadas en un banco de plaza, plano general fijo, con su cartel arriba; se pone dorado el del que habla. No son dos casos parecidos: es el mismo hecho, contado desde cada lado. Recién al final se miran.'),
 })
 
 
@@ -221,3 +221,186 @@ PORQUE = {
   'R-26': 'La duda más urgente: qué hacer el día que te echan sin darte un papel.',
   'R-30': 'La duda que hace que la gente ni pregunte.',
 }
+
+# ── 23-12 (tarde): cuatro temas nuevos para llegar a siete. Tres versiones cada uno, sin repetir estructura ni gancho.
+LOY = ('DgdaAxtH3A8', '«¿Cuál es el peor error cuando querés ganar más dinero?» · @ferloymx')
+FORMATOS.update({
+ 'tres': ('tres segundos para decidir', 'DXxZXssJQwm', '«¿Es delito?» · @dr.abdala.abogado · 2 mil me gusta y 290 comentarios',
+   'De pie, al aire libre, cámara en mano y muy cerca. Señala a cámara, cuenta el caso rápido y frena. En pantalla corre 3, 2, 1. En la referencia se va sin contestar; acá la respuesta va después de la cuenta.'),
+ 'cafe': ('la mesa de café', 'DV9hhY3EbKK', '«¿En serio vas a emprender?» · @abogadocecilio · 5,4 mil me gusta',
+   'Sentado a una mesa de café, afuera, con un pocillo adelante. Le habla a alguien que está de espaldas a la cámara y no contesta. Tono de charla entre conocidos. Subtítulo chico y alternar plano medio con primer plano.'),
+ 'teledias': ('teleprompter, día por día', 'CzsLyJKMxE0', '«¿Qué es el fideicomiso?» · @jorgecervantesmx',
+   'Sentado, plano medio y fijo, leyendo en el teleprompter. En la placa blanca va el día (DÍA 1, DÍA 4, DÍA 10) y cambia a medida que avanza la historia.'),
+ 'telepreg': ('teleprompter, una pregunta para hacer mañana', 'CzsLyJKMxE0', '«¿Qué es el fideicomiso?» · @jorgecervantesmx',
+   'Sentado, plano medio y fijo, leyendo en el teleprompter. La pregunta queda en la placa blanca todo el video. Le da a la persona algo concreto para hacer y le explica qué significa cada respuesta.'),
+ 'dinobra': ('dinámico, en una obra', *LOY,
+   'En una obra, con casco. El micrófono lo tiene un compañero del que se descompuso: se ve su mano. Una toma por respuesta, siempre caminando. Las preguntas, en blanco y negro.'),
+ 'dincampo': ('dinámico, en la entrada del campo', *LOY,
+   'En la tranquera o al costado de un lote. El abogado lleva el micrófono y le pregunta a alguien que trabaja en la cosecha. Se filma cuando termina la jornada, con permiso del lugar.'),
+ 'dinauto': ('dinámico, al lado del auto chocado', *LOY,
+   'En la calle, junto a un auto estacionado con un golpe. El dueño le muestra el daño y el abogado va señalando lo que hay alrededor. Tiene que haber una cámara de verdad en la cuadra.'),
+})
+
+TEMAS += [
+('R-34', '¿Te pueden echar estando de vacaciones?', 'Diego', 'DESPIDO', 'A', 'es de temporada y obliga a decidir antes de escuchar la respuesta.', [
+ _v('A', 'tres', '¿Vale o no vale?', [
+  ('V', 'Pará. Te doy tres segundos para decidir si esto vale.', 'Gancho · en pantalla: ¿VALE?'),
+  ('V', 'Un hombre está en la playa con la familia. Le suena el teléfono y es el jefe: «No vuelvas».', P),
+  ('V', '¿Vale o no vale?', 'En pantalla: 3, 2, 1'),
+  ('V', 'Echarlo, lo pueden echar. Que esté de vacaciones no lo impide.', va(X)),
+  ('V', 'Pero el preaviso no corre mientras está de vacaciones. Y si no hubo motivo, la indemnización le corresponde igual.', va(X)),
+  ('V', 'Así que no contestes desde la playa. Guardá el mensaje y mandánoslo primero.', va(S + ' y la explica'))],
+  'Si te pasó, comentá DESPIDO o mandanos un mensaje.',
+  ['Tres segundos: te echan por teléfono y estás en la playa.', 'Te suena el teléfono en plenas vacaciones. Es tu jefe.'],
+  ['¿Vos qué hubieras dicho? Si te pasó, comentá DESPIDO.']),
+ _v('B', 'cafe', '¿Te llamaron en las vacaciones para echarte?', [
+  ('V', '¿En serio te llamaron en las vacaciones para echarte?', 'Gancho'),
+  ('V', 'Bueno, lo primero: no le contestes ahora, con la bronca.', P),
+  ('V', 'Echarte te pueden echar igual. Eso no cambia porque estés de vacaciones.', va(X)),
+  ('V', 'Lo que no pueden es hacerte correr el preaviso mientras descansás. Empieza a contar cuando volvés.', va(X)),
+  ('V', 'Guardá el mensaje y fijate qué fecha tiene.', S),
+  ('V', 'Y cuando te den la liquidación, mirá que estén pagos los días que no te llegaste a tomar.', va(Y)),
+  ('V', 'Mandame una foto de todo ahora, y después andá a la playa.', Y)],
+  'Si te pasó, comentá DESPIDO o mandanos un mensaje.',
+  ['No me digas que te echaron en las vacaciones.', 'A ver, mostrame ese mensaje que te mandó tu jefe.'],
+  ['Si a un amigo le pasó, mandáselo. Y si te pasó a vos, comentá DESPIDO.']),
+ _v('C', 'teledias', 'El sobre debajo de la puerta', [
+  ('V', 'Día uno. Salís de vacaciones.', 'Gancho · placa: DÍA 1'),
+  ('V', 'Día cuatro. Llega un telegrama a tu casa, y vos no estás.', 'Placa: DÍA 4'),
+  ('V', 'Día diez. Volvés y lo encontrás debajo de la puerta. Estás despedido.', P + ' · placa: DÍA 10'),
+  ('V', '¿Desde cuándo? Esa fecha importa, porque el preaviso no corre mientras estás de vacaciones.', va(X)),
+  ('V', 'Por eso el sobre no se tira. Ahí dice qué día llegó.', va(S)),
+  ('V', 'Guardalo junto con el papel donde te avisaron las vacaciones. Con esos dos se arma la cuenta.', va(Y))],
+  'Si volviste y te encontraste con esto, comentá DESPIDO o mandanos un mensaje.',
+  ['Volvés de vacaciones y hay un sobre debajo de la puerta.', 'Te fuiste con trabajo y volviste despedido.'],
+  ['¿Te llegó un telegrama? Comentá DESPIDO y lo leemos.'])]),
+
+('R-35', 'Te descompusiste de calor trabajando', 'Roberto', 'ART', 'A', 'se filma en el lugar donde pasa y es un tema de enero.', [
+ _v('A', 'dinobra', 'Se desmayó un compañero', [
+  ('E', 'Ayer se desmayó un compañero por el calor. ¿Eso es un accidente?', 'Gancho'),
+  ('V', '¿Dónde estaba?'),
+  ('E', 'Arriba del techo, al mediodía. El capataz dice que fue porque no desayunó.', P),
+  ('V', 'Eso lo tiene que decir un médico. El capataz no puede saberlo.', X),
+  ('E', '¿Y a quién se le avisa?'),
+  ('V', 'A la ART, el mismo día. Igual que si se hubiera caído del techo.', va(S)),
+  ('E', 'Pero hoy ya vino a trabajar.'),
+  ('V', 'Que quede escrito igual. Si le vuelve a pasar, no arranca de cero.', va(Y)),
+  ('E', '¿Y nosotros qué hacemos con este calor?'),
+  ('V', 'Pidan agua y descansos a la sombra. Por mensaje, así queda.', va(Y))],
+  'Si te descompusiste trabajando, comentá ART o mandanos un mensaje.',
+  ['Se me nubló la vista arriba del techo. ¿Aviso o sigo?', 'Hoy bajaron a uno mareado y nadie anotó nada.'],
+  ['Mandáselo al que trabaja al sol. Y si te pasó, comentá ART.'], {'E': 'El compañero'}),
+ _v('B', 'bancodos', 'El capataz y el albañil', [
+  ('1', 'Hacía calor, como todos los veranos.', 'Gancho'),
+  ('2', 'A las dos de la tarde se me nubló la vista.', P),
+  ('1', 'Le dije que tomara agua y se sentara un rato.'),
+  ('2', 'Me desperté en el piso.'),
+  ('1', 'No llamé a nadie. Me pareció que no era para tanto.', X),
+  ('2', 'Al otro día seguía mareado, y en ningún papel decía qué me había pasado.', X),
+  ('1', 'La denuncia a la ART no la hice.'),
+  ('2', 'La hice yo. El trabajador también puede.', va(S)),
+  ('1', '¿Y te atendieron?', 'se miran por primera vez'),
+  ('2', 'Sí. Pero tendría que haber avisado ese mismo mediodía.', va(Y))],
+  'Si te pasó, comentá ART o mandanos un mensaje.',
+  ['Le dije que era el calor y que ya se le iba a pasar.', 'Me despertaron con un baldazo de agua.'],
+  ['Si nadie hizo la denuncia, comentá ART.'], {'1': 'El capataz', '2': 'El albañil'}),
+ _v('C', 'dos', 'Te descompone el calor: ¿va a la ART?', [
+  ('V', 'Insolarte un domingo en el río. No va a la ART. No estabas trabajando.', va('arranca directo, sin presentación · arriba, todo el video: VA A LA ART / NO VA, y el título TE DESCOMPUSO EL CALOR')),
+  ('V', 'Desmayarte arriba de un techo, trabajando. Va a la ART, aunque te levantes enseguida.', va(P)),
+  ('V', 'Marearte en la fábrica y que te manden a tu casa con una botella de agua. Va. Que te sientas mejor no borra lo que pasó.', va(X)),
+  ('V', 'Que te baje la presión y te golpees al caer. Va, por el golpe también.', va()),
+  ('V', 'Sentirte mal a la noche, después de todo el día al sol. Puede ir. Andá a la guardia y contá dónde estuviste.', va()),
+  ('V', 'Para cualquiera de esos hace falta avisar ese día y por escrito.', va(S + ' y la explica'))],
+  'Si no sabés si lo tuyo va, comentá ART o mandanos un mensaje.',
+  ['Desmayarte arriba de un techo, trabajando. Va a la ART.', 'Marearte en la fábrica y que te manden a tu casa. Va.'],
+  ['¿Te pasó este verano? Comentá ART.'])]),
+
+('R-36', 'Trabajás en la cosecha: ¿quién es tu ART?', 'Roberto', 'ART', 'A', 'le deja a la persona algo para hacer al otro día y habla de un trabajo de la zona.', [
+ _v('A', 'telepreg', 'La pregunta para hacer mañana', [
+  ('V', 'Si trabajás en la cosecha, mañana hacé esta pregunta: ¿cuál es mi ART?', 'Gancho · placa fija: ¿CUÁL ES MI ART?'),
+  ('V', 'Si te dicen un nombre, guardá el teléfono en el celular.', S),
+  ('V', 'Si te contestan «acá nadie tiene», ahí hay un problema.', P),
+  ('V', 'Porque trabajar solo por la temporada no te deja sin cobertura. El que te contrata la tiene que pagar.', va(X)),
+  ('V', '¿Y si estás en negro y te lastimás? También se puede reclamar.', va(X)),
+  ('V', 'Pero hay que mostrar que trabajabas ahí. Guardá el mensaje donde te avisan el horario, o sacate una foto en el lote.', va(S + ' y la explica'))],
+  'Si te lastimaste en la cosecha, comentá ART o mandanos un mensaje.',
+  ['¿Cuál es tu ART? Si no sabés, preguntalo mañana.', 'Hay un teléfono que tenés que tener antes de arrancar la cosecha.'],
+  ['Mandáselo al que arranca la temporada. Y si te lastimaste, comentá ART.']),
+ _v('B', 'dincampo', '¿Mi qué?', [
+  ('V', '¿Hace cuánto que venís a la cosecha?', 'Gancho · esta vez pregunta el abogado'),
+  ('E', 'Ocho años.'),
+  ('V', '¿Y cuál es tu ART?'),
+  ('E', '¿Mi qué?', P),
+  ('V', 'La que te tiene que atender si te lastimás acá.'),
+  ('E', 'No, acá si te cortás te atás un trapo y seguís.', X),
+  ('V', '¿Y si es grave?'),
+  ('E', 'Voy al hospital y pierdo el día.', X),
+  ('V', 'Ese día te lo tienen que pagar, y el tratamiento también.', va(S)),
+  ('E', 'Pero yo vengo por la temporada nomás.'),
+  ('V', 'La temporada también se cubre. Avisá ese mismo día y pedí que hagan la denuncia.', va(Y))],
+  'Si te lastimaste en la cosecha, comentá ART o mandanos un mensaje.',
+  ['¿Qué hacés si te cortás acá, en el medio del lote?', '¿Cuántas temporadas llevás trabajando en el campo?'],
+  ['¿Sabés cuál es tu ART? Si te lastimaste, comentá ART.'], {'E': 'El que cosecha'}),
+ _v('C', 'cafe', 'Tu hijo arranca en la cosecha', [
+  ('V', '¿Así que tu hijo arranca en la cosecha? Qué bueno.', 'Gancho'),
+  ('V', 'Decile que antes de ir pregunte cuál es la ART.', S),
+  ('V', 'Porque muchos piensan que, por ser unas semanas, no les corresponde nada.', P),
+  ('V', 'Entonces se lastiman, se vuelven a la casa y no le avisan a nadie.', X),
+  ('V', 'Si le pasa algo, que lo escriba ese mismo día. Un mensaje al que lo llevó alcanza para que quede la fecha.', va(Y)),
+  ('V', 'Y que no firme papeles en blanco, aunque ahí firmen todos.', va(Y)),
+  ('V', 'Vos guardá ese mensaje también. Si él no puede, preguntás vos.', va(Y))],
+  'Si alguien de tu familia se lastimó en el campo, comentá ART o mandanos un mensaje.',
+  ['¿Con quién va a trabajar tu hijo esta temporada?', 'Tu marido vuelve de la cosecha con la mano vendada. ¿Y no dijo nada?'],
+  ['Mandáselo a tu hijo. Y si ya se lastimó, comentá ART.'])]),
+
+('R-37', 'Te chocaron y se dio a la fuga', 'Carlos', 'CHOQUE', 'A', 'el puesto uno sorprende y es urgente: si no se hace enseguida, se pierde.', [
+ _v('A', 'top', 'Top 10: qué te sirve si te chocan y se van', [
+  ('V', 'Salir a perseguirlo. Diez. Te ponés en peligro, y los que vieron todo se van.', P + ' · arranca directo, sin presentación · título fijo: TE CHOCÓ Y SE FUE'),
+  ('V', 'Preguntar en el grupo del barrio. Seis. Alguien puede haber visto el auto.'),
+  ('V', 'Acordarte del color y del modelo. Cinco. Achica mucho la búsqueda.'),
+  ('V', 'Esperar a que vuelva. Nueve. Mientras esperás, se va todo el mundo.'),
+  ('V', 'Lavar el auto. Ocho. Antes sacale fotos a la pintura que dejó el otro.', va()),
+  ('V', 'Juntar los pedazos que quedaron en la calle. Siete. Pueden decir qué modelo era.', va()),
+  ('V', 'Avisarle a tu seguro. Cuatro. Hacelo rápido, aunque no sepas quién fue.', va()),
+  ('V', 'Hablar con los que estaban. Tres. Alguno pudo haber anotado la patente.', va()),
+  ('V', 'Hacer la denuncia. Dos. Sin eso, nadie lo empieza a buscar.', va(S)),
+  ('V', 'Averiguar qué cámaras hay en la cuadra. La número uno. Las grabaciones se borran, así que va primero.', va(S + ' y la explica'))],
+  'Si te chocaron y se fueron, comentá CHOQUE o mandanos un mensaje.',
+  ['Esperar a que vuelva. Nueve.', 'Lavar el auto. Ocho.'],
+  ['¿Ya hiciste la denuncia? Comentá CHOQUE y vemos cómo sigue.']),
+ _v('B', 'dinauto', 'Mirá para arriba', [
+  ('E', 'Lo dejé estacionado acá. Volví y estaba así.', 'Gancho · muestra el golpe'),
+  ('V', '¿Te dejaron una nota?'),
+  ('E', 'Nada. Ya está, lo pago yo.', P),
+  ('V', 'Esperá. Mirá para arriba.', 'La cámara del video sube y se ve la cámara de seguridad'),
+  ('E', '¿Una cámara?'),
+  ('V', 'Y en la esquina hay otra.', S),
+  ('E', '¿Y me van a dar el video?'),
+  ('V', 'A vos quizás no. Con la denuncia hecha, se puede pedir.', va(X)),
+  ('E', '¿Y si no se ve la patente?'),
+  ('V', 'Se ve el auto y la hora. Con eso ya se puede empezar a buscar.', va(Y)),
+  ('E', 'Bueno, mañana voy.'),
+  ('V', 'Andá hoy. Esas grabaciones se borran.', va(Y))],
+  'Si te pasó, comentá CHOQUE o mandanos un mensaje.',
+  ['Salí del súper y me encontré el auto así.', 'Me rompieron el espejo y no hay nadie.'],
+  ['¿Te chocaron estacionado? Comentá CHOQUE.'], {'E': 'El dueño del auto'}),
+ _v('C', 'tres', '¿Lo seguís o te quedás?', [
+  ('V', 'Te chocan, el otro acelera y se va. Tu auto todavía anda. ¿Lo seguís o te quedás?', 'Gancho · en pantalla: ¿LO SEGUÍS?, y después 3, 2, 1'),
+  ('V', 'Si lo seguís, te podés chocar otra vez. Y cuando volvés, los testigos ya se fueron.', P + ' · ' + X),
+  ('V', 'Quedate. Ahí todavía hay gente que lo vio y alguna cámara que lo grabó.', va(S)),
+  ('V', 'Con eso hacés la denuncia ese mismo día.', va(Y)),
+  ('V', 'Y avisale a tu seguro, aunque no sepas quién fue.', va(Y))],
+  'Si te chocaron y se escaparon, comentá CHOQUE o mandanos un mensaje.',
+  ['El que te chocó se está yendo. Tenés tres segundos.', 'Lo ves doblar en la esquina. ¿Qué hacés?'],
+  ['¿Vos qué hubieras hecho? Si te pasó, comentá CHOQUE.'])]),
+]
+
+# orden sugerido: se alternan las áreas y los formatos recomendados son todos distintos
+ORDEN = ['R-25', 'R-34', 'R-30', 'R-35', 'R-26', 'R-37', 'R-36']
+TEMAS.sort(key=lambda t: ORDEN.index(t[0]))
+PORQUE.update({
+  'R-34': 'De temporada: conviene publicarlo en enero.',
+  'R-35': 'De temporada: conviene publicarlo en los días de más calor.',
+  'R-36': 'Le habla a la gente que trabaja en el campo de la zona.',
+  'R-37': 'Sirve para el que chocó con el auto andando y para el que lo encontró golpeado.',
+})
