@@ -896,7 +896,7 @@ PORQUE = {**EN.PORQUE, 'R-23': 'El penalista comenta la noticia del momento.'}
 D = {
   'titulo': 'Guiones para grabar.',
   'intro': [
-    'Actualizado el 23-12. Cada video viene en varios formatos: teleprompter, dinámico con micrófono, top 10, elegir entre dos opciones y el banco de dos. Tocá las letras para cambiar: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia.',
+'Actualizado el 23-12. Cada video viene en varios formatos: tocá las letras para cambiar. El guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia. El pozo, la lesión en el trabajo y el sueldo en mano ya están hechos: se ven en «Videos animados».',
     'Con «Copiar guion» te llevás el texto de la versión que estás viendo, con tus cambios, listo para pegar en WhatsApp o en el teleprompter.',
     'Son opciones para elegir: el orden es una sugerencia y se publica uno por semana. La versión recomendada de cada video usa un formato distinto, para no repetir.',
     'Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.',
