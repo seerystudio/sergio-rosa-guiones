@@ -53,7 +53,7 @@ def ver(v, f, titulo, lineas, cierre, hooks, cierres, meta='Duración ≈35 s'):
 
 def tema(r, tema_txt, persona, palabra, rec, porque, versiones, aviso=''):
     a, *otras = versiones
-    it = {'r': r, 'tipo': F[a['f']][0].capitalize() + ' · ' + persona + ' · ' + palabra, 'titulo': tema_txt,
+    it = {'r': r, 'v': a['v'], 'tipo': F[a['f']][0].capitalize() + ' · ' + persona + ' · ' + palabra, 'titulo': tema_txt,
           'meta': a['meta'] + ' · ' + persona + ' · cierra en ' + palabra, 'ej': a['ej'], 'ejde': a['ejde'], 'nota': a['nota'],
           'lineas': a['lineas'], 'cierre': a['cierre'], 'hooks': a['hooks'], 'cierres': a['cierres'], 'hookIdx': 0,
           'recomendacion': 'grabar ' + rec + ' — ' + porque + (' ' + aviso if aviso else ''),
@@ -653,35 +653,34 @@ T.append(tema('R-22', 'Treinta años viendo cómo trabajan los seguros', 'Carlos
     ['Si te llegó un mensaje así, comentá CHOQUE o mandanos una captura.', 'Guardá el mensaje y escribinos.'], 'Duración ≈35 s')]))
 
 T.append(tema('R-23', 'La noticia, explicada por el penalista', 'amplio', 'CONSULTA', 'A',
-  'es la única cuenta del nicho con orgánico enorme (@dr.abdala.abogado, 2,7 M y 15,5 mil compartidos) y es penal, la materia del estudio que todavía no tuvo un reel. La noticia la elige el penalista la semana que se graba: solo casos públicos, sin nombrar culpables.', [
+  'es la única cuenta del nicho con orgánico enorme (@dr.abdala.abogado, 2,7 M y 15,5 mil compartidos) y es penal, la materia del estudio que todavía no tuvo un reel. Lo que está entre [corchetes] se completa la semana que se graba, cuando el penalista elige la noticia: solo casos públicos, sin nombrar culpables.', [
   ver('A', 'noticia', 'La noticia, explicada por el penalista', [
-    L('0:00', 'V', '¿Viste lo de …? Te explico qué puede pasar ahora.', 'Hook · en pantalla, gigante: la palabra de la noticia'),
-    L('0:04', 'V', 'Lo que pasó, en una frase.', 'Problema'),
-    L('0:08', 'V', 'Qué es eso para la ley, en palabras de la calle, y por qué es grave.', AV + ' · Explica el problema'),
-    L('0:16', 'V', 'Qué se hace en un caso así: denuncia, abogado, qué no tocar.', AV + ' · Muestra la solución'),
-    L('0:23', 'V', 'Por qué ese paso importa y qué pasa si no se hace.', AV + ' · Explica la solución'),
-    L('0:30', 'V', 'Si alguna vez te pasa algo parecido, eso es lo primero.')],
+    L('0:00', 'V', '¿Viste lo de [la noticia]? Te cuento qué puede pasar ahora.', 'Gancho · en pantalla, gigante: la palabra de la noticia'),
+    L('0:05', 'V', '[Qué pasó, contado en una frase.]', 'Problema'),
+    L('0:10', 'V', 'Para la ley, eso es [el delito, en palabras simples]. Y es grave porque [el motivo].', AV + ' · Explica el problema'),
+    L('0:18', 'V', 'Si te pasa a vos, lo primero es [el primer paso].', AV + ' · Muestra la solución'),
+    L('0:24', 'V', 'Ese paso importa porque [qué se pierde si no se hace].', AV + ' · Explica la solución')],
     'Si tenés una duda, comentá CONSULTA o mandanos un mensaje.',
-    ['¿Viste lo de …? Te explico qué puede pasar ahora.', 'Todos hablan de …. Esto es lo que nadie explica.', 'Lo de … no es tan simple. Te cuento.'],
-    ['Si tenés una duda, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo a alguien que está hablando de esto.'], 'Duración ≈40 s'),
+    ['¿Viste lo de [la noticia]? Te cuento qué puede pasar ahora.', 'Todos hablan de [la noticia]. ¿Qué pasa ahora?', '¿Es delito lo de [la noticia]?'],
+    ['Si tenés una duda, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo al que te habló de esto. Y si tenés una duda, comentá CONSULTA.'], 'Duración ≈35 s'),
   ver('B', 'placa', '¿Qué hacés si te pasa lo de la noticia?', [
-    L('0:00', 'P', '¿QUÉ HACÉS SI TE PASA ESTO?', 'Hook · la pregunta grande desde el primer cuadro, con la palabra de la noticia'),
-    L('0:03', 'V', 'Esta semana todos hablan de …. Pero lo que importa es qué harías vos.', 'Problema'),
-    L('0:08', 'V', 'Lo que la mayoría hace mal en un caso así, y por qué después complica todo.', AV + ' · Explica el problema'),
-    L('0:16', 'V', 'Lo que hay que hacer, en orden.', AV + ' · Muestra la solución'),
-    L('0:24', 'V', 'Por qué ese orden: qué se cuida con cada paso.', AV + ' · Explica la solución')],
+    L('0:00', 'P', '¿QUÉ HACÉS SI TE PASA ESTO?', 'Gancho · la pregunta grande desde el primer cuadro, con la palabra de la noticia'),
+    L('0:03', 'V', 'Esta semana todos hablan de [la noticia]. ¿Y si te pasa a vos?', 'Problema'),
+    L('0:08', 'V', 'Lo que más se hace mal es [el error]. Y después eso complica [qué cosa].', AV + ' · Explica el problema'),
+    L('0:16', 'V', 'Lo primero es [el paso].', AV + ' · Muestra la solución'),
+    L('0:22', 'V', 'Así cuidás [lo que se protege con ese paso].', AV + ' · Explica la solución')],
     'Si te pasó algo así, comentá CONSULTA o mandanos un mensaje.',
-    ['¿Qué hacés si te pasa lo de …?', 'Lo de … le puede pasar a cualquiera. Esto es lo que hacés.', 'Esta semana todos hablan de …. Lo que importa es esto.'],
-    ['Si te pasó algo así, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo a alguien que lo necesite.'], 'Duración ≈35 s'),
+    ['¿Qué hacés si te pasa lo de [la noticia]?', 'Te pasa lo de [la noticia]. ¿A quién llamás primero?', 'Lo de [la noticia] le puede pasar a cualquiera.'],
+    ['Si te pasó algo así, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo al que te habló de esto. Y si te pasó, comentá CONSULTA.'], 'Duración ≈32 s'),
   ver('C', 'esverdad', '¿Es verdad lo que dicen de la noticia?', [
-    L('0:00', 'P', '¿Es verdad que …?', 'Hook · la frase que circula, en una caja'),
-    L('0:03', 'V', 'Es lo que más se repite esta semana con lo de ….', 'Problema · con el celular en la mano'),
-    L('0:07', 'V', 'Qué parte es cierta y qué parte no, y por qué se confunde.', AV + ' · Explica el problema'),
-    L('0:15', 'V', 'Lo que dice la ley de verdad, en una frase.', AV + ' · Muestra la solución'),
-    L('0:21', 'V', 'Qué quiere decir eso para vos, en la vida de todos los días.', AV + ' · Explica la solución')],
+    L('0:00', 'P', '¿Es verdad que [la frase que circula]?', 'Gancho · la frase, en una caja'),
+    L('0:03', 'V', 'Es lo que más se repite esta semana con lo de [la noticia].', 'Problema · con el celular en la mano'),
+    L('0:08', 'V', 'Es cierto que [la parte cierta]. Lo que no es cierto es [la otra parte].', AV + ' · Explica el problema'),
+    L('0:16', 'V', 'La ley dice [la regla, en una frase].', AV + ' · Muestra la solución'),
+    L('0:22', 'V', 'O sea que, si te pasa a vos, [qué cambia].', AV + ' · Explica la solución')],
     'Si tenés una duda, comentá CONSULTA o mandanos un mensaje.',
-    ['¿Es verdad que …?', 'Lo que se dice de … no es tan así.', 'Esto se repite mucho esta semana. Y está mal.'],
-    ['Si tenés una duda, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo al que lo compartió.'], 'Duración ≈35 s')]))
+    ['¿Es verdad que [la frase que circula]?', 'Lo que se dice de [la noticia] no es tan así.', 'Te mandaron esto por WhatsApp. No es verdad.'],
+    ['Si tenés una duda, comentá CONSULTA o mandanos un mensaje.', 'Mandáselo al que lo compartió. Y si tenés una duda, comentá CONSULTA.'], 'Duración ≈32 s')]))
 
 T.append(tema('R-24', '«Fue mi culpa, ¿igual puedo reclamar?»', 'amplio', 'CONSULTA', 'A',
   'la referencia de A sacó 75 veces su normal y repite a los cuatro que se presentaron en R-21; la frase es la duda que más frena a la gente antes de consultar.', [
@@ -881,26 +880,37 @@ H += [
 # ── Enero 2027 (22-12): seis videos nuevos con formatos de otras cuentas, más R-23. R-21, R-22 y R-24 quedaron afuera (no gustaron) ──
 import guiones_enero as EN
 F.update(EN.FORMATOS)
+# Animados de muestra (22-12): salen de vault-obsidian-git/clientes/sergio-rosa/animados-2026-12, achicados a 720 px en muestras/
+# Van en su propia fila, «Videos animados», con su guion. La letra de cada versión no cambia aunque la animada salga de la lista.
+MUESTRAS = {
+  'R-27': {'v': 'B', 'archivo': 'r27', 'dur': 'Dura 32 s'},
+  'R-29': {'v': 'A', 'archivo': 'r29', 'dur': 'Dura 35 s'},
+  'R-33': {'v': 'A', 'archivo': 'r33', 'dur': 'Dura 40 s'},
+}
+NM = 'Es una prueba para ver el estilo. La voz es provisoria y falta que Sergio valide el texto.'
+ANIMADOS, ORDEN = [], []
 for r, tit, per, pal, rec, porque, vs in EN.TEMAS:
-    T.append(tema(r, tit, per, pal, rec, porque, [ver(v, f, t, lin, cie, hk, ci, 'Duración ' + dur) for v, f, t, lin, cie, hk, ci, dur in vs]))
-    POR_TEMA[r] = T[-1]
-ORDEN = [t[0] for t in EN.TEMAS] + ['R-23']  # R-23 ya estaba y se queda
+    M = MUESTRAS.get(r)
+    hechas = [ver(v, f, t, lin, cie, hk, ci, 'Duración ' + dur) for v, f, t, lin, cie, hk, ci, dur in vs]
+    grabar = [x for x in hechas if not (M and x['v'] == M['v'])]
+    if grabar:
+        T.append(tema(r, tit, per, pal, rec, porque, grabar)); POR_TEMA[r] = T[-1]; ORDEN.append(r)
+    if M:
+        a = next(x for x in hechas if x['v'] == M['v'])
+        a['meta'] = M['dur']
+        it = tema(r + ('-' + M['v'] if grabar else ''), a['titulo'], per, pal, '', '', [a])
+        it['recomendacion'] = ''
+        it['muestra'] = {'archivo': M['archivo'], 'titulo': a['titulo'], 'nota': NM}
+        ANIMADOS.append(it)
+ORDEN.append('R-23')  # ya estaba y se queda
 PORQUE = {**EN.PORQUE, 'R-23': 'El penalista comenta la noticia del momento.'}
 
-# Animados de muestra (22-12): salen de vault-obsidian-git/clientes/sergio-rosa/animados-2026-12, achicados a 720 px en muestras/
-NM = 'Es una prueba para ver el estilo. La voz es provisoria y falta que Sergio valide el texto.'
-MUESTRAS = {
-  'R-27': {'v': 'B', 'archivo': 'r27', 'titulo': 'Un pozo te rompió la moto', 'nota': NM},
-  'R-29': {'v': 'A', 'archivo': 'r29', 'titulo': '¿Y ahora quién me paga el mes?', 'nota': NM},
-  'R-33': {'v': 'A', 'archivo': 'r33', 'titulo': 'Lo que no dice tu recibo', 'nota': NM},
-}
-
 D = {
-  'titulo': 'Siete videos, con formatos que ya funcionaron.',
+  'titulo': 'Guiones para grabar y videos animados.',
   'intro': [
-    'Actualizado el 22-12. De los guiones anteriores queda solo «La noticia, explicada por el penalista». Los otros seis son nuevos y usan formatos que ya funcionaron en otras cuentas de abogados, la mayoría argentinas y varias de este mes.',
-    'La presentación y «Te pagan una parte en mano» ya tienen su formato elegido. En los demás, tocá las letras A, B o C para cambiarlo: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia, con sus números.',
-    'Tres guiones ya tienen una muestra animada para ver al lado: el pozo (R-27), la lesión en el trabajo (R-29) y el sueldo en mano (R-33).',
+    'Actualizado el 23-12. Arriba están los guiones para grabar, con formatos que ya funcionaron en otras cuentas de abogados. Los tres videos animados van aparte, en su propia fila: no hace falta grabar a nadie.',
+    'En los guiones con varias versiones, tocá las letras para cambiar de formato: el guion cambia entero, no solo la forma de filmarlo. A la derecha está el video de referencia, con sus números.',
+    'Con «Copiar guion» te llevás el texto de la versión que estás viendo, con tus cambios, listo para pegar en WhatsApp o en el teleprompter.',
     'Son opciones para elegir: el orden es una sugerencia y se publica uno por semana.',
     'Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.',
     'Lo marcado «A validar» lo tiene que confirmar Sergio antes de publicar. Ninguno lleva montos, plazos ni artículos de ley.',
@@ -915,7 +925,7 @@ D = {
             'items': [POR_TEMA[r] for r in ORDEN] + H, 'variaciones': []},
   'jornada': {'orden': ORDEN, 'porque': PORQUE},
   'hechos': [h['r'] for h in H],
-  'muestras': MUESTRAS,
+  'animados': {'titulo': 'Videos animados', 'resumen': 'Ya hechos, para ver el estilo. Cada uno con su guion', 'items': ANIMADOS},
 }
 src = ('/* Guiones de enero 2027 · Sergio Rosa y Asociados. Lo genera armar-tablero.py: no editar a mano.\n'
        '   Fuente: vault-obsidian-git/clientes/sergio-rosa/REELS-2027-01.md. */\nwindow.GUIONES = ' + json.dumps(D, ensure_ascii=False, indent=1) + ';\n')
